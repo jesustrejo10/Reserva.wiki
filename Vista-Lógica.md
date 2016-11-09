@@ -1,0 +1,1 @@
+Capas utilizadas en la arquitectura definida

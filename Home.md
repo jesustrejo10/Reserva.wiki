@@ -1,6 +1,6 @@
-#### Reserva
+# Reserva
 
-## BackOffice
+### BackOffice
 
 | N° Módulo   |       Módulo      |      Integrantes        |     N° de Grupo    |
 | :---------: |:-----------------:|:-----------------------:|:------------------:|
@@ -47,7 +47,7 @@
 | 14 |Módulo de |  |  | 
 | 14 |Módulo de |  |  | 
 
-## FrontOffice
+### FrontOffice
 
 | N° Módulo   |       Módulo      |      Integrantes        |     N° de Grupo    |
 | :---------: |:-----------------:|:-----------------------:|:------------------:|

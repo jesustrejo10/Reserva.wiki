@@ -43,9 +43,9 @@
 | 13 |Módulo de |  |  | 
 | 13 |Módulo de |  |  | 
 | 13 |Módulo de |  |  | 
-| 14 |Módulo de |  |  | 
-| 14 |Módulo de |  |  | 
-| 14 |Módulo de |  |  | 
+| 14 |Módulo de Gestión de Cruceros| María Victoria Echeverría | 24 | 
+| 14 |Módulo de Gestión de Cruceros| Jessica Pérez | 24 | 
+| 14 |Módulo de Gestión de Cruceros| Juan Zozaya | 24 | 
 
 ### FrontOffice
 

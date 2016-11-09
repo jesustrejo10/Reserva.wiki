@@ -2,7 +2,7 @@
 
 ### BackOffice
 
-| N° Módulo   |       Módulo      |      Integrantes        |     N° de Grupo    |
+| N° Módulo   |       Módulo      |      Integrante        |     N° de Grupo    |
 | :---------: |:-----------------:|:-----------------------:|:------------------:|
 | 1 |Módulo de |  |   | 
 | 1 |Módulo de |  |   | 
@@ -49,7 +49,7 @@
 
 ### FrontOffice
 
-| N° Módulo   |       Módulo      |      Integrantes        |     N° de Grupo    |
+| N° Módulo   |       Módulo      |      Integrante        |     N° de Grupo    |
 | :---------: |:-----------------:|:-----------------------:|:------------------:|
 | 1 |Módulo de |  |   | 
 | 1 |Módulo de |  |   | 

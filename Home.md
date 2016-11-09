@@ -60,9 +60,9 @@
 | 3 |Módulo de |  |   |
 | 3 |Módulo de |  |   |
 | 3 |Módulo de |  |   |
-| 4 |Módulo de |  |   |
-| 4 |Módulo de |  |   |
-| 4 |Módulo de |  |   |
+| 4 |Módulo para la gestión de planificación de vacaciones (itinerario) | David Lopez | 17 |
+| 4 |Módulo para la gestión de planificación de vacaciones (itinerario) | Venecia Castillo | 17 |
+| 4 |Módulo para la gestión de planificación de vacaciones (itinerario) | Jorge Socas Bischoff | 17 |
 | 5 |Módulo de |  |   |
 | 5 |Módulo de |  |   |
 | 5 |Módulo de |  |   |

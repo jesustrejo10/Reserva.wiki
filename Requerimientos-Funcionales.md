@@ -60,6 +60,14 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
+| RES_RF_FO_04_01 | El sistema deberá permitir al usuario agregar un itinerario a sus vacaciones | Alta | 
+| RES_RF_FO_04_02 | El sistema deberá permitir al usuario consultar el itinerario de sus vacaciones | Alta | 
+| RES_RF_FO_04_03 | El sistema deberá permitir al usuario modificar el itinerario de sus vacaciones | Alta | 
+| RES_RF_FO_04_04 | El sistema deberá permitir descargar el itinerario a su vacación | Alta | 
+| RES_RF_FO_04_05 | El sistema deberá permitir eliminar el itinerario de sus vacaciones | Alta | 
+
+|  Identificador    |      Requerimiento      |     Prioridad     |
+|:-----------------:|:-----------------------:|:-----------------:|
 | RES_RF_(FO-BO)_NM_NR | **BASE**........ | Alta - Media - Baja | 
 | RES_RF_FO_100_00 | **EJEMPLO** El sistema deberá permitir el inicio de Sesión | Alta |
 | RES_RF_FO_06_01 | El sistema deberá permitir la reserva de un automóvil | Alta | 

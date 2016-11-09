@@ -1,6 +1,6 @@
 ## Índice
 ## Documento ERS
-* [Introducción][Reserva]
+* [Introducción][home]
    + [Próposito][proposito]
    + [Ámbito del Sistema][alcance]
    + [Definiciones, Acrónimos y Abreviaciones][definiciones]

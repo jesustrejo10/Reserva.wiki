@@ -9,8 +9,11 @@ Propósito
 --------------------------------------------
 
 En este documento se dispone a cumplir los propósitos que a continuación se plantean:
+
 *Definir de manera clara y precisa a los desarrolladores, analistas y diseñadores las funcionalidades y restricciones del sistema que se desea construir.
+
 *Definir al cliente y usuarios finales lo que van a obtener una vez culmine el desarrollo del sistema.
+
 *Precisar este documento como el canal de comunicación entre las partes implicadas, ya que una vez aprobado será tomado como base para el desarrollo del nuevo sistema.
 
 ------------------------------------------------------

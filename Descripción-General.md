@@ -63,6 +63,11 @@ Se encarga de realizar la reserva de automóviles durante la visita a la ciudad 
 
 •	Gestión de reserva de habitación de hotel.
 
+Este modulo posee 2 puntos de vista:
+
+1. Permite a los clientes (usuarios) del sistema poder visualizar, crear, modificar o eliminar las reservas que esten asociadas a el.
+2. Permite a los administradores gestionar tipos de habitacion (Penthouse - Regular) y las habitaciones por hotel.
+
 •	Gestión de reserva de restaurante.
 
 •	Gestión de reserva de cruceros.

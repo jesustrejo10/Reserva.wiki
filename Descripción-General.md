@@ -1,0 +1,84 @@
+###Perspectiva del Producto
+====
+
+RESERVA es un sistema que optimizará la gestión de reservas de vuelos y cruceros por medio de dos aplicaciones: El BackOffice, que se encargará de las funcionalidades administrativas de la parte de Línea Aérea, gestión de Cruceros y algunos rubros necesarios para los viajes como gestión de pérdida de equipaje, hoteles, automóviles, restaurantes y  paquetes turísticos; Y el FrontOffice que facilitara, a través de una página web, todo lo relacionado con reservas de vuelos y cruceros, un apartado para diarios de viajes, y las reservas pertinentes a hoteles, automóviles, restaurantes.
+
+
+###Funciones del Producto
+====
+
+**CADA EQUIPO DEBE AGREGAR UNA PEQUEÑA REFERENCIA QUE DEFINA Y CARACTERICE  SU MÓDULO.**
+
+**BackOffice**: sistema encargado de proporcionar apoyo a la gestión administrativa de una agencia de viajes.
+
+•	Módulo de ingreso, seguridad y landing page.
+
+•	Gestión de aviones y sus características.
+
+•	Gestión de rutas comerciales.
+
+ Consiste en crear, modificar, activar e inactivar las rutas comerciales que cubriran tanto los aviones como los cruceros, actúan dos roles, Administrador (Crea, modifica, activa e inactiva) y Colocador (Crea y modifica).
+
+•	Gestión de vuelos y sus características.
+
+•	Gestión de caja del restaurante.
+
+•	Módulo para la venta de boletos y ejecución de check-in, incluye el equipaje.
+
+•	Gestión de comida y bebida del vuelo.
+
+•	Gestión de extravío de equipaje.
+
+•	Gestión de automóviles por ciudad.
+
+•	Gestión de hoteles por ciudad.
+
+•	Gestión de restaurantes por ciudad.
+
+•	Gestión de ofertas y paquetes.
+
+•	Gestión de usuarios.
+
+•	Gestión de roles.
+
+•	Gestión de cruceros.
+
+**FrontOffice:** Aplicación Web por medio de la cual los clientes interactuarán con los servicios ofrecidos por la empresa
+
+•	Registro de usuario, autenticación y recuperación de clave.
+
+•	Modulo para la búsqueda y compra de boletos.
+
+•	Modulo de gestión de reclamos.
+
+•	Gestión de planificación de vacaciones.
+
+Se encarga de realizar la planificación de las actividades a realizar por el viajero en sus vacaciones, mediante sus reservas realizadas seleccionando el destino de su vuelo o crucero. Entre sus funcionalidades se encuentran: agregar un itinerario por día de vacación, así como también modificar un itinerario ya existente, eliminarlo y descargarlo.
+
+
+•	Módulo para la gestión del diario del viaje.
+
+•	Gestión de reserva de automóviles.
+
+•	Gestión de reserva de habitación de hotel.
+
+•	Gestión de reserva de restaurante.
+
+•	Gestión de reserva de cruceros.
+
+•	Módulo para la gestión de revisión de restaurante u hotel.
+
+
+###Características del Usuario
+====
+
+
+
+###Restricciones
+====
+
+
+
+
+###Suposiciones y Dependencias
+====

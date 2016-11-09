@@ -13,6 +13,9 @@ RESERVA es un sistema que optimizará la gestión de reservas de vuelos y crucer
 
 •	Módulo de ingreso, seguridad y landing page.
 
+Este módulo se encargará del ingreso al BackOffice del sistema, asi como de su
+seguridad mediante tecnicas de encriptamiento y un servicio de login.
+
 •	Gestión de aviones y sus características.
 
 •	Gestión de rutas comerciales.

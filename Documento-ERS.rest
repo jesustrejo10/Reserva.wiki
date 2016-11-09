@@ -27,14 +27,19 @@ El proyecto tendrá como nombre “Reserva”. Este software tiene como tiene co
 Definiciones, Acrónimos y Abreviaciones
 ------------------------------------------------------
 
+
+
 ------------------------------------------------------
 Referencias
 ------------------------------------------------------
+
+*IEEE Recommended Practice for Software Requirements Specification. ANSI/IEEE 830, 1998.
 
 ------------------------------------------------------
 Visión General del Documento
 ------------------------------------------------------
 
+Este documento se describe en tres secciones. La presente sección es la introducción donde se brinda los aspectos generales del documento ERS. En la sección dos se proporciona una descripción general del sistema a las partes implicadas, con el fin de dar a conocer las funcionalidades, los datos asociados, factores, restricciones y dependencias que afectan el desarrollo. Por último se definen detalladamente los requisitos que debe satisfacer el sistema en la sección tres.
 
 =============
 Descripción General

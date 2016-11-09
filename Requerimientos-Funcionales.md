@@ -75,3 +75,8 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_FO_06_03 | El sistema deberá permitir modificar la reserva de automóvil del cliente | Alta | 
 | RES_RF_FO_06_04 | El sistema deberá permitir la consulta de las reservas de automóviles del cliente | Alta | 
 | RES_RF_FO_06_05 | El sistema deberá permitir la consulta de disponibilidad de automóviles | Alta |
+| RES_RF_FO_09_01 | El sistema deberá crear una reserva de cruceros | Alta |
+| RES_RF_FO_09_02 | El sistema deberá consultar una reserva de cruceros | Alta |
+| RES_RF_FO_09_03 | El sistema deberá modificar una reserva de cruceros | Alta |
+| RES_RF_FO_09_04 | El sistema deberá eliminar una reserva de cruceros | Alta |
+| RES_RF_FO_09_05 | El sistema deberá permitir consultar la disponibilidad actual existente de cruceros e itinerarios para el servicio de reservas | Alta |

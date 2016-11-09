@@ -21,6 +21,8 @@ En este documento se dispone a cumplir los propósitos que a continuación se pl
 ------------------------------------------------------
 
 El proyecto tendrá como nombre “Reserva”. Este software tiene como tiene como misión llevar toda la gestión de líneas aéreas y como visión suplantar a todos los sistemas actuales. Reserva no solo ofrece funcionalidades desde el punto de vista de líneas aéreas lo que denominamos “BackOffice” sino también desde el punto de vista del usuario  “FrontOffice” ofreciendo a través de distintas tecnologías un mejor soporte y una experiencia de calidad al usuario en general.
+
+
 ------------------------------------------------------
 Definiciones, Acrónimos y Abreviaciones
 ------------------------------------------------------

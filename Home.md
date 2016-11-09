@@ -4,9 +4,9 @@
 
 | N° Módulo   |       Módulo      |      Integrante        |     N° de Grupo    |
 | :---------: |:-----------------:|:-----------------------:|:------------------:|
-| 1 |Módulo de |  |   | 
-| 1 |Módulo de |  |   | 
-| 1 |Módulo de |  |   | 
+| 1 |Módulo de ingreso, seguridad y landing page. | María Angulo | 1 | 
+| 1 |Módulo de ingreso, seguridad y landing page. | David Botello | 1 | 
+| 1 |Módulo de ingreso, seguridad y landing page. | José Angel Soto | 1 | 
 | 2 |Módulo de |  |   |
 | 2 |Módulo de |  |   |
 | 2 |Módulo de |  |   |

@@ -65,5 +65,5 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_FO_19_01 | El sistema deberá permitir la reserva de un automóvil | Alta | 
 | RES_RF_FO_19_02 | El sistema deberá permitir cancelar la reserva de automóvil del cliente | Alta | 
 | RES_RF_FO_19_03 | El sistema deberá permitir modificar la reserva de automóvil del cliente | Alta | 
-| RES_RF_FO_19_03 | El sistema deberá permitir la consulta de las reservas de automóviles del cliente | Alta | 
-| RES_RF_FO_19_03 | El sistema deberá permitir la consulta de disponibilidad de automoviles | Alta |
+| RES_RF_FO_19_04 | El sistema deberá permitir la consulta de las reservas de automóviles del cliente | Alta | 
+| RES_RF_FO_19_05 | El sistema deberá permitir la consulta de disponibilidad de automóviles | Alta |

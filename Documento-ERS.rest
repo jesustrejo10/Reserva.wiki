@@ -64,7 +64,7 @@ BackOffice: sistema encargado de proporcionar apoyo a la gestión administrativa
 
 •	Gestión de aviones y sus características.
 
-•	Gestión de aviones y sus características: Consiste en crear, modificar, activar e inactivar las rutas comerciales que cubriran tanto los aviones como los cruceros, actúan dos roles, Administrador (Crea, modifica, activa e inactiva) y Colocador (Crea y modifica).
+•	Gestión de rutas comerciales: Consiste en crear, modificar, activar e inactivar las rutas comerciales que cubriran tanto los aviones como los cruceros, actúan dos roles, Administrador (Crea, modifica, activa e inactiva) y Colocador (Crea y modifica).
 
 •	Gestión de vuelos y sus características.
 

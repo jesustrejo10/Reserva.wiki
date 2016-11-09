@@ -1,0 +1,64 @@
+
+# Especificación de Estándares
+
+En el sistema Reserva ha definido un estándar para los Requerimientos Funcionales, No Funcionales y para los Casos de uso que se presentan de la siguiente manera : 
+
+## Requerimientos Funcionales: 
+
+El formato para identificar los requerimientos funcionales es el siguiente: **RES_RF_(FO-BO)_NM_NR**
+
+**RES:** Sistema Reserva
+
+**RF:** Requerimientos Funcionales
+
+**(BO - FO):** BackOffice o FrontOffice
+
+**NM:** Número de Módulo
+
+**NR:** Número de Requerimiento Funcional
+
+## Requerimientos No Funcionales:
+
+Para identificar los requerimientos no funcionales es el siguiente: **RES_RNF_NR**
+
+**RES:** Sistema Reserva
+
+**RNF:** Requerimientos No Funcionales
+
+**NR:** Número de Requerimiento No Funcional
+
+
+## Casos de Uso:
+
+El formato para identificar los casos de usos  es el siguiente: **RES_CU_(FO-BO)_NM_NCU**
+
+**RES:** Sistema Reserva
+
+**CU:** Caso de uso
+
+**(BO - FO):** BackOffice o FrontOffice
+
+**NM:** Número de Módulo
+
+**NCU:** Número Caso de Uso
+
+
+## Requerimientos Funcionales
+
+A continuación se describen los requerimientos Funcionales, divididos por Módulos.
+
+### BackOffice 
+
+
+|  Identificador    |      Requerimiento      |     Prioridad     |
+|:-----------------:|:-----------------------:|:-----------------:|
+| RES_RF_(FO-BO)_NM_NR | **BASE**........ | Alta - Media - Baja | 
+| RES_RF_BO_100_00 | **EJEMPLO** El sistema deberá permitir el inicio de Sesión | Alta | 
+
+
+### FrontOffice
+
+|  Identificador    |      Requerimiento      |     Prioridad     |
+|:-----------------:|:-----------------------:|:-----------------:|
+| RES_RF_(FO-BO)_NM_NR | **BASE**........ | Alta - Media - Baja | 
+| RES_RF_FO_100_00 | **EJEMPLO** El sistema deberá permitir el inicio de Sesión | Alta | 

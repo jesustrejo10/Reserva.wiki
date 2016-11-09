@@ -70,9 +70,6 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_FO_04_03 | El sistema deberá permitir al usuario modificar el itinerario de sus vacaciones | Alta | 
 | RES_RF_FO_04_04 | El sistema deberá permitir descargar el itinerario a su vacación | Alta | 
 | RES_RF_FO_04_05 | El sistema deberá permitir eliminar el itinerario de sus vacaciones | Alta | 
-
-|  Identificador    |      Requerimiento      |     Prioridad     |
-|:-----------------:|:-----------------------:|:-----------------:|
 | RES_RF_FO_06_01 | El sistema deberá permitir la reserva de un automóvil | Alta | 
 | RES_RF_FO_06_02 | El sistema deberá permitir cancelar la reserva de automóvil del cliente | Alta | 
 | RES_RF_FO_06_03 | El sistema deberá permitir modificar la reserva de automóvil del cliente | Alta | 

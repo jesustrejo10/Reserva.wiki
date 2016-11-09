@@ -59,31 +59,57 @@ Funciones del Producto
 CADA EQUIPO DEBE AGREGAR UNA PEQUEÑA REFERENCIA QUE DEFINA Y CARACTERICE  SU MÓDULO.
 
 BackOffice: sistema encargado de proporcionar apoyo a la gestión administrativa de una agencia de viajes.
+
 •	Módulo de ingreso, seguridad y landing page.
+
 •	Gestión de aviones y sus características.
+
 •	Gestión de vuelos y sus características.
+
 •	Gestión de caja del restaurante.
+
 •	Módulo para la venta de boletos y ejecución de check-in, incluye el equipaje.
+
 •	Gestión de comida y bebida del vuelo.
+
 •	Gestión de extravío de equipaje.
+
 •	Gestión de automóviles por ciudad.
+
 •	Gestión de hoteles por ciudad.
+
 •	Gestión de restaurantes por ciudad.
+
 •	Gestión de ofertas y paquetes.
+
 •	Gestión de usuarios.
+
 •	Gestión de roles.
+
 •	Gestión de cruceros.
+
 FronOffice: Aplicación Web por medio de la cual los clientes interactuarán con los servicios ofrecidos por la empresa
+
 •	Registro de usuario, autenticación y recuperación de clave.
+
 •	Modulo para la búsqueda y compra de boletos.
+
 •	Modulo de gestión de reclamos.
+
 •	Gestión de planificación de vacaciones.
+
 •	Módulo para la gestión del diario del viaje.
+
 •	Gestión de reserva de automóviles.
+
 •	Gestión de reserva de habitación de hotel.
+
 •	Gestión de reserva de restaurante.
+
 •	Gestión de reserva de cruceros.
+
 •	Gestión de revisión de restaurante u hotel.
+
 
 
 ------------------------------------------------------

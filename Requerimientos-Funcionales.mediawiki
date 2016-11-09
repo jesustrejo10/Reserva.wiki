@@ -1,0 +1,467 @@
+__NOTOC__
+=Especificación de Estándares=
+
+En el sistema Reserva ha definido un estándar para los Requerimientos Funcionales, No Funcionales y para los Casos de uso que se presentan de la siguiente manera : 
+
+'''Requerimientos: '''
+
+El formato para identificar los requerimientos funcionales es el siguiente: RES_RF_(FO-BO)_NM_NR
+
+RES: Sistema Reserva
+
+RF: Requerimientos Funcionales
+
+(BO - FO): BackOffice o FrontOffice
+
+NM: Número de Módulo
+
+NR: Número de Requerimiento Funcional
+
+'''Requerimientos no funcionales:'''
+
+Para identificar los requerimientos no funcionales es el siguiente: RES_RNF_NR
+
+RES: Sistema Reserva
+
+RNF: Requerimientos No Funcionales
+
+NR: Número de Requerimiento No Funcional
+
+
+'''Casos de Uso:'''
+
+El formato para identificar los casos de usos  es el siguiente: RES_CU_(FO-BO)_NM_NCU
+
+RES: Sistema Reserva
+
+CU: Caso de uso
+
+(BO - FO): BackOffice o FrontOffice
+
+NM: Número de Módulo
+
+NCU: Número Caso de Uso
+
+
+=Requerimientos Funcionales=
+
+A continuación se describen los requerimientos Funcionales, divididos por Módulos.
+
+=BackOffice=
+
+----------------------------------------------
+==Módulo DE EJEMPLO 100==
+===Módulo de Gestión de Ingreso==
+Este módulo se encargará del del ingreso al sistema y seguridad... 
+{|
+!ID Requerimiento
+|RES_RF_BO_100_1
+|-
+!Requerimiento
+|El sistema deberá permitir inicio de sesión...
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+----------------------------------------------
+
+==Módulo 1==
+===Módulo de ==
+Este módulo se encargará del .........
+
+{|
+!ID Requerimiento
+|RES_RF_(FO-BO)_NM_NR
+|-
+!Requerimiento
+|El sistema deberá permitir..................
+|-
+!Prioridad del Requerimiento
+|Alta - Media - Baja 
+|}
+
+==Módulo 2==
+===Módulo de ==
+Este módulo se encargará del .........
+
+{|
+!ID Requerimiento
+|RES_RF_(FO-BO)_NM_NR
+|-
+!Requerimiento
+|El sistema deberá permitir..................
+|-
+!Prioridad del Requerimiento
+|Alta - Media - Baja 
+|}
+
+==Módulo 3==
+===Módulo de ==
+Este módulo se encargará del .........
+
+{|
+!ID Requerimiento
+|RES_RF_(FO-BO)_NM_NR
+|-
+!Requerimiento
+|El sistema deberá permitir..................
+|-
+!Prioridad del Requerimiento
+|Alta - Media - Baja 
+|}
+
+
+==Módulo 4==
+===Módulo de ==
+Este módulo se encargará del .........
+
+{|
+!ID Requerimiento
+|RES_RF_(FO-BO)_NM_NR
+|-
+!Requerimiento
+|El sistema deberá permitir..................
+|-
+!Prioridad del Requerimiento
+|Alta - Media - Baja 
+|}
+
+
+==Módulo 5==
+===Módulo de ==
+Este módulo se encargará del .........
+
+{|
+!ID Requerimiento
+|RES_RF_(FO-BO)_NM_NR
+|-
+!Requerimiento
+|El sistema deberá permitir..................
+|-
+!Prioridad del Requerimiento
+|Alta - Media - Baja 
+|}
+
+
+==Módulo 6==
+===Módulo de ==
+Este módulo se encargará del .........
+
+{|
+!ID Requerimiento
+|RES_RF_(FO-BO)_NM_NR
+|-
+!Requerimiento
+|El sistema deberá permitir..................
+|-
+!Prioridad del Requerimiento
+|Alta - Media - Baja 
+|}
+
+
+==Módulo 7==
+===Módulo de ==
+Este módulo se encargará del .........
+
+{|
+!ID Requerimiento
+|RES_RF_(FO-BO)_NM_NR
+|-
+!Requerimiento
+|El sistema deberá permitir..................
+|-
+!Prioridad del Requerimiento
+|Alta - Media - Baja 
+|}
+
+
+==Módulo 8==
+===Módulo de ==
+Este módulo se encargará del .........
+
+{|
+!ID Requerimiento
+|RES_RF_(FO-BO)_NM_NR
+|-
+!Requerimiento
+|El sistema deberá permitir..................
+|-
+!Prioridad del Requerimiento
+|Alta - Media - Baja 
+|}
+
+
+==Módulo 9==
+===Módulo de ==
+Este módulo se encargará del .........
+
+{|
+!ID Requerimiento
+|RES_RF_(FO-BO)_NM_NR
+|-
+!Requerimiento
+|El sistema deberá permitir..................
+|-
+!Prioridad del Requerimiento
+|Alta - Media - Baja 
+|}
+
+
+==Módulo 10==
+===Módulo de ==
+Este módulo se encargará del .........
+
+{|
+!ID Requerimiento
+|RES_RF_(FO-BO)_NM_NR
+|-
+!Requerimiento
+|El sistema deberá permitir..................
+|-
+!Prioridad del Requerimiento
+|Alta - Media - Baja 
+|}
+
+
+==Módulo 11==
+===Módulo de ==
+Este módulo se encargará del .........
+
+{|
+!ID Requerimiento
+|RES_RF_(FO-BO)_NM_NR
+|-
+!Requerimiento
+|El sistema deberá permitir..................
+|-
+!Prioridad del Requerimiento
+|Alta - Media - Baja 
+|}
+
+
+==Módulo 12==
+===Módulo de ==
+Este módulo se encargará del .........
+
+{|
+!ID Requerimiento
+|RES_RF_(FO-BO)_NM_NR
+|-
+!Requerimiento
+|El sistema deberá permitir..................
+|-
+!Prioridad del Requerimiento
+|Alta - Media - Baja 
+|}
+
+
+==Módulo 13==
+===Módulo de ==
+Este módulo se encargará del .........
+
+{|
+!ID Requerimiento
+|RES_RF_(FO-BO)_NM_NR
+|-
+!Requerimiento
+|El sistema deberá permitir..................
+|-
+!Prioridad del Requerimiento
+|Alta - Media - Baja 
+|}
+
+
+==Módulo 14==
+===Módulo de ==
+Este módulo se encargará del .........
+
+{|
+!ID Requerimiento
+|RES_RF_(FO-BO)_NM_NR
+|-
+!Requerimiento
+|El sistema deberá permitir..................
+|-
+!Prioridad del Requerimiento
+|Alta - Media - Baja 
+|}
+
+
+=FrontOffice=
+
+------------------------------------------------------------
+==Módulo DE EJEMPLO 100==
+===Módulo de Gestión de cdiofmwjfaern==
+Este módulo se encargará del .........
+
+
+{|
+!ID Requerimiento
+|TGE_RF_FO_100_1
+|-
+!Requerimiento
+|El sistema deberá permitir ................
+|-
+!Prioridad del Requerimiento
+|Alta 
+|}
+----------------------------------------------------------
+
+
+==Módulo 1==
+===Módulo de ==
+Este módulo se encargará del .........
+
+{|
+!ID Requerimiento
+|RES_RF_(FO-BO)_NM_NR
+|-
+!Requerimiento
+|El sistema deberá permitir..................
+|-
+!Prioridad del Requerimiento
+|Alta - Media - Baja 
+|}
+
+==Módulo 2==
+===Módulo de ==
+Este módulo se encargará del .........
+
+{|
+!ID Requerimiento
+|RES_RF_(FO-BO)_NM_NR
+|-
+!Requerimiento
+|El sistema deberá permitir..................
+|-
+!Prioridad del Requerimiento
+|Alta - Media - Baja 
+|}
+
+==Módulo 3==
+===Módulo de ==
+Este módulo se encargará del .........
+
+{|
+!ID Requerimiento
+|RES_RF_(FO-BO)_NM_NR
+|-
+!Requerimiento
+|El sistema deberá permitir..................
+|-
+!Prioridad del Requerimiento
+|Alta - Media - Baja 
+|}
+
+
+==Módulo 4==
+===Módulo de ==
+Este módulo se encargará del .........
+
+{|
+!ID Requerimiento
+|RES_RF_(FO-BO)_NM_NR
+|-
+!Requerimiento
+|El sistema deberá permitir..................
+|-
+!Prioridad del Requerimiento
+|Alta - Media - Baja 
+|}
+
+
+==Módulo 5==
+===Módulo de ==
+Este módulo se encargará del .........
+
+{|
+!ID Requerimiento
+|RES_RF_(FO-BO)_NM_NR
+|-
+!Requerimiento
+|El sistema deberá permitir..................
+|-
+!Prioridad del Requerimiento
+|Alta - Media - Baja 
+|}
+
+
+==Módulo 6==
+===Módulo de ==
+Este módulo se encargará del .........
+
+{|
+!ID Requerimiento
+|RES_RF_(FO-BO)_NM_NR
+|-
+!Requerimiento
+|El sistema deberá permitir..................
+|-
+!Prioridad del Requerimiento
+|Alta - Media - Baja 
+|}
+
+
+==Módulo 7==
+===Módulo de ==
+Este módulo se encargará del .........
+
+{|
+!ID Requerimiento
+|RES_RF_(FO-BO)_NM_NR
+|-
+!Requerimiento
+|El sistema deberá permitir..................
+|-
+!Prioridad del Requerimiento
+|Alta - Media - Baja 
+|}
+
+
+==Módulo 8==
+===Módulo de ==
+Este módulo se encargará del .........
+
+{|
+!ID Requerimiento
+|RES_RF_(FO-BO)_NM_NR
+|-
+!Requerimiento
+|El sistema deberá permitir..................
+|-
+!Prioridad del Requerimiento
+|Alta - Media - Baja 
+|}
+
+
+==Módulo 9==
+===Módulo de ==
+Este módulo se encargará del .........
+
+{|
+!ID Requerimiento
+|RES_RF_(FO-BO)_NM_NR
+|-
+!Requerimiento
+|El sistema deberá permitir..................
+|-
+!Prioridad del Requerimiento
+|Alta - Media - Baja 
+|}
+
+
+==Módulo 10==
+===Módulo de ==
+Este módulo se encargará del .........
+
+{|
+!ID Requerimiento
+|RES_RF_(FO-BO)_NM_NR
+|-
+!Requerimiento
+|El sistema deberá permitir..................
+|-
+!Prioridad del Requerimiento
+|Alta - Media - Baja 
+|}
+

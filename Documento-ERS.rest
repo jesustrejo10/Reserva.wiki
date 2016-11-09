@@ -98,6 +98,9 @@ FronOffice: Aplicación Web por medio de la cual los clientes interactuarán con
 
 •	Gestión de planificación de vacaciones.
 
+Este módulo se encarga de realizar la planificación de las actividades a realizar por el viajero en sus vacaciones, mediante sus reservas realizadas seleccionando el destino de su vuelo o crucero. Entre sus funcionalidades se encuentran: agregar un itinerario por día de vacación, así como también modificar un itinerario ya existente, eliminarlo y descargarlo.
+
+
 •	Módulo para la gestión del diario del viaje.
 
 •	Gestión de reserva de automóviles.

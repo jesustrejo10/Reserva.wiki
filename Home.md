@@ -69,9 +69,9 @@
 | 6 |Módulo de |  |   |
 | 6 |Módulo de |  |   |
 | 6 |Módulo de |  |   |
-| 7 |Modulo para la gestion de reserva de habitacion de hotel.| Anderson Bracho | 20 |
-| 7 |Modulo para la gestion de reserva de habitacion de hotel.| Maria Gabriela Caceres| 20 |
-| 7 |Modulo para la gestion de reserva de habitacion de hotel.| Roysbert Salinas | 20 |
+| 7 |Módulo para la gestión de reserva de habitación de hotel.| Anderson Bracho | 20 |
+| 7 |Módulo para la gestión de reserva de habitación de hotel.| Maria Gabriela Caceres| 20 |
+| 7 |Módulo para la gestión de reserva de habitación de hotel.| Roysbert Salinas | 20 |
 | 8 |Módulo de |  |   |
 | 8 |Módulo de |  |   |
 | 8 |Módulo de |  |   |

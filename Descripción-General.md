@@ -59,6 +59,7 @@ Se encarga de realizar la planificación de las actividades a realizar por el vi
 •	Módulo para la gestión del diario del viaje.
 
 •	Gestión de reserva de automóviles.
+Se encarga de realizar la reserva de automóviles durante la visita a la ciudad destino del cliente. Entre sus funcionalidades se encuentra: consultar la disponibilidad de automóviles,cancelar reserva, modificar algún dato de la reserva y consultar la(s) reserva(s) que tenga el cliente.
 
 •	Gestión de reserva de habitación de hotel.
 

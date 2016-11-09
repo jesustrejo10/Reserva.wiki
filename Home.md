@@ -75,9 +75,8 @@
 | 8 |Módulo de |  |   |
 | 8 |Módulo de |  |   |
 | 8 |Módulo de |  |   |
-| 9 |Módulo de |  |   |
-| 9 |Módulo de |  |   |
-| 9 |Módulo de |  |   |
+| 9 |Módulo para la gestión de reserva de cruceros | Juan Pablo Méndez | 22 |
+| 9 |Módulo para la gestión de reserva de cruceros | Mario Salazar | 22 |
 | 10 |Módulo para la gestión de revisón (review) de restaurante u hotel | Juan Pablo Ariza | 23 | 
 | 10 |Módulo para la gestión de revisón (review) de restaurante u hotel | Daniel Goncalves | 23 | 
 | 10 |Módulo para la gestión de revisón (review) de restaurante u hotel | Bárbara Rodríguez | 23 | 

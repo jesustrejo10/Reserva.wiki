@@ -60,6 +60,11 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
+| RES_RF_(FO-BO)_NM_NR | **BASE**........ | Alta - Media - Baja | 
+| RES_RF_FO_100_00 | **EJEMPLO** El sistema deberá permitir el inicio de Sesión | Alta |
+
+|  Identificador    |      Requerimiento      |     Prioridad     |
+|:-----------------:|:-----------------------:|:-----------------:|
 | RES_RF_FO_04_01 | El sistema deberá permitir al usuario agregar un itinerario a sus vacaciones | Alta | 
 | RES_RF_FO_04_02 | El sistema deberá permitir al usuario consultar el itinerario de sus vacaciones | Alta | 
 | RES_RF_FO_04_03 | El sistema deberá permitir al usuario modificar el itinerario de sus vacaciones | Alta | 
@@ -68,8 +73,6 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
-| RES_RF_(FO-BO)_NM_NR | **BASE**........ | Alta - Media - Baja | 
-| RES_RF_FO_100_00 | **EJEMPLO** El sistema deberá permitir el inicio de Sesión | Alta |
 | RES_RF_FO_06_01 | El sistema deberá permitir la reserva de un automóvil | Alta | 
 | RES_RF_FO_06_02 | El sistema deberá permitir cancelar la reserva de automóvil del cliente | Alta | 
 | RES_RF_FO_06_03 | El sistema deberá permitir modificar la reserva de automóvil del cliente | Alta | 

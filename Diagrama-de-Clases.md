@@ -1,4 +1,4 @@
-A continuación se muestran los diagramas de Casos de Uso 
+A continuación se muestran los diagramas de Clases
 
 #BackOffice
 

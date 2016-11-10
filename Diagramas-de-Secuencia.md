@@ -11,7 +11,8 @@
 ### Módulo de 
 
 ##Modulo 4
-### Módulo de 
+### Módulo de Gestion de vuelos
+[ ![Diagrama Caso de Uso M04] (http://i.imgur.com/v44maWV.png) ](http://i.imgur.com/v44maWV.png)
 
 ##Modulo 5
 ### Módulo de 

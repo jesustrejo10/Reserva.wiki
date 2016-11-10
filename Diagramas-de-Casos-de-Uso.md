@@ -101,7 +101,9 @@ Ese link es el que copiaran tal cual en donde va el URL q aparece al editar el w
 [ ![Diagrama Caso de Uso M3] (https://i.imgur.com/lYrlpQH.png) ](https://i.imgur.com/lYrlpQH.png)
 
 ##Modulo 4
-### Módulo de 
+### Módulo para la gestión de planificación de vacaciones (itinerario)
+[ ![Diagrama Caso de Uso M4] (http://i.imgur.com/zw2THlv.png) 
+
 
 ##Modulo 5
 ### Módulo de 

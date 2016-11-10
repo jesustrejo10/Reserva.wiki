@@ -46,6 +46,8 @@ Este módulo se encargará de gestionar todas las operaciones referentes a los v
 
 •	Gestión de hoteles por ciudad.
 
+En este módulo se manejan las operaciones agregar (o registrar), consultar, modificar y eliminar hoteles. Para este módulo el actor principal es el administrador, el cual se encarga de llevar a cabo las 4 operaciones antes mencionadas, mientras que el operador solo puede realizar consultas de los hoteles. 
+
 •	Gestión de restaurantes por ciudad.
 
 Este módulo permite agregar, editar, consultar y eliminar la información básica de los restaurantes asociados por cada ciudad, y consiste en un submódulo de administración y de un submódulo para el webservice que ofrece esta información a los demás módulos. Los actores involucrados en este módulo son el Administrador, el Cargador y el Operador.

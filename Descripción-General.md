@@ -56,6 +56,11 @@ En este módulo se podrán manejar acciones como agregar, editar y consultar avi
 
 •	Modulo de gestión de reclamos.
 
+Este módulo está conformado por dos áreas, la primera la del usuario que requiere realizar  diversas operaciones relacionadas con algún  reclamo o queja por cualquier  eventualidad anómala que se pudiese presentar con respecto   a los servicios que presta  el portal.
+
+La otra área que abarca el módulo de  reclamos es la relacionada con la administración de los reclamos generados  por los usuarios y la respuesta que se le da a los mismos por parte de los administradores del sistema
+
+
 •	Gestión de planificación de vacaciones.
 
 Se encarga de realizar la planificación de las actividades a realizar por el viajero en sus vacaciones, mediante sus reservas realizadas seleccionando el destino de su vuelo o crucero. Entre sus funcionalidades se encuentran: agregar un itinerario por día de vacación, así como también modificar un itinerario ya existente, eliminarlo y descargarlo.

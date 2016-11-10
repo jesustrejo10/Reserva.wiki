@@ -1,7 +1,7 @@
 ﻿
 # Especificación de Estándares
 
-En el sistema Reserva ha definido un estándar para los Requerimientos Funcionales, No Funcionales y para los Casos de uso que se presentan de la siguiente manera : 
+En el sistema **RESERVA** se ha definido un estándar para los Requerimientos Funcionales, No Funcionales y para los Casos de uso que se presentan de la siguiente manera: 
 
 ## Requerimientos Funcionales: 
 
@@ -9,9 +9,9 @@ El formato para identificar los requerimientos funcionales es el siguiente: **RE
 
 **RES:** Sistema Reserva
 
-**RF:** Requerimientos Funcionales
+**RF:** Requerimiento Funcional
 
-**(BO - FO):** BackOffice o FrontOffice
+**(BO - FO):** BackOffice o FrontOffice, según aplique
 
 **NM:** Número de Módulo
 
@@ -23,7 +23,7 @@ Para identificar los requerimientos no funcionales es el siguiente: **RES_RNF_NR
 
 **RES:** Sistema Reserva
 
-**RNF:** Requerimientos No Funcionales
+**RNF:** Requerimiento No Funcional
 
 **NR:** Número de Requerimiento No Funcional
 
@@ -53,6 +53,8 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_(FO-BO)_NM_NR | **BASE**........ | Alta - Media - Baja | 
 | RES_RF_BO_100_00 | **EJEMPLO** El sistema deberá permitir el inicio de Sesión | Alta |
 
+####Módulo 1
+
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
 | RES_RF_BO_01_01 | El sistema deberá permitir el inicio de sesión, a traves de un nombre de usuario y una contraseña |Alta|
@@ -61,6 +63,16 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_BO_01_04 | El sistema debe permitir la recuperacion de la contraseña del usuario |Alta|
 | RES_RF_BO_01_05 | El sistema deberá permitir una sesion activa por usuario unicamente |Alta|
 | RES_RF_BO_01_06 | El sistema deberá redirigir al usuario tras el login a una pagina de inicio desde donde acceder a todos los modulos |Alta|
+
+####Módulo 2
+
+|  Identificador    |      Requerimiento      |     Prioridad     |
+|:-----------------:|:-----------------------:|:-----------------:|
+
+####Módulo 3
+
+|  Identificador    |      Requerimiento      |     Prioridad     |
+|:-----------------:|:-----------------------:|:-----------------:|
 | RES_RF_BO_03_01 | El sistema deberá permitir al usuario la creación de rutas comerciales. |Alta|
 | RES_RF_BO_03_02 | El sistema deberá permitir al usuario la modificación de rutas comerciales. |Alta|
 | RES_RF_BO_03_03 | El sistema deberá permitir al usuario la activación de rutas comerciales. |Alta|

@@ -111,7 +111,7 @@ Ese link es el que copiaran tal cual en donde va el URL q aparece al editar el w
 
 ##Modulo 5
 ### Módulo para la gestión del Diario de Viaje
-[ !Diagrama Caso de Uso M5] (http://i.imgur.com/l9HS62H.png)
+[ ![Diagrama Caso de Uso M5] (http://i.imgur.com/l9HS62H.png)
 
 ##Modulo 6
 ### Módulo para la gestión de reserva de automóviles 

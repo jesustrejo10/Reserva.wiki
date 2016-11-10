@@ -176,7 +176,7 @@ Este módulo se encarga del registro, edición y consulta de aviones con sus car
 |}
 {|
 !Caso de Uso
-|CU_B0_4_4 (Deshabilitar avión).
+|CU_B0_2_4 (Deshabilitar avión).
 |-
 !colspan="2"|Precondiciones
 |-
@@ -217,6 +217,51 @@ Este módulo se encarga del registro, edición y consulta de aviones con sus car
 #1. El actor le da clic al botón de atrás y regresa a la opción anterior. 
 #2. El actor le da clic al botón de cancelar y regresa a la opción anterior. 
 #3. El sistema no puede deshabilitar el avión y muestra un mensaje de error de confirmación “El avión no se pudo deshabilitar”.
+|-
+|}
+{|
+!Caso de Uso
+|CU_B0_2_5 (Deshabilitar avión).
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Conexión de Red.
+#2. Debe existir el avión a Habilitar.
+#3. El usuario tiene que estar registrado en el sistema como administrador.
+
+|-
+!Condición Final del Éxito
+|Habilitar el avión con éxito
+|-
+!Condición Final de Fallo
+|Que no se habilite el avión. 
+|-
+!Actor Primario
+|
+*Administrador
+|-
+!Disparador 
+|Seleccionar la opción “Gestión de Avión” → ”Editar avión” →”Habilitar avión”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor ingresa en el sistema.
+#2. El actor ingresa en la opción avión
+#3. El actor selecciona Editar avión
+#4. El sistema muestra una ventana desplegable con las características del avión.
+#5. El actor da clic en un botón de Habilitar avión.
+#6. El sistema  muestra un mensaje de confirmación.
+#7. El actor hace clic en Aceptar.
+#8. Se habilita el avión y muestra mensaje “realizado con éxito”.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#1. El actor le da clic al botón de atrás y regresa a la opción anterior. 
+#2. El actor le da clic al botón de cancelar y regresa a la opción anterior. 
+#3. El sistema no puede habilitar el avión y muestra un mensaje de error de confirmación “El avión no se pudo habilitar”.
 |-
 |}
 
@@ -2853,9 +2898,9 @@ Este es un módulo  que se basa en comentarios, calificaciones, opiniones, fotos
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
-# Haber accedido al sistema como usuario.
-# Haber creado una reserva en el Hotel que se desea reseñar.
-# Haber confirmado una reserva en el Hotel que se desea reseñar.
+#1 Haber accedido al sistema como usuario.
+#2 Haber creado una reserva en el Hotel que se desea reseñar.
+#3 Haber confirmado una reserva en el Hotel que se desea reseñar.
 
 |-
 !Condición Final del Éxito

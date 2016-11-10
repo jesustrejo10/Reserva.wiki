@@ -5875,3 +5875,181 @@ Este es un módulo  que se basa en comentarios, calificaciones, opiniones, fotos
 |colspan="2"|
 3.1. El actor puede regresar a la vista anterior. 
 |}
+
+==Modulo 14==
+=== Módulo para el Registro, autenticación y restauración de contraseña del Usuario.===
+Este es un módulo que permite al usuario que acceda al portal, crear una cuenta propia registrando sus datos personales, también permite la validación de la sesión para iniciar y navegar en el portal como un usuario específico y recuperar la contraseña en caso de haber sido olvidada o comprometida.
+
+{|
+!Caso de Uso
+|RES_CU_FO_14_1 (Registrar Usuario)
+|-
+!colspan="2"|Precondiciones
+|- 
+|colspan="2"|
+# Haber ingresado al Sistema Reserva.
+# Haber ingresado al módulo de Registro.
+
+|-
+!Condición Final del Éxito
+|El usuario se creó con éxito.
+|-
+!Condición Final de Fallo
+|El usuario no se pudo crear.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|El actor hace click en el botón “Registrarse”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor llena los campos solicitados para el registro.
+# El actor hace click en el botón “Registrarse” para enviar los datos.
+# El sistema valida los campos y verifica que el usuario no exista en BD.
+# El sistema realiza la inserción de los datos en la DB.
+# El sistema envía al usuario un mensaje de registro exitoso.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+3.1 El sistema detecta campos inválidos y lo notifica al actor 
+3.2 El sistema encuentra que el usuario ya está registrado y notifica al actor
+|-
+|}
+
+{|
+!Caso de Uso
+|RES_CU_FO_14_2 (Autenticar Usuario)
+|-
+!colspan="2"|Precondiciones
+|- 
+|colspan="2"|
+# Haber ingresado al Sistema Reserva.
+# Haber ingresado al módulo de Autenticación.
+
+|-
+!Condición Final del Éxito
+|El usuario ingresó con éxito.
+|-
+!Condición Final de Fallo
+|El usuario no pudo ingresar.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|El actor hace click en el botón “Iniciar Sesión”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor llena los campos solicitados para el inicio de sesión
+# El actor hace click en el botón “Iniciar Sesión” para enviar los datos
+# El sistema valida los campos y verifica que el usuario exista en BD
+# El sistema inicia la sesión del usuario
+# El actor navega por el portal con su sesión
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+3.1 El sistema detecta campos inválidos y lo notifica al actor 
+3.2 El sistema encuentra que el usuario no está registrado y notifica al actor
+|-
+|}
+
+{|
+!Caso de Uso
+|RES_CU_FO_14_3 (Recuperar contraseña mediante el correo)
+|-
+!colspan="2"|Precondiciones
+|- 
+|colspan="2"|
+# Haber ingresado al Sistema Reserva.
+# Haber ingresado al módulo de Recuperación de contraseña.
+
+|-
+!Condición Final del Éxito
+|El usuario recupera su contraseña.
+|-
+!Condición Final de Fallo
+|El usuario no recupera su contraseña.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|El actor hace click en el botón “Recuperar Contraseña”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor llena los campos solicitados para la recuperación
+# El actor selecciona la opción de recuperar por correo electrónico
+# El actor hace click en el botón “Recuperar contraseña” para enviar los datos
+# El sistema valida los campos y verifica el correo en la BD
+# El sistema envía un correo al usuario con su contraseña temporal
+# El actor ingresa al sistema con su contraseña temporal
+# El sistema envía al usuario a la vista de cambio de contraseña
+# El actor cambia su contraseña por una nueva
+# El sistema actualiza la nueva contraseña del usuario en la BD
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+4.1 El sistema detecta campos inválidos y lo notifica al actor
+4.2 El sistema encuentra que el usuario no está registrado y notifica al actor
+|-
+|}
+
+{|
+!Caso de Uso
+|RES_CU_FO_14_4 (Recuperar contraseña mediante pregunta secreta)
+|-
+!colspan="2"|Precondiciones
+|- 
+|colspan="2"|
+# Haber ingresado al Sistema Reserva.
+# Haber ingresado al módulo de Recuperación de contraseña.
+
+|-
+!Condición Final del Éxito
+|El usuario recupera su contraseña.
+|-
+!Condición Final de Fallo
+|El usuario no recupera su contraseña.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|El actor hace click en el botón “Recuperar Contraseña”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor llena los campos solicitados para la recuperación
+# El actor selecciona la opción de recuperar por pregunta secreta
+# El actor hace click en el botón “Recuperar contraseña” para enviar los datos
+# El sistema valida los campos y verifica el correo en la BD
+# El sistema valida la respuesta a la pregunta secreta del usuario
+# El sistema envía al usuario a la vista de cambio de contraseña
+# El actor cambia su contraseña por una nueva
+# El sistema actualiza la nueva contraseña del usuario en la BD
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+4.1 El sistema detecta campos inválidos y lo notifica al actor
+4.2 El sistema encuentra que el usuario no está registrado y notifica al actor
+|-
+|}
+

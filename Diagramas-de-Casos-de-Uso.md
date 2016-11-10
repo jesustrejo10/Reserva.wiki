@@ -1,6 +1,6 @@
 A continuación se muestran los diagramas de Casos de Uso
 
-#BackOffice
+
 
 ##PASOS A SEGUIR PARA AGREGAR IMAGENES
 
@@ -27,7 +27,7 @@ Esperan q carguen y le dan click en la imagen y seleccionan el link en la opcion
 [ ![Ejemplo4] (http://i.imgur.com/8LykW18.png) ](http://i.imgur.com/8LykW18.png)
 
 Ese link es el que copiaran tal cual en donde va el URL q aparece al editar el wiki...(Cualquier cosa vean el Módulo 10 de FO)
-
+#BackOffice
 ##Modulo 1
 ### Módulo de ingreso, seguridad y landing page
 [ ![Diagrama Caso de Uso M01] (http://i.imgur.com/Bp5Yay9.png) ](http://i.imgur.com/Bp5Yay9.png)

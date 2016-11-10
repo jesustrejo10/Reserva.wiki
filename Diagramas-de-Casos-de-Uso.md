@@ -69,7 +69,8 @@
 
 
 ##Modulo 1
-### Módulo de 
+### Módulo de Registro, Autenticación y Recuperación de contraseña
+[ ![Diagrama Caso de Uso M1] (http://i.imgur.com/6yoOnfv.png) ](http://i.imgur.com/6yoOnfv.png)
 
 ##Modulo 2
 ### Módulo para la búsqueda y reserva de boletos

@@ -83,7 +83,8 @@ Ese link es el que copiaran tal cual en donde va el URL q aparece al editar el w
 ### Módulo de 
 
 ##Modulo 3
-### Módulo de 
+### Módulo de gestión de reclamos
+[ ![Diagrama Caso de Uso M16] (https://i.imgur.com/lYrlpQH.png) ](https://i.imgur.com/lYrlpQH.png)
 
 ##Modulo 4
 ### Módulo de 

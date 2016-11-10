@@ -124,10 +124,10 @@
    + [MODULO 8][diagramaclasemodulo8]
    + [MODULO 9][diagramaclasemodulo9]
    + [MODULO 10][diagramaclasemodulo10]
-   + [MODULO 11][diagramaclasemodulo10]
-   + [MODULO 12][diagramaclasemodulo10]
-   + [MODULO 13][diagramaclasemodulo10]
-   + [MODULO 14][diagramaclasemodulo10]
+   + [MODULO 11][diagramaclasemodulo11]
+   + [MODULO 12][diagramaclasemodulo12]
+   + [MODULO 13][diagramaclasemodulo13]
+   + [MODULO 14][diagramaclasemodulo14]
 * [FrontOffice][frontCL]
    + [MODULO 1][diagramaclasemodulo1F]
    + [MODULO 2][diagramaclasemodulo2F]
@@ -251,29 +251,17 @@
 
 [frontCL]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#frontoffice
 
-[diagramaclasemodulo1]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-1-1
-[diagramaclasemodulo2]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-2-1
-[diagramaclasemodulo3]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-3-1
-[diagramaclasemodulo4]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-4-1
-[diagramaclasemodulo5]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-5-1
-[diagramaclasemodulo6]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-6-1
-[diagramaclasemodulo7]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-7-1
-[diagramaclasemodulo8]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-8-1
-[diagramaclasemodulo9]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-9-1
-[diagramaclasemodulo10]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-10-1
+[diagramaclasemodulo1F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-1-1
+[diagramaclasemodulo2F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-2-1
+[diagramaclasemodulo3F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-3-1
+[diagramaclasemodulo4F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-4-1
+[diagramaclasemodulo5F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-5-1
+[diagramaclasemodulo6F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-6-1
+[diagramaclasemodulo7F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-7-1
+[diagramaclasemodulo8F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-8-1
+[diagramaclasemodulo9F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-9-1
+[diagramaclasemodulo10F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-10-1
 
 
 
 [diagramasecuenciadas]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia
-
-
-[diagramasecuenciamodulo1]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia#modulo-1
-[diagramasecuenciamodulo2]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia#modulo-2
-[diagramasecuenciamodulo3]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia#modulo-3
-[diagramasecuenciamodulo4]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia#modulo-4
-[diagramasecuenciamodulo5]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia#modulo-5
-[diagramasecuenciamodulo6]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia#modulo-6
-[diagramasecuenciamodulo7]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia#modulo-7
-[diagramasecuenciamodulo8]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia#modulo-8
-[diagramasecuenciamodulo9]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia#modulo-9
-[diagramasecuenciamodulo10]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia#modulo-10

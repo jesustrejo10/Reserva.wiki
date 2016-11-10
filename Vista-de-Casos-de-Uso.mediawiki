@@ -2045,8 +2045,8 @@ Este módulo se encarga de la creación, modificación, eliminación y visualiza
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
-#1. Poseer una cuenta con el rol administrador. 
-#2. Haber ingresado al Sistema de Gestión de Usuarios.
+# Poseer una cuenta con el rol administrador. 
+# Haber ingresado al Sistema de Gestión de Usuarios.
 |-
 !Condición Final del Éxito
 | El actor agrega un usuario con éxito. 

@@ -44,6 +44,8 @@ Este módulo permite agregar, editar, consultar y eliminar la información bási
 
 •	Gestión de ofertas y paquetes.
 
+Este módulo se encarga de gestionar las ofertas y paquetes que serán ofrecidos. Es decir, permitirá la consulta, modificación, activación y desactivación de los mismos.
+
 •	Gestión de usuarios.
 
 •	Gestión de roles.

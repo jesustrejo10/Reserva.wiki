@@ -42,12 +42,219 @@ Este módulo se encarga del inicio de sesión..........
 
 ==Módulo 1==
 === Módulo para la ===
-Este módulo se encarga del 
+Este módulo se encarga del del ingreso al BackOffice del sistema, asi como de su
+seguridad mediante tecnicas de encriptamiento y un servicio de login.
 
+{|
+!Caso de Uso
+|RES_CU_BO_01_1 (Iniciar sesión)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+|-
+!Condición Final del Éxito
+|Ingreso del Usuario al Sistema.
+|-
+!Condición Final de Fallo
+|El usuario no logre ingresar al sistema.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|Introduce su “Usuario” y “Contraseña” y luego selecciona la opción “Aceptar”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario introduce su Usuario y Contraseña y luego selecciona la opción Aceptar.
+# El sistema despliega el Dashboard inicial desde donde se accede a los distintos módulos. El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# 1-A. El Usuario o el Password introducido es incorrecto.
+# 1-A1. El sistema muestra un mensaje informativo “Usuario o Contraseña Incorrecta”.
+
+|-
+|}
+
+{|
+!Caso de Uso
+|RES_CU_BO_01_2 (Cerrar de sesión)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Sesión del usuario activa.
+
+|-
+!Condición Final del Éxito
+|Sesión de usuario cerrada.
+|-
+!Condición Final de Fallo
+|No se logra realizar el cierre de la sesion del usuario.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|El usuario selecciona la opción “Cerrar Sesión”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona la opción “Cerrar Sesión”.
+# El sistema cierra la sesion y muestra un mensaje indicando “Sesión Cerrada”. El CU termina.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+No existen extensiones para este caso de uso
+|-
+|}
+
+{|
+!Caso de Uso
+|RES_CU_BO_01_3 (Recuperar contraseña)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Usuario registrado en el sistema.
+
+|-
+!Condición Final del Éxito
+|El usuario modifica su contraseña.
+|-
+!Condición Final de Fallo
+|La contraseña del usuario no se modifica.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|Seleccionar la opción “Recuperar contraseña” y seguidamente introducir nombre de usuario.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona la opción “Recuperar contraseña” e introduce su nombre de Usuario.
+# El sistema despliega una caja donde el usuario debe introducir su correo electronico y un código de verificacion/activacion.
+# El usuario presiona la opción “Aceptar”.
+# El sistema despliega un formulario donde debe introducir su nueva contraseña y confirmarla.
+# El usuario introduce la nueva contraseña y selecciona el boton “Aceptar”.
+# El sistema despliega nuevamente el formulario de “Inicio de Sesión”. El CU termina.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# 1-A. El nombre de usuario introducido no está registrado en la base de datos del sistema.
+# 1-A1. El sistema despliega un mensaje indicando que “El nombre de usuario introducido no existe”.
+# 2-A. El código de activación o el correo introducido son invalidos.
+# 2-A1. El sistema despliega un mensaje indicando “Datos invalidos”.
+# 3-A. La contraseña de confirmacion es distinta a la contraseña que se quiere cambiar.
+# 3-A1. El sistema despliega un mensaje informando que las contraseñas deben ser iguales.       
+
+|-
+|}
+
+{|
+!Caso de Uso
+|RES_CU_BO_01_4 (Verificar Usuario)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# El nombre de usuario y la contraseña han sido introducidas.
+
+|-
+!Condición Final del Éxito
+|El Usuario es verificado.
+|-
+!Condición Final de Fallo
+|El usuario no puede ser verificado
+|-
+!Actor Primario
+|
+*Sistema.
+|-
+!Disparador 
+|El sistema recibe el “Usuario” y “Password” de un usuario determinado.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El sistema recibe el nombre de usuario y la contraseña de un usuario del sistema.
+# El sistema verifica que el usuario existe en la base de datos. 
+# El sistema corrobora que el password pertenece a dicho nombre de usuario. El CU termina.
+
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# 1-A. El Usuario no existe en el sistema o la contraseña recibida es incorrecta.
+# 1-A1. El sistema prohibe el ingreso del usuario al sistema.
+  
+
+|-
+|}
+
+{|
+!Caso de Uso
+|RES_CU_BO_01_5 (Gestionar aplicación)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Usuario verificado.
+# Login exitoso
+
+
+|-
+!Condición Final del Éxito
+|Se ingresa a la página de inicio.
+|-
+!Condición Final de Fallo
+|El usuario no tiene acceso a los módulos del sistema.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+| Verificación de usuario.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El sistema verifica al usuario para su ingreso al sistema.
+# El sistema despliega la pagina de inico desde donde se accede a los distintos módulos del mismo. El CU termina.
+
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+No existen extensiones para este caso de uso.       
+
+|-
+|}
 
 
 ==Módulo 2==
-=== Módulo para la Gestión de aviones y sus caracaterísticas===
+=== Módulo para la ===
 Este módulo se encarga del 
 
 
@@ -68,10 +275,10 @@ Este módulo se encarga del registro de vuelos con sus respectivas escalas y con
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
-#1. Conexión de Red.
-#2. El usuario debe registrarse como administrador
-#3. Registro previo de aviones y sus características.
-#4. El usuario seleccionó la opción de registrar vuelo.
+# Conexión de Red.
+# El usuario debe registrarse como administrador
+# Registro previo de aviones y sus características.
+# El usuario seleccionó la opción de registrar vuelo.
 
 |-
 !Condición Final del Éxito
@@ -91,10 +298,10 @@ Este módulo se encarga del registro de vuelos con sus respectivas escalas y con
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#1. El Administrador selecciona la opción Gestión de Vuelos → Agregar Vuelos
-#2. El sistema despliega la interfaz de Agregar Vuelos.
-#3. El Administrador ingresa los datos para agregar el vuelo (Código de vuelo, cliente, fecha del vuelo, origen, destino, hora, avión indicado).
-#4. El Administrador presiona el botón agregar, el sistema valida que todos los campos del formulario están llenos, se registra el vuelo en la base de datos. El caso de uso termina.
+# El Administrador selecciona la opción Gestión de Vuelos → Agregar Vuelos
+# El sistema despliega la interfaz de Agregar Vuelos.
+# El Administrador ingresa los datos para agregar el vuelo (Código de vuelo, cliente, fecha del vuelo, origen, destino, hora, avión indicado).
+# El Administrador presiona el botón agregar, el sistema valida que todos los campos del formulario están llenos, se registra el vuelo en la base de datos. El caso de uso termina.
 
 |-
 !colspan="2"|Extensiones
@@ -245,102 +452,8 @@ Este módulo se encarga del registro de vuelos con sus respectivas escalas y con
 |}
 
 ==Módulo 5==
-=== Módulo para la venta de boletos y ejecución de check-in, incluyendo el equipaje ===
-Este módulo se encarga de la gestión de boletos en su totalidad.
-
-{|
-!Caso de Uso
-|RES_CU_BO_5_1 (Crear Boleto)
-|-
-!colspan="2"|Precondiciones
-|-
-|colspan="2"|
-#1. El actor debe haber accedido al sistema como usuario.
-|-
-!Condición Final del Éxito
-|Se emite un boleto aéreo.
-|-
-!Condición Final de Fallo
-|No se emite el boleto aéreo.
-|-
-!Actor Primario
-|
-*Administrador.
-*Operador.
-|-
-!Disparador 
-|Seleccionar el botón de emisión/creación de boleto
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-#1. El actor selecciona “crear boleto” dentro de la pestaña de vuelos.
-#2. El sistema indica los parámetros necesarios para la búsqueda de vuelos (origen/destino, fecha partida/regreso, tipo de boleto, escalas, hora de vuelo, tipo de pasajero y si el boleto es “ida” o “ida y vuelta”).
-#3. El actor procede a ingresar los datos solicitados.
-#4. El sistema procede a la verificación de los datos, y muestra el detalle de los posibles vuelos. Adicionalmente se #incluye el monto a pagar en cada uno de ellos.
-#5. El actor selecciona el vuelo deseado.
-#6. El sistema retorna un mensaje con el detalle del vuelo y el costo incluyendo (tarifa aeroportuarias, comisiones, entre otros).
-#7. El actor selecciona reservar.
-#8. El sistema provee la plataforma de pago del boleto.
-#9. El actor ingresa los datos necesarios para formalizar el pago.
-#10. El sistema verifica el pago, y emite mensaje de resultados. Además emite el boleto con opción de envío por correo electrónico, guardar archivo o impresión.
-
-
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-#1.1 El usuario presiona el botón cancelar, por ende el caso de uso termina.
-#3.1 Omisión de un parámetro obligatorio, se despliega un mensaje de error, regresar al paso 3.
-#3.2 El usuario introduce un valor incorrecto, se despliega un mensaje de error, volver al paso 3.
-#4.1 No coinciden los parámetros de búsqueda con algún boleto en la base de datos, se despliega un mensaje de error, el caso de uso termina.
-#9.1 Omisión de un parámetro obligatorio, se despliega un mensaje de error, regresar al paso 9.
-#9.2 El usuario introduce un valor incorrecto, se despliega un mensaje de error, volver al paso 9.
-#10.1 El pago no pudo ser procesado, emitir mensaje de error y regresar al paso 8.
-|-
-|}
-
-{|
-!Caso de Uso
-|RES_CU_BO_5_2 (Consultar Boleto)
-|-
-!colspan="2"|Precondiciones
-|-
-|colspan="2"|
-#1. El actor debe haber accedido al sistema como usuario.
-#2. El boleto en cuestión debe existir en el sistema previamente.
-|-
-!Condición Final del Éxito
-|Se visualizan los detalles del boleto
-|-
-!Condición Final de Fallo
-|La visualización de los detalles del boleto no pudo proceder.
-|-
-!Actor Primario
-|
-*Administrador.
-*Operador.
-|-
-!Disparador 
-|Seleccionar el botón de consulta de boleto
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-#1. El actor selecciona consulta de boleto dentro de la pestaña de vuelos.
-#2. El sistema indica los parámetros necesarios para la búsqueda del boleto (tanto el nombre y apellido del pasajero, como el código de boleto/reserva.
-#3. El actor procede a ingresar los datos solicitados.
-#4. El sistema procede a la verificación de los datos, y muestra el detalle del boleto incluyendo fechas de partida y de llegada, origen y destino, hora de vuelo, vuelo, entre otros. 
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-#1.1 El usuario presiona el botón cancelar, por ende el caso de uso termina.
-#3.1 Omisión de un parámetro obligatorio, se despliega un mensaje de error, regresar al paso 3.
-#3.2 El usuario introduce un valor incorrecto, se despliega un mensaje de error, volver al paso 3.
-#4.1 No coinciden los parámetros de búsqueda con algún boleto en la base de datos, se despliega un mensaje de error, el caso de uso termina.
-|-
-|}
+=== Módulo para la ===
+Este módulo se encarga del 
 
 
 ==Módulo 6==
@@ -349,479 +462,13 @@ Este módulo se encarga del
 
 
 ==Módulo 7==
-=== Módulo para la gestión de extravío de equipaje.  ===
-Este módulo se encarga de solventar los extravíos de equipaje.
+=== Módulo para la ===
+Este módulo se encarga del 
 
-{|
-!Caso de Uso
-|RES_CU_BO_07_1 (Agregar extravío de equipaje)
-|-
-!colspan="2"|Precondiciones
-|-
-|colspan="2"|
-#1. Haber accedido al sistema como operador.
-#2. Haber recibido un reclamo de tipo extravío de equipaje.
-|-
-!Condición Final del Éxito
-|El extravío se creó con éxito.
-|-
-!Condición Final de Fallo
-|El extravío no se pudo crear.
-|-
-!Actor Primario
-|
-*Operador.
-|-
-!Disparador 
-|El actor le da clic al botón de agregar extravío.
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-#1. El actor cliquea en el perfil de extravío de equipaje, el botón agregar un extravío.
-#2. El actor usa un método, para extraer los datos del formulario de los reclamos de tipo equipaje, y cargarlos en una tabla, cliqueando en cargar extravío.
-#3. El sistema verifica la información del formulario, crea el extravío de equipaje y envía un mensaje de éxito al actor. 
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-#2.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
-#3.1. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique error y lo envíe nuevamente.
-|-
-|}
-
-{|
-!Caso de Uso
-|RES_CU_BO_07_2 (Modificar extravío de equipaje)
-|-
-!colspan="2"|Precondiciones
-|-
-|colspan="2"|
-#1. Haber accedido al sistema como operador.
-#2. Haber creado un extravío de equipaje.
-|-
-!Condición Final del Éxito
-|El extravío se modificó con éxito.
-|-
-!Condición Final de Fallo
-|El extravío no se pudo modificar.
-|-
-!Actor Primario
-|
-*Operador.
-|-
-!Disparador 
-|El actor le da clic al botón de modificar extravío de equipaje.
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-#1. El actor cliquea en el perfil de extravío de equipaje, el botón editar un extravío.
-#2. El sistema muestra el formulario de editar un extravío.
-#3. El actor modifica los datos del formulario, da clic al botón editar extravío.
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-#2.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
-#3.1. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique error y lo envíe nuevamente.
-|-
-|}
-
-{|
-!Caso de Uso
-|RES_CU_BO_07_3 (Consultar extravío de equipaje)
-|-
-!colspan="2"|Precondiciones
-|-
-|colspan="2"|
-#1. Haber accedido al sistema como operador.
-#2. Haber creado un extravío de equipaje.
-|-
-!Condición Final del Éxito
-|Consultar un extravío de equipaje con éxito.
-|-
-!Condición Final de Fallo
-|No se pudo consultar el extravío de equipaje.
-|-
-!Actor Primario
-|
-*Operador.
-|-
-!Disparador 
-|El actor le da clic al botón de Consultar extravío de equipaje.
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-#1. El actor ingresa en el perfil de extravío de equipaje.
-#2. El actor ingresa en la tabla que contiene todos los extravíos.
-#3. El actor realiza una búsqueda en el campo Buscar.
-#4. El actor da clic en el botón de Consultar extravío.
-#5. La página muestra el resultado de la búsqueda
-#6. El actor hace clic en Observar extravío.
-#7. La página muestra los datos de ese extravío.
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-#2.1. El actor le da clic al botón de atrás y regresa a la vista anterior. 
-#4.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
-#7.1. La página no puede mostrar el extravío y muestra de un mensaje de error.
-
-|-
-|}
-
-{|
-!Caso de Uso
-|RES_CU_BO_07_4 (Eliminar extravío de equipaje)
-|-
-!colspan="2"|Precondiciones
-|-
-|colspan="2"|
-#1. Haber accedido al sistema como operador.
-#2. Haber creado un extravío de equipaje.
-
-|-
-!Condición Final del Éxito
-|Eliminar un extravío de equipaje con éxito.
-|-
-!Condición Final de Fallo
-|No se pudo eliminar el extravío de equipaje.
-|-
-!Actor Primario
-|
-*Operador.
-|-
-!Disparador 
-|El actor le da clic al botón de Eliminar extravío de equipaje.
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-#1. El actor ingresa en el perfil del extravío de equipaje.
-#2. El actor ingresa en la tabla que contiene todos los extravíos.
-#3. El actor realiza una búsqueda en el campo buscar.
-#4. El actor da clic en un botón de Eliminar extravío.
-#5. La página muestra un mensaje de confirmación.
-#6. El actor cliquea en Aceptar.
-#7. La página elimina el extravío y muestra mensaje de éxito de eliminación.
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-#2.1. El actor le da clic al botón de atrás y regresa a la vista anterior. 
-#4.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
-#7.1. La página no puede eliminar el extravío y muestra de un mensaje de error.
-
-|-
-|}
-
-{|
-!Caso de Uso
-|RES_CU_BO_07_5 (Cambiar Status de equipaje)
-|-
-!colspan="2"|Precondiciones
-|-
-|colspan="2"|
-#1. Haber accedido al sistema como operador.
-#2. Haber creado un extravío de equipaje.
-#3. Haber accedido al perfil de modificar un extravío de equipaje.
-
-|-
-!Condición Final del Éxito
-|Status de equipaje cambiado con éxito.
-|-
-!Condición Final de Fallo
-|No se pudo modificar el status del equipaje.
-|-
-!Actor Primario
-|
-*Operador.
-|-
-!Disparador 
-|El actor le da clic al botón de modificar status.
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-#1. El actor ingresa en el perfil de extravío de equipaje.
-#2. El actor ingresa en la tabla que contiene todos los extravíos.
-#3. El actor cliquea en el icono del status, para modificar el valor del mismo.
-#4. La página muestra un mensaje de confirmación.
-#5. El actor cliquea en Aceptar.
-#6. La página modifica el status con éxito.
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-#2.1. El actor puede regresar a la vista anterior. 
-|-
-|}
 
 ==Módulo 8==
-=== Módulo para la gestión de vehículos ===
-Este módulo se encarga del registro de vehículos por ciudad.
-
-{|
-!Caso de Uso
-|RES_CU_BO_8_1 (Agregar Automóvil)
-|-
-!colspan="2"|Precondiciones
-|-
-|colspan="2"|
-#1. Haber accedido al sistema como administrador.
-
-|-
-!Condición Final del Éxito
-|Automóvil agregado a la base de datos.
-|-
-!Condición Final de Fallo
-|No se registra el automóvil.
-|-
-!Actor Primario
-|
-*Administrador.
-|-
-!Disparador 
-|Seleccionar la opción “Gestión de Automóvil” → “Agregar Automóvil”.
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-#1. El actor cliquea en de gestión de automóvil, agregar Automóvil.
-#2. El sistema despliega la interfaz de Agregar Automóvil.
-#3. El Administrador ingresa los datos para agregar el Automóvil.
-#4. El Administrador presiona el botón agregar, el sistema valida que todos los campos del formulario están llenos, se registra el automóvil en la base de datos. El caso de uso termina.
-
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-#3.1. El actor le da clic al botón de cancelar y regresar a la vista anterior.
-#4.1. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique error y lo envíe nuevamente.
-
-#4.2. El actor corrige errores y envía el formulario.
-
-
-|-
-|}
-
-{|
-!Caso de Uso
-|RES_CU_BO_8_2 (Modificar Automóvil).
-|-
-!colspan="2"|Precondiciones
-|-
-|colspan="2"|
-#1. Haber accedido al sistema como administrador.
-#2. Tener una lista de automóviles ya agregados para poder realizar la búsqueda y realizar la modificación.
-
-
-|-
-!Condición Final del Éxito
-|Modificación del automóvil realizada con éxito.
-|-
-!Condición Final de Fallo
-|No se pudo modificar el automóvil. 
-|-
-!Actor Primario
-|
-*Administrador
-|-
-!Disparador 
-|Seleccionar la opción “Gestión de Automóvil” →”Modificar Automóvil”.
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-#1. El Administrador selecciona la opción Gestión de automóvil → Modificar automóvil
-#2. El sistema despliega la interfaz donde se muestra el automóvil seleccionado.
-#3. El Administrador selecciona la opción de Modificar.
-#4. El administrador modifica toda la información que se necesite cambiar sobre el automóvil.
-#5. El administrador selecciona el botón Modificar.
-#6. El administrador guarda las modificaciones de la propuesta y actualiza la información en la base de datos. El caso de uso termina. 
-
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-#1.1. El administrador envía el formulario de modificación de vuelo con algún campo vacío.
-
-
-|-
-|}
-
-{|
-!Caso de Uso
-|RES_CU_BO_8_2 (Buscar Automóvil).
-|-
-!colspan="2"|Precondiciones
-|-
-|colspan="2"|
-#1. Haber accedido al sistema como Administrador.
-#2. Tener una lista de automóviles ya agregados para poder realizar la búsqueda.
-
-|-
-!Condición Final del Éxito
-|La búsqueda fue satisfactoria.
-|-
-!Condición Final de Fallo
-|No se pudo realizar la búsqueda.
-|-
-!Actor Primario
-|
-*Administrador.
-|-
-!Disparador 
-|Seleccionar la opción “Gestión de automóvil” →”Buscar Vuelo”.
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-#1. El actor selecciona gestión de automóvil, buscar.
-#2. El sistema muestra un conjunto de filtros para iniciar una búsqueda.
-#3. El actor llena los datos del filtro de búsqueda y le da al botón de buscar.
-#4. El sistema verifica la información y manda un mensaje sobre búsqueda
-#5. El actor termina, y continúa navegando la página web.
-
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-#4-1. El sistema verifica los datos y no encuentra coincidencias, envía un mensaje al
-         	Actor para notificarle que no se encontró ningún resultado
-#4-A1. El sistema verifica los datos y encuentra coincidencias, envía un mensaje al
-         	Actor para notificarle que se encontró el resultado y los muestra.
-|-
-|}
-
-{|
-!Caso de Uso
-|RES_CU_BO_8_4 (Listar automóviles).
-|-
-!colspan="2"|Precondiciones
-|-
-|colspan="2"|
-#1. Haber accedido al sistema como administrador.
-#2. Existan datos de automóviles.
-|-
-!Condición Final del Éxito
-|Poder visualizar el listado de los automóviles.
-|-
-!Condición Final de Fallo
-|No se puede listar los automóviles
-|-
-!Actor Primario
-|
-*Administrador.
-|-
-!Disparador 
-|Seleccionar la opción “Gestión de automóvil” →”Listar automóvil”.
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-#1. El actor ingresa en gestión de automóvil.
-#2. El actor selecciona la pestaña listar automóviles
-#3. El actor visualiza el listado.
-#4. El actor termina, y continúa navegando la página web.
-
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-#3-1. El actor puede realizar consulta personal del auto, modificación del auto, activación y desactivación.
-
-|-
-|}
-
-{|
-!Caso de Uso
-|RES_CU_BO_8_5 (Activar automóviles).
-|-
-!colspan="2"|Precondiciones
-|-
-|colspan="2"|
-#1. Que exista información de vehículos.
-#2. Vehículos desactivados.
-|-
-!Condición Final del Éxito
-|Poder activar con éxito un vehículo desactivado.
-|-
-!Condición Final de Fallo
-|No poder activar un vehículo.
-|-
-!Actor Primario
-|
-*Administrador.
-|-
-!Disparador 
-|Seleccionar la opción “Gestión de automóvil” →”Listar automóvil” →”Activar”.
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-#1. El actor ingresa en gestión de automóvil.
-#2. El actor selecciona la pestaña listar automóviles/buscar automóvil.
-#3. El actor selecciona vehículo.
-#4. El actor cambia estado de vehículo.
-#5. El actor termina, y continúa navegando la página web.
-#6. Se realiza una solicitud para la activación del vehículo por parte del front office.
-#7. Se realiza la activación.
-#8. Finaliza el flujo.
-
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-
-|-
-|}
-
-{|
-!Caso de Uso
-|RES_CU_BO_8_6 (Desactivar automóviles).
-|-
-!colspan="2"|Precondiciones
-|-
-|colspan="2"|
-#1. Que exista información de vehículos.
-#2. Vehículos activados.
-|-
-!Condición Final del Éxito
-|Poder desactivar con éxito un vehículo activado.
-|-
-!Condición Final de Fallo
-|No poder desactivar un vehículo.
-|-
-!Actor Primario
-|
-*Administrador.
-|-
-!Disparador 
-|Seleccionar la opción “Gestión de automóvil” →”Listar automóvil” →”desactivar”.
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-#1. El actor ingresa en gestión de automóvil.
-#2. El actor selecciona la pestaña listar automóviles/buscar automóvil.
-#3. El actor selecciona vehículo.
-#4. El actor cambia estado de vehículo.
-#5. El actor termina, y continúa navegando la página web.
-#6. Se realiza una solicitud para la desactivación del vehículo por parte del front office.
-#7. Se realiza la desactivación.
-#8. Finaliza el flujo.
-
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-
-|-
-|}
-
+=== Módulo para la ===
+Este módulo se encarga del 
 
 
 ==Módulo 9==

@@ -66,7 +66,8 @@ Ese link es el que copiaran tal cual en donde va el URL q aparece al editar el w
 [ ![Diagrama de Caso de Uso M08] (http://i.imgur.com/mg3etH3.jpg) ](http://i.imgur.com/mg3etH3.jpg)
 
 ##Modulo 9
-### Módulo de 
+### Módulo de gestión de hoteles por ciudad.
+[ ![Diagrama de Caso de Uso M09] (http://i.imgur.com/nTd9Abd.png)] (http://i.imgur.com/nTd9Abd.png)
 
 ##Modulo 10
 ### Módulo de gestión de restaurantes por ciudad

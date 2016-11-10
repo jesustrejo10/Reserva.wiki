@@ -121,7 +121,7 @@ El usuario puede opinar y valorar su visita a un restaurant u hotel. Este módul
 ###Restricciones
 ====
 
-
+El BackOffice y el FrontOffice, seran desarrollados bajo un entorno web.
 
 
 ###Suposiciones y Dependencias

@@ -215,15 +215,6 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_BO_14_11 | El sistema deberá permitir eliminar itinerarios| Alta | 
 | RES_RF_BO_14_12 | El sistema deberá permitir consultar itinerarios| Alta | 
 
-**#Módulo 16(REVISEN ESTE)**
-
-|  Identificador    |      Requerimiento      |     Prioridad     |
-|:-----------------:|:-----------------------:|:-----------------:|
-| RES_RF_BO_16_01 | El sistema deberá permitir el acceso a los reclamos generados| Alta |
-| RES_RF_BO_16_02 | El sistema deberá permitir a los administradores acceder a los datos del usuario| Alta |
-| RES_RF_BO_16_03 | El sistema deberá permitir a los administradores enviar respuesta a los reclamos realizados| Alta |
-| RES_RF_BO_16_04 | El sistema deberá permitir cargar un listado con los reclamos pendientes| Alta |
-| RES_RF_BO_16_05 | El sistema cambiara de forma automática el estado de un reclamo al ser gestionado | Alta |
 
 
 
@@ -246,7 +237,24 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_FO_02_10 | El sistema asociará la reserva al autor que se encuentre realizándola. | Alta | 
 | RES_RF_FO_02_11 | El sistema podrá mostrar un resumen de todos los boletos a reservarse mostrando cada boleto individualmente. | Media | 
 
+####Módulo 3
 
+|  Identificador    |      Requerimiento      |     Prioridad     |
+|:-----------------:|:-----------------------:|:-----------------:|
+| RES_RF_FO_03_01 | El sistema deberá permitir la creación de un reclamo | Alta |
+| RES_RF_FO_03_02 | El sistema deberá permitir el registro de todos los datos del usuario en el reclamo tales como : Datos Personales, Tipo de reclamo y Descripción de la situación | Alta |
+| RES_RF_FO_03_03 | El sistema deberá generar un numero identificador del reclamo | Alta |
+| RES_RF_FO_03_04 | El sistema deberá permitir al usuario la consulta del estado actual de su reclamo| Alta |
+| RES_RF_FO_03_05 | El sistema deberá permitir al usuario ver un listado de sus reclamos| Alta |
+| RES_RF_FO_03_06 | El sistema deberá permitir al usuario ver la respuesta de su reclamo| Alta |
+| RES_RF_FO_03_07 | El sistema deberá permitir al usuario eliminar un reclamo que haya sido creado| Alta |
+| RES_RF_FO_03_08 | El sistema deberá permitir al usuario modificar un reclamo que haya sido creado| Alta |
+| RES_RF_BO_03_01 | El sistema deberá permitir el acceso a los reclamos generados| Alta |
+| RES_RF_BO_03_02 | El sistema deberá permitir a los administradores acceder a los datos del usuario| Alta |
+| RES_RF_BO_03_03 | El sistema deberá permitir a los administradores enviar respuesta a los reclamos realizados| Alta |
+| RES_RF_BO_03_04 | El sistema deberá permitir cargar un listado con los reclamos pendientes| Alta |
+| RES_RF_BO_03_05 | El sistema cambiara de forma automática el estado de un reclamo al ser gestionado | Alta |
+| RES_RF_BO_03_06 | El sistema deberá permitir ver detalladamente todos los datos relacionados a un reclamo| Alta |
 
 ####Módulo 4
 
@@ -299,13 +307,7 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_FO_14_05 | El sistema deberá proporcionar un método de validación de usuarios contra bots. | Alta |
 | RES_RF_FO_14_06 | El sistema deberá suministrar un método de recuperación de contraseña predefinido, basado en recuperación de contraseña vía email. | Alta |
 | RES_RF_FO_14_07 | El sistema deberá permitir un método alterno de recuperación de contraseñas, basado en preguntas de seguridad. | Alta |
-| RES_RF_FO_16_01 | El sistema deberá permitir la creación de un reclamo | Alta |
-| RES_RF_FO_16_02 | El sistema deberá permitir el registro de todos los datos del usuario en el reclamo tales como : Datos Personales, Tipo de reclamo y Descripción de la situación | Alta |
-| RES_RF_FO_16_03 | El sistema deberá generar un numero identificador del reclamo | Alta |
-| RES_RF_FO_16_04 | El sistema deberá permitir al usuario la consulta del estado actual de su reclamo| Alta |
-| RES_RF_FO_16_05 | El sistema deberá permitir al usuario ver un listado de sus reclamos| Alta |
-| RES_RF_FO_16_06 | El sistema deberá permitir al usuario ver la respuesta de su reclamo| Alta |
-| RES_RF_FO_16_07 | El sistema deberá permitir al usuario eliminar un reclamo que haya sido creado| Alta |
-| RES_RF_FO_16_08 | El sistema deberá permitir al usuario modificar un reclamo que haya sido creado| Alta |
+
+
 
 

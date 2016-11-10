@@ -1834,7 +1834,7 @@ Este módulo se encarga del registro de vehículos por ciudad.
 
 ==Módulo 9==
 === Módulo para la gestión de hoteles por ciudad ===
-Este módulo se encarga del registro, modificación, eliminación y consulta de hoteles, así como de la asignación y liberación de habitaciones, y generación de facturas. 
+Este módulo se encarga del registro, modificación, eliminación y consulta de hoteles.
 
 {|
 !Caso de Uso

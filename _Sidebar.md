@@ -166,7 +166,33 @@
    + [MODULO 8][diagramasecuenciamodulo8F]
    + [MODULO 9][diagramasecuenciamodulo9F]
    + [MODULO 10][diagramasecuenciamodulo10F]
-
+* [Diagramas de Actividades][diagramasactiv]
+* [BackOffice][backAc]
+   + [MODULO 1][diagramasactivmodulo1]
+   + [MODULO 2][diagramasactivmodulo2]
+   + [MODULO 3][diagramasactivmodulo3]
+   + [MODULO 4][diagramasactivmodulo4]
+   + [MODULO 5][diagramasactivmodulo5]
+   + [MODULO 6][diagramasactivmodulo6]
+   + [MODULO 7][diagramasactivmodulo7]
+   + [MODULO 8][diagramasactivmodulo8]
+   + [MODULO 9][diagramasactivmodulo9]
+   + [MODULO 10][diagramasactivmodulo10]
+   + [MODULO 11][diagramasactivmodulo11]
+   + [MODULO 12][diagramasactivmodulo12]
+   + [MODULO 13][diagramasactivmodulo13]
+   + [MODULO 14][diagramasactivmodulo14]
+* [FrontOffice][frontAc]
+   + [MODULO 1][diagramasactivmodulo1F]
+   + [MODULO 2][diagramasactivmodulo2F]
+   + [MODULO 3][diagramasactivmodulo3F]
+   + [MODULO 4][diagramasactivmodulo4F]
+   + [MODULO 5][diagramasactivmodulo5F]
+   + [MODULO 6][diagramasactivmodulo6F]
+   + [MODULO 7][diagramasactivmodulo7F]
+   + [MODULO 8][diagramasactivmodulo8F]
+   + [MODULO 9][diagramasactivmodulo9F]
+   + [MODULO 10][diagramasactivmodulo10F]
 
 [representacionarquitectonica]:https://github.com/jesustrejo10/Reserva/wiki/Reserva-DAS#representaci%C3%B3n-arquitect%C3%B3nica
 [metasarquitectura]:https://github.com/jesustrejo10/Reserva/wiki/Reserva-DAS#metas-de-la-arquitectura-y-restricciones
@@ -313,3 +339,40 @@
 [diagramasecuenciamodulo8F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Secuencia#modulo-8-1
 [diagramasecuenciamodulo9F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Secuencia#modulo-9-1
 [diagramasecuenciamodulo10F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Secuencia#modulo-10-1
+
+[diagramasactiv]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Actividades
+
+[backAc]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Actividades#backoffice
+
+[diagramasactivmodulo1]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Actividades#modulo-1
+[diagramasactivmodulo2]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Actividades#modulo-2
+[diagramasactivmodulo3]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Actividades#modulo-3
+[diagramasactivmodulo4]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Actividades#modulo-4
+[diagramasactivmodulo5]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Actividades#modulo-5
+[diagramasactivmodulo6]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Actividades#modulo-6
+[diagramasactivmodulo7]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Actividades#modulo-7
+[diagramasactivmodulo8]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Actividades#modulo-8
+[diagramasactivmodulo9]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Actividades#modulo-9
+[diagramasactivmodulo10]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Actividades#modulo-10
+[diagramasactivmodulo11]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Actividades#modulo-11
+[diagramasactivmodulo12]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Actividades#modulo-12
+[diagramasactivmodulo13]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Actividades#modulo-13
+[diagramasactivmodulo14]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Actividades#modulo-14
+
+
+[frontAc]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Actividades#frontoffice
+
+
+[diagramasactivmodulo1F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Actividades#modulo-1-1
+[diagramasactivmodulo2F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Actividades#modulo-2-1
+[diagramasactivmodulo3F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Actividades#modulo-3-1
+[diagramasactivmodulo4F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Actividades#modulo-4-1
+[diagramasactivmodulo5F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Actividades#modulo-5-1
+[diagramasactivmodulo6F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Actividades#modulo-6-1
+[diagramasactivmodulo7F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Actividades#modulo-7-1
+[diagramasactivmodulo8F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Actividades#modulo-8-1
+[diagramasactivmodulo9F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Actividades#modulo-9-1
+[diagramasactivmodulo10F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Actividades#modulo-10-1
+
+
+

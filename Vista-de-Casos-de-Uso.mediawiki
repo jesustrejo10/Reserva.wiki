@@ -1991,10 +1991,10 @@ No existen extensiones para este caso de uso.
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#1. El actor selecciona la opción “Hoteles” → ”Eliminar Hoteles”. 
+#1. El actor selecciona la opción “Hoteles” → ”Eliminar Hotel”. 
 #2. El sistema despliega una lista con los hoteles registrados. 
 #3. El actor selecciona el hotel a eliminar.
-#4. El sistema muestra los datos del hotel.
+#4. El sistema notifica que el hotel fue eliminado exitosamente.
 
 |-
 !colspan="2"|Extensiones

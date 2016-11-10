@@ -76,7 +76,8 @@
 ### Módulo de 
 
 ##Modulo 4
-### Módulo de 
+### Módulo para la gestión de planificación de vacaciones (itinerario)
+[ ![Diagrama Secuencia M4] (http://i.imgur.com/ysb1058.png)
 
 ##Modulo 5
 ### Módulo de 

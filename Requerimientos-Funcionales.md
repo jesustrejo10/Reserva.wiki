@@ -171,6 +171,13 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
+|RES_RF_BO_12_01| El sistema debe poseer un apartado de registro de usuario |Alta|
+|RES_RF_BO_12_02| El sistema debe poseer un apartado de modificación de datos de usuario |Alta|
+|RES_RF_BO_12_03| El sistema debe verificar la existencia del nickname al momento del registro de un nuevo usuarios |Alta|
+|RES_RF_BO_12_04| El sistema debe verificar que no se dejen campos Vacios |Alta|
+|RES_RF_BO_12_05| El sistema debe almacenar la siguiente información al momento de registrar a un usuario: Nombre, Apellido, Nickname, Password, Rol, Correo, Estado (Inactivo, Activo) |Alta|
+|RES_RF_BO_12_06| El sistema debe poseer un apartado para visualizar usuarios registrados y su información.  |Alta|
+|RES_RF_BO_12_07| El sistema debe tener la capacidad de borrar un usuario existente. |Alta|
 
 
 ####Módulo 13 Módulo para la gestión de roles. 

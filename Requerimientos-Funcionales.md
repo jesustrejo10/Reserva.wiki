@@ -140,7 +140,7 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
-| RES_RF_BO_09_01 | El sistema deberá permitir agregar hoteles.|Alta|
+| RES_RF_BO_09_01 | El sistema deberá permitir registrar hoteles.|Alta|
 | RES_RF_BO_09_02 | El sistema deberá permitir modificar hoteles.|Alta|
 | RES_RF_BO_09_03 | El sistema deberá permitir consultar hoteles.|Alta|
 | RES_RF_BO_09_04 | El sistema deberá permitir eliminar hoteles.|Alta|

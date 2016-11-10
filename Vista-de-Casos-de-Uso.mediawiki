@@ -50,49 +50,6 @@ Este módulo se encarga del
 === Módulo para la  Gestión de aviones y sus características ===
 Este módulo se encarga del registro, edición y consulta de aviones con sus características. 
 
-{|
-!Caso de Uso
-|RES_CU_BO_2_1 (Agregar avión)
-|-
-!colspan="2"|Precondiciones
-|-
-|colspan="2"|
-#1. Conexión de Red.
-#2. Ingresar al sistema como administrador
-|-
-!Condición Final del Éxito
-|Se agregó un avión al sistema.
-|-
-!Condición Final de Fallo
-|No se logró agregar un avión al sistema.
-|-
-!Actor Primario
-|
-*Administrador.
-|-
-!Disparador 
-|El administrador le da clic al botón agregar avión.
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-#1. El actor ingresa al sistema
-#2. El actor cliquea en la opción Avión.
-#3. El sistema muestra la opción agregar avión.
-#4. El actor llena los datos del formulario y le da clic al botón agregar avión. 
-#5. El sistema verifica la información del formulario, crea el avión y envía un mensaje de éxito al actor. 
-
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
- #1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
- #2. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique el error y lo envíe nuevamente.
-
-|-
-|}
-
-
 
 
 ==Módulo 3==
@@ -846,9 +803,723 @@ Este módulo se encarga del
 Este módulo se encarga del 
 
 
-==Módulo 14==
-=== Módulo para la ===
-Este módulo se encarga del 
+==Modulo 14==
+=== Módulo para la Gestión de Crucero ===
+Este módulo se encarga de crear, actualizar, eliminar y consultar (CRUD),tanto los cruceros como sus cabinas y camarotes. Además de gestionar un itinerario de viaje que tendrá un crucero determinado. 
+
+{|
+!Caso de Uso
+|CU_BO_14_1 (Agregar Crucero)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Acceder al sistema.
+|-
+!Condición Final del Éxito
+|Crucero agregado exitosamente.
+|-
+!Condición Final de Fallo
+|No se pudo agregar el crucero.
+|-
+!Actor Primario
+|
+*Administrador y Cargador
+|-
+!Disparador 
+|El Administrador o Cargador presiona el botón de “Agregar Crucero”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor ingresa a la ventana principal de Cruceros y presiona la opción “Agregar Crucero”.
+#2. El sistema muestra un formulario con los datos necesarios para cargar el crucero.
+#3. El actor llena los datos del formulario y presiona el botón “Guardar”.
+#4. El sistema verifica la información del formulario, carga la información del crucero y se despliega un mensaje por pantalla, indicando que el crucero fue agregado exitosamente.
+
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#3.1. El actor presiona el botón “Cancelar” y regresa a la vista anterior.
+#4.1. El sistema verifica los datos y encuentra errores, se le notifica al actor para que este los modifique.
+#4.2. El actor corrige errores y reenvía el formulario.
+
+
+|-
+|}
+
+{|
+!Caso de Uso
+|CU_B0_14_2 (Actualizar Crucero).
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Acceder al sistema.
+
+|-
+!Condición Final del Éxito
+| Crucero actualizado exitosamente.
+|-
+!Condición Final de Fallo
+| No se pudo actualizar el crucero.
+|-
+!Actor Primario
+|
+*Administrador y Cargador
+|-
+!Disparador 
+| El Administrador o cargador presiona el botón de “Actualizar Crucero”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor ingresa a la ventana principal de Cruceros y presiona la opción “Actualizar Crucero”.
+#2. El sistema muestra un formulario con la información actual cargada sobre el crucero seleccionado.
+#3. El actor actualiza los datos que desee del formulario y presiona el botón “Guardar”.
+#4. El sistema verifica la información del formulario, carga la información que fue editada y se despliega un mensaje por pantalla, indicando que el crucero fue modificado exitosamente.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#3.1. El actor presiona el botón “Cancelar” y regresa a la vista anterior.
+#4.1. El sistema verifica los datos y encuentra errores, se le notifica al actor para que este los modifique.
+#4.2. El actor corrige errores y reenvía el formulario.
+
+|-
+|}
+
+{|
+!Caso de Uso
+|CU_B0_14_3 (Cambiar Estatus Crucero).
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Acceder al sistema.
+
+|-
+!Condición Final del Éxito
+| Crucero cambio de estatus realizado exitosamente.
+|-
+!Condición Final de Fallo
+| No se pudo cambiar el estatus del crucero.
+|-
+!Actor Primario
+|
+*Administrador y Cargador
+|-
+!Disparador 
+| El Administrador presiona el botón de “Actualizar Crucero”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor ingresa a la ventana principal de Cruceros y presiona la opción “Estatus”.
+#2. El sistema muestra mensaje interrogativo para confirmar el cambio de estatus del crucero.
+#3. El actor selecciona la opción “SI” para confirmar la activación.
+#4. El sistema despliega un mensaje por pantalla, indicando que el estatus del crucero cambió exitosamente.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#3.1. El actor presiona la opción “No” y regresa a la vista anterior.
+
+|-
+|}
+
+{|
+!Caso de Uso
+|CU_B0_14_4 (Eliminar Crucero).
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Acceder al sistema.
+
+|-
+!Condición Final del Éxito
+| Crucero eliminado exitosamente.
+|-
+!Condición Final de Fallo
+| No se pudo eliminar el crucero.
+|-
+!Actor Primario
+|
+*Administrador 
+|-
+!Disparador 
+| El Administrador presiona el botón de “Eliminar Crucero”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor ingresa a la ventana principal de Cruceros y presiona la opción “Eliminar Crucero”.
+#2. El sistema muestra mensaje interrogativo para confirmar la eliminación del crucero.
+#3. El actor selecciona la opción “SI” para confirmar la eliminación.
+#4. El sistema despliega un mensaje por pantalla, indicando que el crucero fue eliminado exitosamente.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#3.1. El actor presiona la opción “No” y regresa a la vista anterior.
+
+|-
+|}
+
+{|
+!Caso de Uso
+|CU_BO_14_5 (Agregar Cabina)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Acceder al sistema.
+|-
+!Condición Final del Éxito
+|Cabina agregado exitosamente.
+|-
+!Condición Final de Fallo
+|No se pudo agregar la cabina.
+|-
+!Actor Primario
+|
+*Administrador y Cargador
+|-
+!Disparador 
+|El Administrador o Cargador presiona el botón de “Agregar Cabina”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor ingresa a la ventana principal de Cruceros y presiona la opción “Agregar Cabina”.
+#2. El sistema despliega la lista de Cabinas existentes en el momento.
+#3. El actor presiona la opción para “Agregar Cabina”.
+#4. El sistema muestra un formulario con los datos necesarios para cargar la cabina.
+#5. El actor llena los datos del formulario y presiona el botón “Guardar”.
+#6. El sistema verifica la información del formulario, carga la información y se despliega un mensaje por pantalla, indicando que fue agregado exitosamente.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#5.1. El actor presiona el botón “Cancelar” y regresa a la vista anterior.
+#6.1. El sistema verifica los datos y encuentra errores, se le notifica al actor para que este los modifique.
+#6.2. El actor corrige errores y reenvía el formulario.
+
+
+|-
+|}
+
+{|
+!Caso de Uso
+|CU_B0_14_6 (Actualizar Cabina).
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Acceder al sistema.
+
+|-
+!Condición Final del Éxito
+| Cabina actualizada exitosamente.
+|-
+!Condición Final de Fallo
+| No se pudo actualizar la cabina.
+|-
+!Actor Primario
+|
+*Administrador y Cargador
+|-
+!Disparador 
+| El Administrador o cargador presiona el botón de “Actualizar Cabina”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor ingresa a la ventana principal de Cruceros y presiona la opción “Cabina”.
+#2. El sistema despliega la lista de Cabinas existentes en el momento.
+#3. El actor presiona la opción para “Actualizar Cabina”.
+#4. El sistema muestra un formulario con los datos necesarios para actualizar la cabina.
+#5. El actor edita los datos que desee en el formulario y presiona el botón “Guardar”.
+#6. El sistema verifica la información del formulario, carga la información y se despliega un mensaje por pantalla, indicando que fue actualizado exitosamente.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#5.1. El actor presiona el botón “Cancelar” y regresa a la vista anterior.
+#6.1. El sistema verifica los datos y encuentra errores, se le notifica al actor para que este los modifique.
+#6.2. El actor corrige errores y reenvía el formulario.
+
+|-
+|}
+
+{|
+!Caso de Uso
+|CU_B0_14_7 (Cambiar Estatus Cabina).
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Acceder al sistema.
+
+|-
+!Condición Final del Éxito
+| Cabina cambio de estatus realizado exitosamente.
+|-
+!Condición Final de Fallo
+| No se pudo cambiar el estatus de la cabina.
+|-
+!Actor Primario
+|
+*Administrador y Cargador
+|-
+!Disparador 
+| El Administrador o cargador presiona el botón de “Estatus”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor ingresa a la ventana principal de Cruceros y presiona la opción “Cabina”.
+#2. El sistema despliega la lista de cabinas pertenecientes a dicho crucero.
+#3. El actor presiona la opción “Estatus”
+#4. El sistema muestra mensaje interrogativo para confirmar el cambio de estatus del crucero.
+#5. El actor selecciona la opción “SI” para confirmar el cambio.
+#6. El sistema despliega un mensaje por pantalla, indicando que el estatus de la cabina cambió exitosamente.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#5.1. El actor presiona la opción “No” y regresa a la vista anterior.
+
+|-
+|}
+
+{|
+!Caso de Uso
+|CU_B0_14_8 (Eliminar Cabina).
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Acceder al sistema.
+
+|-
+!Condición Final del Éxito
+| Cabina eliminada exitosamente.
+|-
+!Condición Final de Fallo
+| No se pudo eliminar la cabina.
+|-
+!Actor Primario
+|
+*Administrador 
+|-
+!Disparador 
+| El Administrador presiona el botón de “Eliminar Cabina”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor ingresa a la ventana principal de Cruceros y presiona la opción “Cabina”.
+#2. El sistema despliega la lista de cabinas pertenecientes a dicho crucero.
+#3. El actor presiona la opción “Eliminar”
+#4. El sistema muestra mensaje interrogativo para confirmar la eliminación de la cabina.
+#5. El actor selecciona la opción “SI” para confirmar la eliminación.
+#6. El sistema despliega un mensaje por pantalla, indicando que fue eliminada exitosamente.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#5.1. El actor presiona la opción “No” y regresa a la vista anterior.
+
+|-
+|}
+
+{|
+!Caso de Uso
+|CU_BO_14_9 (Agregar Camarote)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Acceder al sistema.
+|-
+!Condición Final del Éxito
+|Camarote agregado exitosamente.
+|-
+!Condición Final de Fallo
+|No se pudo agregar el camarote.
+|-
+!Actor Primario
+|
+*Administrador y Cargador
+|-
+!Disparador 
+|El Administrador o Cargador presiona el botón de “Agregar Camarote”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor ingresa a la ventana principal de Cruceros y presiona la opción “Cabina”.
+#2. El sistema despliega la lista de Cabinas existentes en el momento.
+#3. El actor presiona la opción presiona la opción “Camarote”.
+#4. El sistema despliega la lista de Camarotes existentes en el momento.
+#5. El actor presiona la opción presiona la opción “Agregar Camarote”.
+#6. El sistema muestra un formulario con los datos necesarios para cargar el camarote.
+#7. El actor llena los datos del formulario y presiona el botón “Guardar”.
+#8. El sistema verifica la información del formulario, carga la información y se despliega un mensaje por pantalla, indicando que fue agregado exitosamente.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#7.1. El actor presiona el botón “Cancelar” y regresa a la vista anterior.
+#8.1. El sistema verifica los datos y encuentra errores, se le notifica al actor para que este los modifique.
+#8.2. El actor corrige errores y reenvía el formulario.
+
+
+|-
+|}
+
+{|
+!Caso de Uso
+|CU_B0_14_11 (Actualizar Camarote).
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Acceder al sistema.
+
+|-
+!Condición Final del Éxito
+| Camarote actualizado exitosamente.
+|-
+!Condición Final de Fallo
+| No se pudo actualizar el camarote.
+|-
+!Actor Primario
+|
+*Administrador y Cargador
+|-
+!Disparador 
+| El Administrador o cargador presiona el botón de “Actualizar Camarote”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor ingresa a la ventana principal de Cruceros y presiona la opción “Cabina”.
+#2. El sistema despliega la lista de Cabinas existentes en el momento.
+#3. El actor presiona la opción presiona la opción “Camarote”.
+#4. El sistema despliega la lista de Camarotes existentes en el momento.
+#5. El actor presiona la opción presiona la opción “Actualizar Camarote”.
+#6. El sistema muestra un formulario con los datos necesarios para actualizar el camarote.
+#7. El actor edita los datos desead os en el formulario y presiona el botón “Guardar”.
+#8. El sistema verifica la información del formulario, carga la información y se despliega un mensaje por pantalla, indicando que fue actualizado exitosamente.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#6.1. El actor presiona el botón “Cancelar” y regresa a la vista anterior.
+#7.1. El sistema verifica los datos y encuentra errores, se le notifica al actor para que este los modifique.
+#7.2. El actor corrige errores y reenvía el formulario.
+
+|-
+|}
+
+{|
+!Caso de Uso
+|CU_B0_14_12 (Cambiar Estatus Camarote).
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Acceder al sistema.
+
+|-
+!Condición Final del Éxito
+| Camarote cambio de estatus exitosamente.
+|-
+!Condición Final de Fallo
+| No se pudo cambiar el estatus del camarote.
+|-
+!Actor Primario
+|
+*Administrador y Cargador
+|-
+!Disparador 
+| El Administrador o cargador presiona el botón de “Estatus”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor ingresa a la ventana principal de Cruceros y presiona la opción “Cabina”.
+#2. El sistema despliega la lista de Cabinas existentes en el momento.
+#3. El actor presiona la opción presiona la opción “Camarote”.
+#4. El sistema despliega la lista de Camarotes existentes en el momento.
+#5. El actor presiona la opción “Estatus”
+#6. El sistema muestra mensaje interrogativo para confirmar el cambio de estatus del crucero.
+#7. El actor selecciona la opción “SI” para confirmar el cambio.
+#8. El sistema despliega un mensaje por pantalla
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#7.1. El actor presiona la opción “No” y regresa a la vista anterior.
+
+|-
+|}
+
+{|
+!Caso de Uso
+|CU_B0_14_13 (Eliminar Camarote).
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Acceder al sistema.
+
+|-
+!Condición Final del Éxito
+| Camarote eliminado exitosamente.
+|-
+!Condición Final de Fallo
+| No se pudo eliminar el camarote.
+|-
+!Actor Primario
+|
+*Administrador 
+|-
+!Disparador 
+| El Administrador presiona el botón de “Eliminar Camarote”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor ingresa a la ventana principal de Cruceros y presiona la opción “Cabina”.
+#2. El sistema despliega la lista de Cabinas existentes en el momento.
+#3. El actor presiona la opción presiona la opción “Camarote”.
+#4. El sistema despliega la lista de Camarotes existentes en el momento.
+#5. El actor presiona la opción “Eliminar”
+#6. El sistema muestra mensaje interrogativo para confirmar la eliminación del camarote.
+#7. El actor selecciona la opción “SI” para confirmar la eliminación.
+#8. El sistema despliega un mensaje por pantalla, indicando que fue eliminado exitosamente.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#7.1. El actor presiona la opción “No” y regresa a la vista anterior.
+
+|-
+|}
+
+{|
+!Caso de Uso
+|CU_BO_14_14 (Agregar Itinerario)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Acceder al sistema.
+|-
+!Condición Final del Éxito
+|Itinerario agregado exitosamente.
+|-
+!Condición Final de Fallo
+|No se pudo agregar el itinerario.
+|-
+!Actor Primario
+|
+*Administrador y Cargador
+|-
+!Disparador 
+|El Administrador o Cargador presiona el botón de “Agregar Itinerario”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor ingresa a la ventana principal de Cruceros y presiona la opción “Itinerario”.
+#2. El sistema despliega la lista de Itinerarios existentes en el momento.
+#3. El actor presiona la opción para “Agregar Itinerario”.
+#4. El sistema muestra un formulario con los datos necesarios para cargar el itinerario.
+#5. El actor llena los datos del formulario y presiona el botón “Guardar”.
+#6. El sistema verifica la información del formulario, carga la información y se despliega un mensaje por pantalla, indicando que fue agregado exitosamente.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#5.1. El actor presiona el botón “Cancelar” y regresa a la vista anterior.
+#6.1. El sistema verifica los datos y encuentra errores, se le notifica al actor para que este los modifique.
+
+
+|-
+|}
+
+{|
+!Caso de Uso
+|CU_B0_14_15 (Actualizar Itinerario).
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Acceder al sistema.
+
+|-
+!Condición Final del Éxito
+| Itinerario actualizado exitosamente.
+|-
+!Condición Final de Fallo
+| No se pudo actualizar el itinerario.
+|-
+!Actor Primario
+|
+*Administrador y Cargador
+|-
+!Disparador 
+| El Administrador o cargador presiona el botón de “Actualizar Itinerario”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor ingresa a la ventana principal de Cruceros y presiona la opción “Itinerario”.
+#2. El sistema despliega la lista de Itinerarios existentes en el momento.
+#3. El actor presiona la opción para “Actualizar Itinerario”.
+#4. El sistema muestra un formulario con los datos necesarios para actualizar el itinerario.
+#5.El actor edita los datos que desee en el formulario y presiona el botón “Guardar”.
+#6.El sistema verifica la información del formulario, carga la información y se despliega un mensaje por pantalla, indicando que fue actualizado exitosamente.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#5.1. El actor presiona el botón “Cancelar” y regresa a la vista anterior.
+#6.1. El sistema verifica los datos y encuentra errores, se le notifica al actor para que este los modifique.
+#6.2. El actor corrige errores y reenvía el formulario.
+
+|-
+|}
+
+{|
+!Caso de Uso
+|CU_B0_14_16 (Cambiar Estatus Itinerario).
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Acceder al sistema.
+
+|-
+!Condición Final del Éxito
+| Itinerario cambio de estatus exitosamente.
+|-
+!Condición Final de Fallo
+| No se pudo cambiar el estatus del itinerario.
+|-
+!Actor Primario
+|
+*Administrador y Cargador
+|-
+!Disparador 
+| El Administrador o cargador presiona el botón de “Estatus”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor ingresa a la ventana principal de Cruceros y presiona la opción “Itinerario”.
+#2. El sistema despliega la lista de itinerarios pertenecientes a dicho crucero.
+#3. El actor presiona la opción “Estatus”
+#4. El sistema muestra mensaje interrogativo para confirmar el cambio de estatus del itinerario.
+#5. El actor selecciona la opción “SI” para confirmar el cambio.
+#6. El sistema despliega un mensaje por pantalla, indicando que el estatus del itinerario cambió exitosamente.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#4.1. El actor presiona la opción “No” y regresa a la vista anterior.
+
+|-
+|}
+
+{|
+!Caso de Uso
+|CU_B0_14_17 (Eliminar Itinerario).
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Acceder al sistema.
+
+|-
+!Condición Final del Éxito
+| Itinerario eliminado exitosamente.
+|-
+!Condición Final de Fallo
+| No se pudo eliminar el itinerario.
+|-
+!Actor Primario
+|
+*Administrador 
+|-
+!Disparador 
+| El Administrador presiona el botón de “Eliminar Itinerario”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor ingresa a la ventana principal de Cruceros y presiona la opción “Itinerario”.
+#2. El sistema despliega la lista de itinerarios pertenecientes a dicho crucero.
+#3. El actor presiona la opción “Eliminar”
+#4. El sistema muestra mensaje interrogativo para confirmar la eliminación del itinerario.
+#5. El actor selecciona la opción “SI” para confirmar la eliminación.
+#6. El sistema despliega un mensaje por pantalla, indicando que fue eliminado exitosamente.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#4.1. El actor presiona la opción “No” y regresa a la vista anterior.
+
+|-
+|}
+
+{|
+!Caso de Uso
+|CU_BO_14_18 (Consultar Crucero)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Acceder al sistema.
+|-
+!Condición Final del Éxito
+|Despliegue de información del crucero.
+|-
+!Condición Final de Fallo
+|No se muestra la información del crucero.
+|-
+!Actor Primario
+|
+*Administrador 
+|-
+!Disparador 
+|El Administrador presiona el botón de “Ver mas”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor ingresa a la ventana principal de Cruceros y presiona la opción “Ver más”.
+#2. El sistema despliega la información del crucero seleccionado, incluyendo cabinas, camarotes e itinerarios pautados.
+#3. El actor presiona el botón de “Ok” para continuar.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+
+
+|-
+|}
+
 
 
 =FrontOffice=

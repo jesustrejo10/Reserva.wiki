@@ -2472,7 +2472,57 @@ El actor ingresa al sistema
 |-
 |}
 
+{|
+!Caso de Uso
+|RES_CU_BO_13_7   (Cambiar Rol del Usuario)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#	Haber accedido al sistema como administrador.
+#	Haber agregado un rol previamente
+#	Haber agregado a l usuario previamente.
 
+
+|-
+!Condición Final del Éxito
+|Se cambió el Rol del usuario con éxito.
+|-
+!Condición Final de Fallo
+|No se pudo cambiar el Rol del usuario.
+|-
+!Actor Primario
+|
+*Administrador.
+
+|-
+!Disparador 
+|El actor le da clic a la opción de cambiar el Rol.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#	El actor ingresa al sistema
+#	El actor cliquea en la opción Roles.
+#	El sistema muestra la opción cambiar Roles del usuario.
+#	El actor recibe el usuario y selecciona el nuevo rol y le da al botón de cambiar Rol de Usuario. 
+#	El sistema verifica la existencia del Usuario, cambia el rol y envía un mensaje de éxito al actor. 
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#	El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+#	 El sistema detecta que el usuario no existe y envía un mensaje al actor para que lo corrija
+#	 El usuario corrige el error y reenvía los datos
+      
+
+
+
+
+
+|-
+|}
 {|
 !Caso de Uso
 |RES_CU_BO_13_9   (Asignar Privilegio)

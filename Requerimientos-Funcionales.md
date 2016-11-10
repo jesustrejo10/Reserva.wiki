@@ -53,7 +53,7 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_(FO-BO)_NM_NR | **BASE**........ | Alta - Media - Baja | 
 | RES_RF_BO_100_00 | **EJEMPLO** El sistema deberá permitir el inicio de Sesión | Alta |
 
-####Módulo 1
+####Módulo 1 Módulo de ingreso, seguridad y landing page. 
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
@@ -64,12 +64,12 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_BO_01_05 | El sistema deberá permitir una sesion activa por usuario unicamente |Alta|
 | RES_RF_BO_01_06 | El sistema deberá redirigir al usuario tras el login a una pagina de inicio desde donde acceder a todos los módulos |Alta|
 
-####Módulo 2
+####Módulo 2 Módulo para la gestión de aviones y sus características. 
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
 
-####Módulo 3
+####Módulo 3 Modulo para la gestion de rutas comerciales.
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
@@ -79,7 +79,7 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_BO_03_04 | El sistema deberá permitir al usuario la inactivación de rutas comerciales. |Alta|
 | RES_RF_BO_03_05 | El sistema deberá permitir la visualización de rutas comerciales. |Alta|
 
-####Módulo 4
+####Módulo 4 Modulo para la gestion de vuelos y sus caractersticas.
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
@@ -90,7 +90,7 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_BO_04_05 | El sistema deberá validar que un avión pueda recorrer la distancia de una ruta especificada. |Alta|
 | RES_RF_BO_04_06 | El sistema deberá calcular la fecha de llegada en dd/mm/aaaa hh:mm de un vuelo a su destino |Alta|
 
-####Módulo 5
+####Módulo 5 Modulo para la venta de boletos y ejecucin decheck-in, incluye el equipaje.
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
@@ -100,12 +100,12 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_BO_05_04 | El sistema será capaz de aprobar la modificación de los datos de un boleto. |Media|
 | RES_RF_BO_05_05 | El sistema deberá procesar el check-in de los pasajeros y validar el equipaje.  |Alta|
 
-####Módulo 6
+####Módulo 6 Modulo para la gestion de comida y bebida del vuelo. 
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
 
-####Módulo 7
+####Módulo 7 Modulo para la gestion de extravo de equipaje. 
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
@@ -114,7 +114,7 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_BO_07_03 | El sistema deberá permitir la consulta de un extravío.|Alta|
 | RES_RF_BO_07_04 | El sistema deberá permitir la modificación de un extravío.|Alta|
 
-####Módulo 8
+####Módulo 8 Modulo para la gestion de automoviles por ciudad.
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
@@ -127,18 +127,18 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_BO_08_07 |El sistema deberá permitir la modificación de la disponibilidad de vehículo(desactivar).|Alta|
 
 
-####Módulo 9
+####Módulo 9 Modulo para la gestion de hoteles por ciudad.
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
 
 
-####Módulo 10
+####Módulo 10 Modulo para la gestion de restaurantes por ciudad.
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
 
-####Módulo 11
+####Módulo 11  Modulo para la gestion de ofertas y paquetes. 
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
@@ -152,28 +152,38 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_BO_11_08 | El sistema deberá permitir activar y desactivar las ofertas|Alta|
 
 
-####Módulo 12
+####Módulo 12  Modulo para la gestion de usuarios.
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
 
 
-####Módulo 13
+####Módulo 13 Modulo para la gestion de roles. 
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
 
 
-####Módulo 14
+####Módulo 14 Modulo para la gestion de cruceros.
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
-
-
-####Módulo 15
-
-|  Identificador    |      Requerimiento      |     Prioridad     |
-|:-----------------:|:-----------------------:|:-----------------:|
+| RES_RF_BO_14_01 | El sistema deberá permitir agregar cruceros | Alta | 
+| RES_RF_BO_14_02 | El sistema deberá permitir actualizar cruceros | Alta | 
+| RES_RF_BO_14_03 | El sistema deberá permitir eliminar cruceros | Alta | 
+| RES_RF_BO_14_04 | El sistema deberá permitir consultar cruceros | Alta | 
+| RES_RF_BO_14_05 | El sistema deberá permitir agregar cabinas| Alta | 
+| RES_RF_BO_14_06 | El sistema deberá permitir actualizar cabinas| Alta | 
+| RES_RF_BO_14_07 | El sistema deberá permitir eliminar cabinas| Alta | 
+| RES_RF_BO_14_08 | El sistema deberá permitir consultar cabinas| Alta | 
+| RES_RF_BO_14_09 | El sistema deberá permitir agregar camarotes| Media| 
+| RES_RF_BO_14_10 | El sistema deberá permitir actualizar camarotes| Media| 
+| RES_RF_BO_14_11 | El sistema deberá permitir eliminar camarotes| Media | 
+| RES_RF_BO_14_12 | El sistema deberá permitir consultar camarotes| Media | 
+| RES_RF_BO_14_09 | El sistema deberá permitir agregar itinerarios| Alta | 
+| RES_RF_BO_14_10 | El sistema deberá permitir actualizar itinerarios| Alta | 
+| RES_RF_BO_14_11 | El sistema deberá permitir eliminar itinerarios| Alta | 
+| RES_RF_BO_14_12 | El sistema deberá permitir consultar itinerarios| Alta | 
 
 ####Módulo 16
 
@@ -185,26 +195,7 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_BO_16_04 | El sistema deberá permitir cargar un listado con los reclamos pendientes| Alta |
 | RES_RF_BO_16_05 | El sistema cambiara de forma automática el estado de un reclamo al ser gestionado | Alta |
 
-####Módulo 24
 
-|  Identificador    |      Requerimiento      |     Prioridad     |
-|:-----------------:|:-----------------------:|:-----------------:|
-| RES_RF_BO_24_01 | El sistema deberá permitir agregar cruceros | Alta | 
-| RES_RF_BO_24_02 | El sistema deberá permitir actualizar cruceros | Alta | 
-| RES_RF_BO_24_03 | El sistema deberá permitir eliminar cruceros | Alta | 
-| RES_RF_BO_24_04 | El sistema deberá permitir consultar cruceros | Alta | 
-| RES_RF_BO_24_05 | El sistema deberá permitir agregar cabinas| Alta | 
-| RES_RF_BO_24_06 | El sistema deberá permitir actualizar cabinas| Alta | 
-| RES_RF_BO_24_07 | El sistema deberá permitir eliminar cabinas| Alta | 
-| RES_RF_BO_24_08 | El sistema deberá permitir consultar cabinas| Alta | 
-| RES_RF_BO_24_09 | El sistema deberá permitir agregar camarotes| Media| 
-| RES_RF_BO_24_10 | El sistema deberá permitir actualizar camarotes| Media| 
-| RES_RF_BO_24_11 | El sistema deberá permitir eliminar camarotes| Media | 
-| RES_RF_BO_24_12 | El sistema deberá permitir consultar camarotes| Media | 
-| RES_RF_BO_24_09 | El sistema deberá permitir agregar itinerarios| Alta | 
-| RES_RF_BO_24_10 | El sistema deberá permitir actualizar itinerarios| Alta | 
-| RES_RF_BO_24_11 | El sistema deberá permitir eliminar itinerarios| Alta | 
-| RES_RF_BO_24_12 | El sistema deberá permitir consultar itinerarios| Alta | 
 
 
 ### FrontOffice

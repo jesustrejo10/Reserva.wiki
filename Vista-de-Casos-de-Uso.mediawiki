@@ -343,8 +343,8 @@ Este módulo se encarga del
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-#2.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
-#3.1. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique error y lo envíe nuevamente.
+2.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+3.1. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique error y lo envíe nuevamente.
 |-
 |}
 

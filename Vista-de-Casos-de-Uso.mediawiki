@@ -41,7 +41,7 @@ Este módulo se encarga del inicio de sesión..........
 |}
 
 ==Módulo 1==
-=== Módulo para la ===
+=== Módulo de ingreso, seguridad y landing page===
 Este módulo se encarga del del ingreso al BackOffice del sistema, asi como de su
 seguridad mediante tecnicas de encriptamiento y un servicio de login.
 

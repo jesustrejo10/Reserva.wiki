@@ -4098,7 +4098,8 @@ Este módulo se encarga de los reclamos que se presenten en el portal
 #2. El usuario debe haber realizado al menos  un reclamo en el sistema
 |-
 !Condición Final del Éxito
-| Consulta Realizada|-
+| Consulta Realizada
+|-
 !Condición Final de Fallo
 | No se pudo cargar el  listado de reclamos del usuario
 |-
@@ -4141,7 +4142,8 @@ Este módulo se encarga de los reclamos que se presenten en el portal
 #3. El reclamo aun no debe estar en estado=procesado
 |-
 !Condición Final del Éxito
-| Reclamo Modificado exitosamente. Se registra la modificación en la BD |-
+| Reclamo Modificado exitosamente. Se registra la modificación en la BD
+|-
 !Condición Final de Fallo
 | No se pudo modificar el reclamo seleccionado
 |-
@@ -4165,19 +4167,18 @@ Este módulo se encarga de los reclamos que se presenten en el portal
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-#2-A. El cliente no ha realizado ningún reclamo.
+2-A. El cliente no ha realizado ningún reclamo.
      A1. Se despliega un mensaje de advertencia.
      A2. Vuelve a la página de inicio.
-#3-A. El cliente selecciona un reclamo que ya fue procesado.
+3-A. El cliente selecciona un reclamo que ya fue procesado.
      A1. Se despliega un mensaje de error.
      A2. Vuelve a la página de inicio.
-#6-A. El formulario de modificación cuenta con algún campo en blanco
+6-A. El formulario de modificación cuenta con algún campo en blanco
      A1.Se despliega un mensaje de cancelación.
      A2.Vuelve al número 4
-#6-B. El cliente presiona el botón cancelar 
+6-B. El cliente presiona el botón cancelar 
      A1.Se despliega un mensaje de cancelación.
      A2.Vuelve a la página de inicio
-
 |-
 |}
 

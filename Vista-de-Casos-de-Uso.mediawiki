@@ -2720,6 +2720,7 @@ Este módulo se encarga de crear, consultar, modificar y eliminar las reservas d
 === Módulo para la gestión de revisión (Review) de restaurante u hotel.===
 Este es un módulo  que se basa en comentarios, calificaciones, opiniones, fotos y puntuaciones de los usuarios sobre hoteles y restaurantes que ya hayan visitado.
 
+
 {|
 !Caso de Uso
 |RES_CU_FO_10_1  (Crear revisión de Hotel)
@@ -2727,11 +2728,11 @@ Este es un módulo  que se basa en comentarios, calificaciones, opiniones, fotos
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
-1)	Haber accedido al sistema como usuario.
+#	Haber accedido al sistema como usuario.
 
-2)	Haber creado una reserva en el Hotel que se desea reseñar.
+#	Haber creado una reserva en el Hotel que se desea reseñar.
 
-3)	Haber confirmado una reserva en el Hotel que se desea reseñar.
+#	Haber confirmado una reserva en el Hotel que se desea reseñar.
 
 |-
 !Condición Final del Éxito
@@ -2750,15 +2751,15 @@ Este es un módulo  que se basa en comentarios, calificaciones, opiniones, fotos
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-1.	El actor cliquea en el perfil del Hotel, agregar una revisión.
+#	El actor cliquea en el perfil del Hotel, agregar una revisión.
 
-2.	El sistema muestra el formulario de crear una revisión.
+#	El sistema muestra el formulario de crear una revisión.
 
-3.	El actor llena los datos del formulario, puntea al Hotel, ingresa el comentario, le da clic al botón agregar revisión. 
+#	El actor llena los datos del formulario, puntea al Hotel, ingresa el comentario, le da clic al botón agregar revisión. 
 
-4.	El sistema verifica la información del formulario, crea la revisión y envía un mensaje de éxito al actor. 
+#	El sistema verifica la información del formulario, crea la revisión y envía un mensaje de éxito al actor. 
 
-5.	El actor termina, y continúa navegando la página web.
+#	El actor termina, y continúa navegando la página web.
 
 |-
 !colspan="2"|Extensiones
@@ -2784,11 +2785,11 @@ Este es un módulo  que se basa en comentarios, calificaciones, opiniones, fotos
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
-1) Haber accedido al sistema como usuario.
+# Haber accedido al sistema como usuario.
 
-2) Haber creado una reserva en el Restaurante que se desea reseñar.
+# Haber creado una reserva en el Restaurante que se desea reseñar.
 
-3) Haber confirmado una reserva en el Restaurante que se desea reseñar.
+# Haber confirmado una reserva en el Restaurante que se desea reseñar.
 
 |-
 !Condición Final del Éxito
@@ -2807,15 +2808,15 @@ Este es un módulo  que se basa en comentarios, calificaciones, opiniones, fotos
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-1.	El actor cliquea en el perfil del Restaurante, agregar una revisión.
+#	El actor cliquea en el perfil del Restaurante, agregar una revisión.
 
-2.	El sistema muestra el formulario de crear una revisión.
+#	El sistema muestra el formulario de crear una revisión.
 
-3.	El actor llena los datos del formulario, puntea al Restaurante, ingresa el comentario, le da clic al botón agregar revisión. 
+#	El actor llena los datos del formulario, puntea al Restaurante, ingresa el comentario, le da clic al botón agregar revisión. 
 
-4.	El sistema verifica la información del formulario, crea la revisión y envía un mensaje de éxito al actor. 
+#	El sistema verifica la información del formulario, crea la revisión y envía un mensaje de éxito al actor. 
 
-5.	El actor termina, y continúa navegando la página web.
+#	El actor termina, y continúa navegando la página web.
 
 |-
 !colspan="2"|Extensiones
@@ -2840,9 +2841,9 @@ Este es un módulo  que se basa en comentarios, calificaciones, opiniones, fotos
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
-1)	Haber accedido al sistema como usuario.
+#	Haber accedido al sistema como usuario.
 
-2)	Haber creado una revisión de un Hotel.
+#	Haber creado una revisión de un Hotel.
 
 |-
 !Condición Final del Éxito
@@ -2861,21 +2862,21 @@ Este es un módulo  que se basa en comentarios, calificaciones, opiniones, fotos
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-1.	El actor ingresa en el perfil del hotel.
+#	El actor ingresa en el perfil del hotel.
 
-2.	El actor ingresa en la revisión realizada por el que desea eliminar.
+#	El actor ingresa en la revisión realizada por el que desea eliminar.
 
-3.	La página muestra una ventana emergente con las características de la revisión.
+#	La página muestra una ventana emergente con las características de la revisión.
 
-4.	El actor da clic en un botón de Eliminar Reserva.
+#	El actor da clic en un botón de Eliminar Reserva.
 
-5.	La página muestra un mensaje de confirmación.
+#	La página muestra un mensaje de confirmación.
 
-6.	El actor hace clic en Aceptar.
+#	El actor hace clic en Aceptar.
 
-7.	La página elimina la revisión y muestra mensaje de “realizado con éxito”.
+#	La página elimina la revisión y muestra mensaje de “realizado con éxito”.
 
-8.	El actor termina y puede continuar navegando o salir de la página web.
+#   El actor termina y puede continuar navegando o salir de la página web.
 
 |-
 !colspan="2"|Extensiones
@@ -2899,9 +2900,9 @@ Este es un módulo  que se basa en comentarios, calificaciones, opiniones, fotos
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
-1)	Haber accedido al sistema como usuario.
+#	Haber accedido al sistema como usuario.
 
-2)	Haber creado una revisión de un Restaurante.
+#	Haber creado una revisión de un Restaurante.
 
 |-
 !Condición Final del Éxito
@@ -2920,21 +2921,21 @@ Este es un módulo  que se basa en comentarios, calificaciones, opiniones, fotos
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-1.	El actor ingresa en el perfil del restaurant.
+#	El actor ingresa en el perfil del restaurant.
 
-2.	El actor da clic en el enlace de la revisión realizada por el mismo que desea eliminar.
+#	El actor da clic en el enlace de la revisión realizada por el mismo que desea eliminar.
 
-3.	La página muestra una ventana emergente con las características de la revisión.
+#	La página muestra una ventana emergente con las características de la revisión.
 
-4.	El actor da clic en un botón de Eliminar Reserva.
+#	El actor da clic en un botón de Eliminar Reserva.
 
-5.	La página muestra un mensaje de confirmación.
+#	La página muestra un mensaje de confirmación.
 
-6.	El actor hace clic en Aceptar.
+#	El actor hace clic en Aceptar.
 
-7.	La página elimina la revisión y muestra mensaje de “realizado con éxito”.
+#	La página elimina la revisión y muestra mensaje de “realizado con éxito”.
 
-8.	El actor termina y puede continuar navegando o salir de la página web.
+#	El actor termina y puede continuar navegando o salir de la página web.
 
 |-
 !colspan="2"|Extensiones
@@ -2958,9 +2959,9 @@ Este es un módulo  que se basa en comentarios, calificaciones, opiniones, fotos
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
-1)	Haber accedido al sistema como usuario.
+#	Haber accedido al sistema como usuario.
 
-2)	Haber creado una revisión de un Hotel.
+#	Haber creado una revisión de un Hotel.
 
 |-
 !Condición Final del Éxito
@@ -2979,11 +2980,11 @@ Este es un módulo  que se basa en comentarios, calificaciones, opiniones, fotos
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-1.	El actor ingresa en el perfil del hotel.
+#	El actor ingresa en el perfil del hotel.
 
-2.	El actor da clic en el enlace de la revisión a consultar.
+#	El actor da clic en el enlace de la revisión a consultar.
 
-3.	La página muestra una ventana emergente con las características de la revisión seleccionada.
+#	La página muestra una ventana emergente con las características de la revisión seleccionada.
 
 |-
 !colspan="2"|Extensiones
@@ -3002,9 +3003,9 @@ Este es un módulo  que se basa en comentarios, calificaciones, opiniones, fotos
 |-
 |colspan="2"|
 
-1)	Haber accedido al sistema como usuario.
+#	Haber accedido al sistema como usuario.
 
-2)	Haber creado una revisión de un Restaurant.
+#	Haber creado una revisión de un Restaurant.
 
 |-
 !Condición Final del Éxito
@@ -3023,11 +3024,11 @@ Este es un módulo  que se basa en comentarios, calificaciones, opiniones, fotos
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-1.	El actor ingresa en el perfil del Restaurant.
+#	El actor ingresa en el perfil del Restaurant.
 
-2.	El actor da clic en el enlace de la revisión a consultar.
+#	El actor da clic en el enlace de la revisión a consultar.
 
-3.	La página muestra una ventana emergente con las características de la revisión 
+#	La página muestra una ventana emergente con las características de la revisión 
 
 |-
 !colspan="2"|Extensiones
@@ -3035,4 +3036,3 @@ Este es un módulo  que se basa en comentarios, calificaciones, opiniones, fotos
 |colspan="2"|
 3.1. El actor puede regresar a la vista anterior. 
 |}
-

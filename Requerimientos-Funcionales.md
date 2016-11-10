@@ -30,9 +30,7 @@ Para identificar los requerimientos no funcionales es el siguiente: **RES_RNF_NR
 
 ## Casos de Uso:
 
-El formato para identificar los casos de usos  es el siguiente: **RES_CU_(FO-BO)_NM_NCU**
-
-**RES:** Sistema Reserva
+El formato para identificar los casos de usos  es el siguiente: **CU_(FO-BO)_NM_NCU**
 
 **CU:** Caso de uso
 

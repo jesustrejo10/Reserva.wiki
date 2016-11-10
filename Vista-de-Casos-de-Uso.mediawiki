@@ -4077,11 +4077,11 @@ Este módulo se encarga de los reclamos que se presenten en el portal
 |-
 |colspan="2"|
 # 3-A. El cliente envía el formulario de reclamos con algún campo en blanco.
-# A1. Se despliega un mensaje de error.
-#A2. Vuelve al paso 2.
+     A1. Se despliega un mensaje de error.
+     A2. Vuelve al paso 2.
 #4-A. El cliente presiona el botón cancelar
-#A1.Se despliega un mensaje de cancelación.
-#A2.Vuelve a la página de inicio
+     A1.Se despliega un mensaje de cancelación.
+     A2.Vuelve a la página de inicio
 |-
 |}
 

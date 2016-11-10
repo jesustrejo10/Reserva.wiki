@@ -285,13 +285,13 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
-| RES_RF_FO_18_01 | El sistema deberá permitir la visualización del Diario de Viaje |Alta|
-| RES_RF_FO_18_02 | El sistema deberá permitir la búsqueda de Diarios de Viaje por Rating |Alta|
-| RES_RF_FO_18_03 | El sistema deberá permitir la búsqueda de Diarios de Viaje por Fecha |Alta|
-| RES_RF_FO_18_04 | El sistema deberá permitir la búsqueda de Diarios de Viaje por Ubicación |Alta|
-| RES_RF_FO_18_05 | El sistema deberá permitir la creación de Diarios de Viaje |Alta|
-| RES_RF_FO_18_06 | El sistema deberá permitir la calificación de los Diarios de viaje |Alta|
-| RES_RF_FO_18_07 | El sistema deberá permitir el feedback de otros usuarios por medio de “like” y “Dislike” |Alta|
+| RES_RF_FO_05_01 | El sistema deberá permitir la visualización del Diario de Viaje |Alta|
+| RES_RF_FO_05_02 | El sistema deberá permitir la búsqueda de Diarios de Viaje por Rating |Alta|
+| RES_RF_FO_05_03 | El sistema deberá permitir la búsqueda de Diarios de Viaje por Fecha |Alta|
+| RES_RF_FO_05_04 | El sistema deberá permitir la búsqueda de Diarios de Viaje por Ubicación |Alta|
+| RES_RF_FO_05_05 | El sistema deberá permitir la creación de Diarios de Viaje |Alta|
+| RES_RF_FO_05_06 | El sistema deberá permitir la calificación de los Diarios de viaje |Alta|
+| RES_RF_FO_05_07 | El sistema deberá permitir el feedback de otros usuarios por medio de “like” y “Dislike” |Alta|
 
 
 ####Módulo 6

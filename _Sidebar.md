@@ -181,7 +181,7 @@
 [casosusodasmodulo3F]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-3-1
 [casosusodasmodulo4F]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-4-1
 [casosusodasmodulo5F]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-5-1
-[casosusodasmodulo6F]:hhttps://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-6-1
+[casosusodasmodulo6F]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-6-1
 [casosusodasmodulo7F]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-7-1
 [casosusodasmodulo8F]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-8-1
 [casosusodasmodulo9F]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-9-1

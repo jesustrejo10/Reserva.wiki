@@ -1965,9 +1965,163 @@ Este módulo se encarga del
 Este módulo se encarga del 
 
 
-==Módulo 9==
-=== Módulo para la ===
-Este módulo se encarga del 
+==Modulo 9==
+=== Módulo para la gestión de reserva de cruceros ===
+Este módulo se encarga de crear, consultar, modificar y eliminar las reservas de los cruceros.
+{|
+!Caso de Uso
+| RES_CU_FO_22_1 (Crear Reserva de Crucero)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber seleccionado un crucero para la reservación.
+# Haber completado los datos obligatorios para la reserva (cantidad de personas, la edad de las personas, la categoría que desee, el precio, sus datos personales, el camarote que desee, el tipo de cama, la forma de pago)
+|-
+!Condición Final del Éxito
+| La reserva se ha creado con éxito.|-
+!Condición Final de Fallo
+| La reserva no se pudo crear con éxito.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+| El actor presiona la opción Cruceros -> Reservar.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor realiza una búsqueda por cruceros.
+# El actor selecciona el crucero que desea.
+# El actor llena los datos del formulario para reservar el crucero.
+# El sistema valida los datos suministrados y consulta la disponibilidad del crucero.
+# Se realiza la reserva y se notifica al actor con un mensaje de éxito.|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# 1.1. El sistema consigue un error en la validación de los datos.
+# 1.2. El actor modifica los datos y reenvía el formulario.
+|-
+|}
+
+{|
+!Caso de Uso
+| RES_CU_FO_22_2 (Consultar reserva de Cruceros)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber iniciado sesión con un usuario del sistema.
+
+|-
+!Condición Final del Éxito
+| Se muestran las reservas activas de Crucero del usuario.
+|-
+!Condición Final de Fallo
+| N/A
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+| El actor presiona sobre la opción Cruceros -> Mis Reservas
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor consulta sus reservas activas.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# El actor no es un usuario valido del sistema.
+|-
+|}
+
+{|
+!Caso de Uso
+| RES_CU_FO_22_3 (Modificar reserva de crucero)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber iniciado sesión con un usuario del sistema.
+# Haber buscado las reservas que posee activas el usuario.
+|-
+!Condición Final del Éxito
+| Se modifica satisfactoriamente la reservación.
+|-
+!Condición Final de Fallo
+| No se puede modificar la reservación.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+| El actor presiona modificar reserva.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor busca sus reservas activas.
+# El actor selecciona la reserva a modificar y procede a editar sus datos.
+# El sistema verifica la disponibilidad del crucero para la modificación.
+# Se modifica la reservación y se notifica al usuario con un mensaje exitoso.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# El sistema no tiene disponibilidad para realizar la modificación de la reserva.
+
+|-
+|}
+
+{|
+!Caso de Uso
+| RES_CU_FO_22_4 (Eliminar reserva de Crucero)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber iniciado sesión con un usuario del sistema.
+# Haber buscado las reservas que posee activas el usuario.
+
+|-
+!Condición Final del Éxito
+| La reserva se elimina satisfactoriamente.
+|-
+!Condición Final de Fallo
+| La reserva no se pudo eliminar.
+|-
+!Actor Primario
+|
+* Usuario.
+|-
+!Disparador 
+| El actor presiona la opción eliminar reserva.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor revisa sus reservas.
+# El actor selecciona una reserva.
+# El actor realiza la eliminación de la reserva seleccionada.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# El actor no selecciono ninguna reserva a eliminar.
+
+|-
+|}
+
+
 
 
 ==Módulo 10==

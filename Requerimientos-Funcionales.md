@@ -234,7 +234,14 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_FO_09_04 | El sistema deberá eliminar una reserva de cruceros | Alta |
 | RES_RF_FO_09_05 | El sistema deberá permitir consultar la disponibilidad actual existente de cruceros e itinerarios para el servicio de reservas | Alta |
 
+####Módulo 10 Gestión de revisión (Review) de restaurante u hotel.
 
+|  Identificador    |      Requerimiento      |     Prioridad     |
+|:-----------------:|:-----------------------:|:-----------------:|
+| RES_RF_FO_10_1 | El sistema deberá crear una revisión | Alta | 
+| RES_RF_FO_10_2 | El sistema deberá eliminar una revisión | Alta | 
+| RES_RF_FO_10_1 | El sistema deberá consultar una revisión | Alta | 
+| RES_RF_FO_10_1 | El sistema deberá permitir calificar las revisiones de otros usuarios | Alta | 
 
 
 **#REVISEN ESTO!!!!**

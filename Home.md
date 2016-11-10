@@ -13,9 +13,9 @@
 | 3 |Módulo de |  |   |
 | 3 |Módulo de |  |   |
 | 3 |Módulo de |  |   |
-| 4 |Módulo de |  |   |
-| 4 |Módulo de |  |   |
-| 4 |Módulo de |  |   |
+| 4 |Módulo de gestión de vuelos. | Bryan Teixeira | 4  |
+| 4 |Módulo de gestión de vuelos. | Jeffrey Soares | 4  |
+| 4 |Módulo de gestión de vuelos. | Luis Rojas | 4  |
 | 5 |Módulo venta de boletos y ejecución del check-in. | Luis García | 5 |
 | 5 |Módulo venta de boletos y ejecución del check-in. | Daniel Rendón | 5 |
 | 5 |Módulo venta de boletos y ejecución del check-in. | Andrea Soto | 5 |

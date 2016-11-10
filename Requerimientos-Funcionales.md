@@ -73,22 +73,26 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_BO_11_06 | El sistema deberá permitir la modificación de las ofertas|Alta|
 | RES_RF_BO_11_07 | El sistema deberá permitir la activar y desactivar los paquetes|Alta|
 | RES_RF_BO_11_08 | El sistema deberá permitir activar y desactivar las ofertas|Alta|
-| CRU_RF_BO_24_01 | El sistema deberá permitir agregar cruceros | Alta | 
-| CRU_RF_BO_24_02 | El sistema deberá permitir actualizar cruceros | Alta | 
-| CRU_RF_BO_24_03 | El sistema deberá permitir eliminar cruceros | Alta | 
-| CRU_RF_BO_24_04 | El sistema deberá permitir consultar cruceros | Alta | 
-| CRU_RF_BO_24_05 | El sistema deberá permitir agregar cabinas| Alta | 
-| CRU_RF_BO_24_06 | El sistema deberá permitir actualizar cabinas| Alta | 
-| CRU_RF_BO_24_07 | El sistema deberá permitir eliminar cabinas| Alta | 
-| CRU_RF_BO_24_08 | El sistema deberá permitir consultar cabinas| Alta | 
-| CRU_RF_BO_24_09 | El sistema deberá permitir agregar camarotes| Media| 
-| CRU_RF_BO_24_10 | El sistema deberá permitir actualizar camarotes| Media| 
-| CRU_RF_BO_24_11 | El sistema deberá permitir eliminar camarotes| Media | 
-| CRU_RF_BO_24_12 | El sistema deberá permitir consultar camarotes| Media | 
-| CRU_RF_BO_24_09 | El sistema deberá permitir agregar itinerarios| Alta | 
-| CRU_RF_BO_24_10 | El sistema deberá permitir actualizar itinerarios| Alta | 
-| CRU_RF_BO_24_11 | El sistema deberá permitir eliminar itinerarios| Alta | 
-| CRU_RF_BO_24_12 | El sistema deberá permitir consultar itinerarios| Alta | 
+
+
+|  Identificador    |      Requerimiento      |     Prioridad     |
+|:-----------------:|:-----------------------:|:-----------------:|
+| RES_RF_BO_24_01 | El sistema deberá permitir agregar cruceros | Alta | 
+| RES_RF_BO_24_02 | El sistema deberá permitir actualizar cruceros | Alta | 
+| RES_RF_BO_24_03 | El sistema deberá permitir eliminar cruceros | Alta | 
+| RES_RF_BO_24_04 | El sistema deberá permitir consultar cruceros | Alta | 
+| RES_RF_BO_24_05 | El sistema deberá permitir agregar cabinas| Alta | 
+| RES_RF_BO_24_06 | El sistema deberá permitir actualizar cabinas| Alta | 
+| RES_RF_BO_24_07 | El sistema deberá permitir eliminar cabinas| Alta | 
+| RES_RF_BO_24_08 | El sistema deberá permitir consultar cabinas| Alta | 
+| RES_RF_BO_24_09 | El sistema deberá permitir agregar camarotes| Media| 
+| RES_RF_BO_24_10 | El sistema deberá permitir actualizar camarotes| Media| 
+| RES_RF_BO_24_11 | El sistema deberá permitir eliminar camarotes| Media | 
+| RES_RF_BO_24_12 | El sistema deberá permitir consultar camarotes| Media | 
+| RES_RF_BO_24_09 | El sistema deberá permitir agregar itinerarios| Alta | 
+| RES_RF_BO_24_10 | El sistema deberá permitir actualizar itinerarios| Alta | 
+| RES_RF_BO_24_11 | El sistema deberá permitir eliminar itinerarios| Alta | 
+| RES_RF_BO_24_12 | El sistema deberá permitir consultar itinerarios| Alta | 
 
 ### FrontOffice
 

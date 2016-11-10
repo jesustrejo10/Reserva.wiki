@@ -18,6 +18,8 @@ seguridad mediante tecnicas de encriptamiento y un servicio de login.
 
 •	Gestión de aviones y sus características.
 
+En este módulo se podrán manejar acciones como agregar, editar y consultar aviones con sus respectivas características; aunque no se eliminarán en la opción editar se puede deshabilitar y posteriormente habilitar un avión. También se pueden guardar los fallos que ha presentado el avión y consultar su estadísticas. Para este módulo se tiene como actor principal el administrador y el operador del sistema. 
+
 •	Gestión de rutas comerciales.
 
  Consiste en crear, modificar, activar e inactivar las rutas comerciales que cubriran tanto los aviones como los cruceros, actúan dos roles, Administrador (Crea, modifica, activa e inactiva) y Colocador (Crea y modifica).

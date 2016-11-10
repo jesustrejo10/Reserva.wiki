@@ -61,6 +61,12 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_BO_01_04 | El sistema debe permitir la recuperacion de la contraseña del usuario |Alta|
 | RES_RF_BO_01_05 | El sistema deberá permitir una sesion activa por usuario unicamente |Alta|
 | RES_RF_BO_01_06 | El sistema deberá redirigir al usuario tras el login a una pagina de inicio desde donde acceder a todos los modulos |Alta|
+| RES_RF_BO_04_01 | El sistema deberá El sistema deberá crear un vuelo. |Alta|
+| RES_RF_BO_04_02 | El sistema deberá eliminar un vuelo. |Alta|
+| RES_RF_BO_04_03 | El sistema deberá consultar un vuelo. |Alta|
+| RES_RF_BO_04_04 | El sistema deberá modificar un vuelo. |Alta|
+| RES_RF_BO_04_05 | El sistema deberá validar que un avión pueda recorrer la distancia de una ruta especificada. |Alta|
+| RES_RF_BO_04_06 | El sistema deberá calcular la fecha de llegada en dd/mm/aaaa hh:mm de un vuelo a su destino |Alta|
 | RES_RF_BO_07_01 | El sistema deberá permitir la creación de un extravío.|Alta|
 | RES_RF_BO_07_02 | El sistema deberá permitir la eliminación de un extravío.|Alta|
 | RES_RF_BO_07_03 | El sistema deberá permitir la consulta de un extravío.|Alta|

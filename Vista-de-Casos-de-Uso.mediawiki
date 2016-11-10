@@ -809,7 +809,7 @@ Este módulo se encarga del
 
 
 ==Módulo 2==
-=== Módulo para la ===
+=== Módulo para la búsqueda y reserva de boletos ===
 Este módulo se encarga del 
 
 

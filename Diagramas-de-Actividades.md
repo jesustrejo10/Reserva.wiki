@@ -40,7 +40,13 @@
 ### Módulo de 
 
 ##Modulo 11
-### Módulo de 
+### Módulo para la gestión de ofertas y paquetes.
+### Administrador: Gestión de Paquetes
+[ ![Diagrama Actividades M11_1] (http://i.imgur.com/UNg7OAS.png) ](http://i.imgur.com/UNg7OAS.png)
+### Cargador: Gestión de Paquetes
+[ ![Diagrama Actividades M11_2] (http://i.imgur.com/AL1Xgas.png) ](http://i.imgur.com/AL1Xgas.png)
+### Administrador: Gestión de Ofertas
+[ ![Diagrama Actividades M11_2] (http://i.imgur.com/1nWqv2B.png) ](http://i.imgur.com/1nWqv2B.png)
 
 ##Modulo 12
 ### Módulo de 

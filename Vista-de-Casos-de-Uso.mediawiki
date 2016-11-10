@@ -1,45 +1,5 @@
 =BackOffice=
 
-==Modulo 100 EJEMPLO==
-=== Módulo para la Gestión de login ===
-Este módulo se encarga del inicio de sesión..........
-{|
-!Caso de Uso
-|RES_CU_BO_100_1 (Inicio de sesión)
-|-
-!colspan="2"|Precondiciones
-|-
-|colspan="2"|
-#1. Conexión de Red.
-|-
-!Condición Final del Éxito
-|Ingreso del Usuario al Sistema.
-|-
-!Condición Final de Fallo
-|Que el usuario no logre ingresar al sistema.
-|-
-!Actor Primario
-|
-*Usuario.
-|-
-!Disparador 
-|Introduce su “Usuario” y “Contraseña” y luego selecciona la opción “Aceptar”.
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-#1. El usuario introduce su Usuario y Contraseña y luego selecciona la opción Aceptar.
-#2. El sistema despliega el Dashboard inicial desde donde se accede a los distintos módulos. El CU termina.
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-1-A. El Usuario o el Password introducido es incorrecto.
-1-A. El sistema muestra un mensaje informativo “Usuario o Contraseña Incorrecta”. El CU termina.
-
-|-
-|}
-
 ==Módulo 1==
 === Módulo de ingreso, seguridad y landing page===
 Este módulo se encarga del del ingreso al BackOffice del sistema, asi como de su
@@ -5044,7 +5004,7 @@ Este es un módulo  que se basa en la reserva de automóvil durante la visita a 
 
 
 
-==Modulo 7==
+==Módulo 7==
 === Módulo para la Gestión de reserva de habitación de hotel===
 Este módulo se encarga de realizar la reserva de una habitación de hotel. Sus funcionalidades son, consultar disponibilidad de habitación para el hotel escogido, consultar características de cada habitación, modificar una reserva, activar y desactivar una reserva y eliminar la misma.
 {|

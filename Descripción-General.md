@@ -26,6 +26,8 @@ En este módulo se podrán manejar acciones como agregar, editar y consultar avi
 
 •	Gestión de vuelos y sus características.
 
+Consiste en el manejo de la información referida a los vuelos, tales como: fecha y hora de despegue, fecha y hora de aterrizaje, código de vuelo y código de avión. Participaran 3 tipos diferentes de usuario que serán: administrador (agrega, modifica, consulta y elimina), operador (consulta) y cargador (crea, modifica y consulta). Para gestionar un vuelo correctamente, se deberá validar que el avión tenga capacidad de cubrir los km de distancia de una ruta en específica. 
+
 •	Gestión de caja del restaurante.
 
 •	Módulo para la venta de boletos y ejecución de check-in, incluye el equipaje.

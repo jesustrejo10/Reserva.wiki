@@ -62,6 +62,11 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
+| RES_RF_BO_02_01 | El sistema deberá crear una revisión |Alta|
+| RES_RF_BO_02_02 | El sistema deberá eliminar una revisión |Alta|
+| RES_RF_BO_02_03 | El sistema deberá consultar una revisión |Alta|
+| RES_RF_BO_02_04 | El sistema deberá permitir calificar las revisiones de otras personas |Alta|
+
 
 ####Módulo 3 Modulo para la gestion de rutas comerciales.
 
@@ -135,7 +140,13 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
-
+| RES_RF_BO_09_01 | El sistema deberá permitir agregar hoteles.|Alta|
+| RES_RF_BO_09_02 | El sistema deberá permitir modificar hoteles.|Alta|
+| RES_RF_BO_09_03 | El sistema deberá permitir consultar hoteles.|Alta|
+| RES_RF_BO_09_04 | El sistema deberá permitir eliminar hoteles.|Alta|
+| RES_RF_BO_09_05 | El sistema deberá permitir asignar habitaciones.|Alta|
+| RES_RF_BO_09_06 | El sistema deberá permitir liberar habitaciones.|Alta|
+| RES_RF_BO_09_07 | El sistema deberá permitir generar facturas.|Alta|
 
 ####Módulo 10 Modulo para la gestion de restaurantes por ciudad.
 
@@ -162,13 +173,23 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 |:-----------------:|:-----------------------:|:-----------------:|
 
 
-####Módulo 13 Modulo para la gestion de roles. 
+####Módulo 13 Módulo para la gestión de roles. 
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
+|RES_RF_BO_13_01| El sistema deberá crear roles |Alta|
+|RES_RF_BO_13_02| El sistema deberá eliminar roles |Alta|
+|RES_RF_BO_13_03| El sistema deberá poder cambiar roles a los usuarios |Alta|
+|RES_RF_BO_13_04| El sistema deberá consultar rol del usuario |Alta|
+|RES_RF_BO_13_05| El sistema deberá crear privilegios |Alta|
+|RES_RF_BO_13_06| El sistema deberá poder asignar privilegios a los roles |Alta|
+|RES_RF_BO_13_07| El sistema deberá eliminar privilegios |Alta|
+|RES_RF_BO_13_08| El sistema deberá consultar privilegios de los roles |Alta|
+|RES_RF_BO_13_09| El sistema deberá modificar privilegios |Alta|
+|RES_RF_BO_13_10| El sistema deberá permitir quitar privilegios a los roles |Alta|
+|RES_RF_BO_13_11| El sistema deberá modificar roles |Alta|
 
-
-####Módulo 14 Modulo para la gestion de cruceros.
+####Módulo 14 Módulo para la gestión de cruceros.
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|

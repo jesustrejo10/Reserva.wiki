@@ -54,10 +54,16 @@
 
 
 ##Modulo 12
-### Módulo de 
+### Módulo de Gestión de Usuarios
+[ ![Diagrama Secuencia M12_1] (http://i.imgur.com/BVFAQJ9.png) ](http://i.imgur.com/BVFAQJ9.png)
+[ ![Diagrama Secuencia M12_2] (http://i.imgur.com/fmoUSh3.png) ](http://i.imgur.com/fmoUSh3.png)
+[ ![Diagrama Secuencia M12_3] (http://i.imgur.com/MJv5rnx.png) ](http://i.imgur.com/MJv5rnx.png)
 
 ##Modulo 13
-### Módulo de 
+### Módulo para la gestión de roles 
+[ ![Diagrama Secuencia M13] (http://i.imgur.com/zukxgZG.png) ](http://i.imgur.com/zukxgZG.png)
+
+
 
 ##Modulo 14
 ### Módulo de 
@@ -93,7 +99,8 @@
 ### Módulo de 
 
 ##Modulo 9
-### Módulo de 
+### Módulo para la gestión de reserva de cruceros.
+[ ![Diagrama Secuencia M9] (http://i.imgur.com/IjDvxbg.png)
 
 ##Modulo 10
 ### Gestión de revisión (review) de restaurante u hotel

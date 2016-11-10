@@ -80,7 +80,8 @@
 ### Módulo de 
 
 ##Modulo 6
-### Módulo de 
+### Módulo para la gestión de reserva de automóviles.
+[ ![Diagrama Actividades M6] (http://i.imgur.com/eJpGFhF.png)
 
 ##Modulo 7
 ### Módulo de 

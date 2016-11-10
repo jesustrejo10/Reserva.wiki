@@ -38,9 +38,9 @@
 | 12 |Módulo de |  |  | 
 | 12 |Módulo de |  |  | 
 | 12 |Módulo de |  |  | 
-| 13 |Módulo de |  |  | 
-| 13 |Módulo de |  |  | 
-| 13 |Módulo de |  |  | 
+| 13 |Módulo para la gestión de roles | Manuel Irazabal  | 13 | 
+| 13 |Módulo para la gestión de roles | Unai Lecue  | 13 | 
+| 13 |Módulo para la gestión de roles | Henry Rojas | 13 | 
 | 14 |Módulo de Gestión de Cruceros| María Victoria Echeverría | 24 | 
 | 14 |Módulo de Gestión de Cruceros| Jessica Pérez | 24 | 
 | 14 |Módulo de Gestión de Cruceros| Juan Zozaya | 24 | 

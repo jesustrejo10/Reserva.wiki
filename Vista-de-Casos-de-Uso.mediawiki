@@ -49,7 +49,264 @@ Este módulo se encarga del
 ==Módulo 2==
 === Módulo para la  Gestión de aviones y sus características ===
 Este módulo se encarga del registro, edición y consulta de aviones con sus características. 
+{|
+!Caso de Uso
+|CU_BO_2_1 (Agregar avión)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Conexión de Red.
+#2. Ingresar al sistema como administrador
+|-
+!Condición Final del Éxito
+|Se agregó un avión al sistema.
+|-
+!Condición Final de Fallo
+|No se logró agregar un avión al sistema.
+|-
+!Actor Primario
+|
+*Administrador.
+|-
+!Disparador 
+|El administrador le da clic al botón agregar avión.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor ingresa al sistema
+#2. El actor cliquea en la opción Avión.
+#3. El sistema muestra la opción agregar avión.
+#4. El actor llena los datos del formulario y le da clic al botón agregar avión. 
+#5. El sistema verifica la información del formulario, crea el avión y envía un mensaje de éxito al actor. 
 
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+#2. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique el error y lo envíe nuevamente.
+#3. El actor corrige errores y reenvía el formulario.
+|-
+|}
+{|
+!Caso de Uso
+|CU_B0_2_2 (Editar avión).
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Conexión de Red.
+#2. Debe existir el avión a editar.
+#3. El usuario tiene que estar registrado en el sistema como administrador o cargador.
+
+|-
+!Condición Final del Éxito
+|Información del avión modificada y guardada en la base de datos correctamente.
+|-
+!Condición Final de Fallo
+|Que no se modifique el avión. 
+|-
+!Actor Primario
+|
+*Administrador
+*Operador
+|-
+!Disparador 
+|Seleccionar la opción “Gestión de Avión” →”Editar avión”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor ingresa al sistema
+#2. El actor cliquea en la opción avión.
+#3. El actor selecciona editar avión 
+#4. El sistema muestra el formulario con los datos del avión para su edición.
+#5.  El actor llena los datos del formulario y le da clic al botón continuar. 
+#6. El sistema verifica la información del formulario, edita el avión y envía un mensaje de éxito al actor.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+#2. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique el error y lo envíe nuevamente.
+#3. El actor corrige errores y reenvía el formulario.
+|-
+|}
+{|
+!Caso de Uso
+|CU_BO_2_3 (Agregar fallo)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Conexión de Red.
+#2. Ingresar al sistema como administrador
+|-
+!Condición Final del Éxito
+|Se agregó la falla con éxito.
+|-
+!Condición Final de Fallo
+|No se logró agregar la falla al sistema.
+|-
+!Actor Primario
+|
+*Administrador.
+|-
+!Disparador 
+|El administrador le da clic al botón agregar falla.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor ingresa al sistema
+#2. El actor cliquea en la opción Avión.
+#3. El sistema muestra la opción agregar fallo.
+#4. El actor llena los datos del formulario y le da clic al botón agregar fallo. 
+#5. El sistema verifica la información del formulario, agrega el fallo y envía un mensaje de éxito al actor.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#1.  El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+#2. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique el error y lo envíe nuevamente.
+#3. El actor corrige errores y reenvía el formulario.
+|-
+|}
+{|
+!Caso de Uso
+|CU_B0_2_4 (Deshabilitar avión).
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Conexión de Red.
+#2. Debe existir el avión a inactivar.
+#3. El usuario tiene que estar registrado en el sistema como administrador.
+
+|-
+!Condición Final del Éxito
+|Deshabilitar el avión con éxito
+|-
+!Condición Final de Fallo
+|Que no se inactive el avión. 
+|-
+!Actor Primario
+|
+*Administrador
+|-
+!Disparador 
+|Seleccionar la opción “Gestión de Avión” → ”Editar avión” →”Deshabilitar avión”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor ingresa en el sistema.
+#2. El actor ingresa en la opción avión
+#3. El actor selecciona Editar avión
+#4. El sistema muestra una ventana desplegable con las características del avión.
+#5. El actor da clic en un botón de Deshabilitar avión.
+#6. El sistema  muestra un mensaje de confirmación.
+#7. El actor hace clic en Aceptar.
+#8. Se deshabilita el avión y muestra mensaje “realizado con éxito”.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#1. El actor le da clic al botón de atrás y regresa a la opción anterior. 
+#2. El actor le da clic al botón de cancelar y regresa a la opción anterior. 
+#3. El sistema no puede deshabilitar el avión y muestra un mensaje de error de confirmación “El avión no se pudo deshabilitar”.
+|-
+|}
+{|
+!Caso de Uso
+|CU_B0_2_5 (Deshabilitar avión).
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Conexión de Red.
+#2. Debe existir el avión a Habilitar.
+#3. El usuario tiene que estar registrado en el sistema como administrador.
+
+|-
+!Condición Final del Éxito
+|Habilitar el avión con éxito
+|-
+!Condición Final de Fallo
+|Que no se habilite el avión. 
+|-
+!Actor Primario
+|
+*Administrador
+|-
+!Disparador 
+|Seleccionar la opción “Gestión de Avión” → ”Editar avión” →”Habilitar avión”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor ingresa en el sistema.
+#2. El actor ingresa en la opción avión
+#3. El actor selecciona Editar avión
+#4. El sistema muestra una ventana desplegable con las características del avión.
+#5. El actor da clic en un botón de Habilitar avión.
+#6. El sistema  muestra un mensaje de confirmación.
+#7. El actor hace clic en Aceptar.
+#8. Se habilita el avión y muestra mensaje “realizado con éxito”.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#1. El actor le da clic al botón de atrás y regresa a la opción anterior. 
+#2. El actor le da clic al botón de cancelar y regresa a la opción anterior. 
+#3. El sistema no puede habilitar el avión y muestra un mensaje de error de confirmación “El avión no se pudo habilitar”.
+|-
+|}
+{|
+!Caso de Uso
+|CU_B0_2_6 (Consultar avión).
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Conexión de Red.
+#2. El usuario tiene que estar registrado en el sistema como administrador u operador.
+
+|-
+!Condición Final del Éxito
+|Consultar el avión con éxito
+|-
+!Condición Final de Fallo
+|Que no se pueda consultar el avión. 
+|-
+!Actor Primario
+|
+*Administrador
+* Operador
+|-
+!Disparador 
+|Seleccionar la opción “Gestión de Avión” → ”Consultar avión”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1 El actor ingresa al sistema
+#2. El actor cliquea en la opción avión.
+#3. El actor selecciona consultar avión 
+#4. El sistema muestra los campos de identificación del avión para realizar la consulta.
+#5.  El actor llena los datos y le da clic al botón continuar. 
+#6. El sistema verifica la información, muestra los datos del avión y envía un mensaje de éxito al actor. 
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#1. El actor le da clic al botón de cancelar y regresa a la opción anterior. 
+#2. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique el error y lo envíe nuevamente.
+#3. El actor corrige errores y reenvía los datos.
+|-
+|}
 
 
 ==Módulo 3==
@@ -250,13 +507,516 @@ Este módulo se encarga del
 
 
 ==Módulo 6==
-=== Módulo para la ===
-Este módulo se encarga del 
+=== Módulo para la gestión de comidas y bebidas por vuelo ===
+Este módulo se encarga de asignar comidas y bebidas a los distintos vuelos en base al tiempo del mismo.
+
+{|
+!Caso de Uso
+|RES_CU_BO_06_1 (Agregar plato al vuelo)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#  El actor debe haber accedido al sistema como usuario.
+#  Debe existir algún vuelo.
+
+|-
+!Condición Final del Éxito
+|Se agregan platos al vuelo.
+|-
+!Condición Final de Fallo
+|No se agregan platos al vuelo.
+|-
+!Actor Primario
+|
+*Administrador.
+*Cargador.
+|-
+!Disparador 
+|Seleccionar la opción “Gestión de comidas” →”Agregar por vuelo”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#	El actor selecciona un vuelo dentro de la pestaña de Gestión de Comida/Agregar por vuelo.
+#	El sistema indica las características especificas del vuelo (hora de salida, hora de llegada, cuantas comidas se tienen que asignar para ese vuelo, cantidad de platos por vuelo por clase).
+#	El actor procede a seleccionar cuales son las comidas a asignar.
+#	El sistema procede a la verificación total de platos seleccionados y esta concuerde con la cantidad de platos por vuelo por clase.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# 1-A El usuario presiona el botón cancelar, por ende el caso de uso termina.
+# 4-A No coinciden la cantidad de platos seleccionados con la cantidad de platos por vuelos por clase.
+
+
+|-
+|}
+
+
+{|
+!Caso de Uso
+|RES_CU_BO_06_2 (Agregar bebida al vuelo)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#  El actor debe haber accedido al sistema como usuario.
+#  Debe existir algún vuelo.
+
+|-
+!Condición Final del Éxito
+|Se agregan bebidas al vuelo.
+|-
+!Condición Final de Fallo
+|No se agregan bebidas al vuelo.
+|-
+!Actor Primario
+|
+*Administrador.
+*Cargador.
+|-
+!Disparador 
+|Seleccionar la opción “Gestión de comidas” →”Agregar por vuelo”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#	El actor selecciona un vuelo dentro de la pestaña de Gestión de Comida/Agregar por vuelo.
+#	El sistema indica las características especificas del vuelo (hora de salida, hora de llegada, cuantas comidas se tienen que asignar para ese vuelo, cantidad de platos por vuelo por clase).
+#	El actor procede a seleccionar cuales son las bebidas a asignar.
+#	El sistema procede a la verificación total de las bebidas seleccionadas.
+
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# 1-A El usuario presiona el botón cancelar, por ende el caso de uso termina.
+# 4-A No coinciden la cantidad de bebidas seleccionadas con la cantidad de bebidas por vuelos por clase.
+
+
+|-
+|}
+
+
+{|
+!Caso de Uso
+|RES_CU_BO_06_3 (Agregar plato nuevo)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#  El actor debe haber accedido al sistema como usuario.
+
+|-
+!Condición Final del Éxito
+|Se agrega un plato nuevo a la lista de comidas.
+|-
+!Condición Final de Fallo
+|Agregar un plato nuevo no se pudo proceder.
+|-
+!Actor Primario
+|
+*Administrador.
+
+|-
+!Disparador 
+|Seleccionar la opción de “Gestión de comidas” →”Administrar”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#	El actor selecciona la pestaña de Gestión de Comida/Administrar.
+#	El sistema muestra los formularios a llenar.
+#	El sistema inserta el nuevo plato en la base de datos.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# 1-A El usuario presiona el botón cancelar, por ende el caso de uso termina.
+# 2-A Omisión de un parámetro obligatorio, se despliega un mensaje de error, regresar al paso 2.
+
+|-
+|}
+
+{|
+!Caso de Uso
+|RES_CU_BO_06_4 (Agregar bebida nueva)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#  El actor debe haber accedido al sistema como usuario.
+
+|-
+!Condición Final del Éxito
+| Se agrega una nueva bebida a la lista de bebidas.
+|-
+!Condición Final de Fallo
+| Agregar una bebida nueva no se pudo proceder.
+|-
+!Actor Primario
+|
+*Administrador.
+
+|-
+!Disparador 
+|Seleccionar la opción de “Gestión de comidas” →”Administrar”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#	El actor selecciona la pestaña de Gestión de Comida/Administrar.
+#	El sistema muestra los formularios a llenar.
+#	El sistema inserta la nueva bebida en la base de datos.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# 1-A El usuario presiona el botón cancelar, por ende el caso de uso termina.
+# 2-A Omisión de un parámetro obligatorio, se despliega un mensaje de error, regresar al paso 2.
+
+|-
+|}
+
+
+
+
+
+
+
+{|
+!Caso de Uso
+|RES_CU_BO_06_5 (Modificar plato)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#  El actor debe haber accedido al sistema como usuario.
+#  El plato en cuestión debe existir en el sistema previamente.
+|-
+!Condición Final del Éxito
+| Se modifica el estatus del plato.
+|-
+!Condición Final de Fallo
+| Modificar el plato no pudo proceder.
+|-
+!Actor Primario
+|
+*Administrador.
+
+|-
+!Disparador 
+|Seleccionar la opción de “Gestión de comidas” →”Administrar”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#	El actor selecciona la pestaña de Gestión de Comida/Administrar.
+#	El actor selecciona el plato a modificar y cambia el estatus.
+#          El sistema actualiza el estatus del plato en la base de datos.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# 1-A El usuario presiona el botón cancelar, por ende el caso de uso termina.
+
+|-
+|}
+
+
+{|
+!Caso de Uso
+|RES_CU_BO_06_6 (Modificar bebida)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#  El actor debe haber accedido al sistema como usuario.
+#  La bebida en cuestión debe existir en el sistema previamente.
+|-
+!Condición Final del Éxito
+| Se modifica el estatus de la bebida.
+|-
+!Condición Final de Fallo
+| Modificar la bebida no pudo proceder.
+|-
+!Actor Primario
+|
+*Administrador.
+
+|-
+!Disparador 
+|Seleccionar la opción de “Gestión de comidas” →”Administrar”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#	El actor selecciona la pestaña de Gestión de Comida/Administrar.
+#	El actor selecciona la bebida a modificar y cambia el estatus.
+#          El sistema actualiza el estatus de la bebida en la base de datos.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# 1-A El usuario presiona el botón cancelar, por ende el caso de uso termina.
+
+|-
+|}
+
+
+{|
+!Caso de Uso
+|RES_CU_BO_06_7 (Consultar comidas de vuelo)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#  El actor debe haber accedido al sistema como usuario.
+
+|-
+!Condición Final del Éxito
+| Se consulta la base de datos.
+|-
+!Condición Final de Fallo
+| La consulta no pudo proceder.
+|-
+!Actor Primario
+|
+*Administrador.
+
+|-
+!Disparador 
+|Seleccionar la opción de “Gestión de comidas” →”Consultar”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#	El actor selecciona la pestaña de Gestión de Comida/Consultar.
+#	El sistema muestra los vuelos con sus comidas y bebidas disponibles.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# 1-A El usuario presiona el botón cancelar, por ende el caso de uso termina.
+
+|-
+|}
+
 
 
 ==Módulo 7==
-=== Módulo para la ===
-Este módulo se encarga del 
+=== Módulo para la gestión de extravío de equipaje.===
+Este módulo se encarga de solventar los extravíos de equipaje.
+
+{|
+!Caso de Uso
+|RES_CU_BO_07_1 (Agregar extravío de equipaje)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber accedido al sistema como operador.
+# Haber recibido un reclamo de tipo extravío de equipaje.
+|-
+!Condición Final del Éxito
+| El extravío se creó con éxito.
+|-
+!Condición Final de Fallo
+| El extravío no se pudo crear.
+|-
+!Actor Primario
+|
+*Operador.
+|-
+!Disparador 
+| El actor le da clic al botón de agregar extravío.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor cliquea en el perfil de extravío de equipaje, el botón agregar un extravío.
+#El actor usa un método, para extraer los datos del formulario de los reclamos de tipo equipaje, y cargarlos en una tabla, cliqueando en cargar extravío.
+#El sistema verifica la información del formulario, crea el extravío de equipaje y envía un mensaje de éxito al actor.
+ |-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+
+3.1. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique error y lo envíe nuevamente.
+|-
+|}
+
+{|
+!Caso de Uso
+|RES_CU_BO_07_2 (Modificar extravío de equipaje)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber accedido al sistema como operador.
+# Haber creado un extravío de equipaje.
+|-
+!Condición Final del Éxito
+| El extravío se modificó con éxito.
+|-
+!Condición Final de Fallo
+| El extravío no se pudo modificar.
+|-
+!Actor Primario
+|
+*Operador.
+|-
+!Disparador 
+| El actor le da clic al botón de modificar extravío de equipaje.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor cliquea en el perfil de extravío de equipaje, el botón editar un extravío.
+#El sistema muestra el formulario de editar un extravío.
+ #El actor modifica los datos del formulario, da clic al botón editar extravío.
+ |-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+3.1. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique error y lo envíe nuevamente.
+|-
+|}
+
+{|
+!Caso de Uso
+|RES_CU_BO_07_3 (Consultar extravío de equipaje)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber accedido al sistema como operador.
+# Haber creado un extravío de equipaje.
+|-
+!Condición Final del Éxito
+| Consultar un extravío de equipaje con éxito.
+|-
+!Condición Final de Fallo
+| No se pudo consultar el extravío de equipaje.
+|-
+!Actor Primario
+|
+*Operador.
+|-
+!Disparador 
+| El actor le da clic al botón de Consultar extravío de equipaje.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor ingresa en el perfil de extravío de equipaje.
+#El actor ingresa en la tabla que contiene todos los extravíos.
+#El actor realiza una búsqueda en el campo Buscar.
+#El actor da clic en el botón de Consultar extravío.
+#La página muestra el resultado de la búsqueda
+#El actor hace clic en Observar extravío.
+#La página muestra los datos de ese extravío.
+ |-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2.1. El actor le da clic al botón de atrás y regresa a la vista anterior. 
+4.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+7.1. La página no puede mostrar el extravío y muestra de un mensaje de error.
+|-
+|}
+
+{|
+!Caso de Uso
+|RES_CU_BO_07_4 (Eliminar extravío de equipaje)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber accedido al sistema como operador.
+# Haber creado un extravío de equipaje.
+|-
+!Condición Final del Éxito
+| Eliminar un extravío de equipaje con éxito.
+|-
+!Condición Final de Fallo
+| No se pudo eliminar el extravío de equipaje.
+|-
+!Actor Primario
+|
+*Operador.
+|-
+!Disparador 
+| El actor le da clic al botón de Eliminar extravío de equipaje.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El actor ingresa en el perfil del extravío de equipaje.
+#El actor ingresa en la tabla que contiene todos los extravíos.
+#El actor realiza una búsqueda en el campo buscar.
+#El actor da clic en un botón de Eliminar extravío.
+#La página muestra un mensaje de confirmación.
+#El actor cliquea en Aceptar.
+#La página elimina el extravío y muestra mensaje de éxito de eliminación.
+ |-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2.1. El actor le da clic al botón de atrás y regresa a la vista anterior. 
+4.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+7.1.  La página no puede eliminar el extravío y muestra de un mensaje de error.
+|-
+|}
+
+{|
+!Caso de Uso
+|RES_CU_BO_07_5 (Cambiar Status de equipaje)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber accedido al sistema como operador.
+#Haber creado un extravío de equipaje.
+#Haber accedido al perfil de modificar un extravío de equipaje.
+|-
+!Condición Final del Éxito
+| Status de equipaje cambiado con éxito.
+|-
+!Condición Final de Fallo
+| No se pudo modificar el status del equipaje.
+|-
+!Actor Primario
+|
+*Operador.
+|-
+!Disparador 
+| El actor le da clic al botón de modificar status.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor ingresa en el perfil de extravío de equipaje.
+#El actor ingresa en la tabla que contiene todos los extravíos.
+#El actor cliquea en el icono del status, para modificar el valor del mismo.
+#La página muestra un mensaje de confirmación.
+#El actor cliquea en Aceptar.
+#La página modifica el status con éxito.
+ |-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2.1. El actor puede regresar a la vista anterior. 
+|-
+|}
+
 
 
 ==Módulo 8==
@@ -522,8 +1282,8 @@ Este módulo se encarga del registro de vehículos por ciudad.
 
 
 ==Módulo 9==
-=== Módulo para la ===
-Este módulo se encarga del 
+=== Módulo para la gestión de hoteles por ciudad ===
+Este módulo se encarga del registro, modificación, eliminación y consulta de hoteles, así como de la asignación y liberación de habitaciones, y generación de facturas. 
 
 
 ==Módulo 10==
@@ -1901,8 +2661,179 @@ Este módulo se encarga del
 
 
 ==Módulo 4==
-=== Módulo para la ===
-Este módulo se encarga del 
+=== Modulo para la gestión de planificación de vacaciones (itinerario)===
+Este módulo se encarga de la planificación de vacaciones.
+{|
+!Caso de Uso
+|RES_CU_17_1 (Agregar Itinerario)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Conexión de Red
+#2 Sesión Iniciada
+|-
+!Condición Final del Éxito
+|Que el Usuario tenga Reservas (Vuelos o Cruceros)
+|-
+!Condición Final de Fallo
+|Que el Usuario no tenga Reservas (Vuelos o Cruceros)
+|-
+!Actor Primario
+|
+Cliente.
+|-
+!Disparador 
+|El Usuario selecciona “Guardar”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1 El Usuario selecciona si desea Itinerario.
+#2 El Sistema verifica las reservas que posee el Usuario.
+#3 El Usuario selecciona el destino de las reservas que dispone.
+#4 El Sistema verifica el rango de fechas de la reserva.
+#5 El Usuario selecciona la fecha que se encuentra en el rango de su reserva.
+#6 El sistema consulta si ya existe un itinerario.
+#7 El Usuario redacta la actividad que realizará en la fecha seleccionada.
+#8 El Usuario selecciona “Guardar”.|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#1. El Usuario al dejar en blanco el campo de actividad el sistema le indicara que dejo un campo en blanco y es imposible crear el itinerario.
+#2 El Usuario no posee ninguna reserva el sisma le indicara que no posee ninguna reserva por lo tanto no podrá realizar un itinerario.
+
+|-
+|}
+
+{|
+!Caso de Uso
+|RES_CU_17_2 (Consultar Itinerario)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Conexión de Red
+#2 Sesión Iniciada
+|-
+!Condición Final del Éxito
+|Que el Usuario tenga Reservas (Vuelos o Cruceros)
+|-
+!Condición Final de Fallo
+|Que el Usuario no tenga Reservas (Vuelos o Cruceros)
+|-
+!Actor Primario
+|
+Cliente.
+|-
+!Disparador 
+|El Usuario selecciona Destino y luego Fecha
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1 El Usuario selecciona si desea Itinerario.
+#2 El Sistema verifica las reservas que posee el Usuario.
+#3 El Usuario selecciona el destino de las reservas que dispone.
+#4 El Sistema verifica el rango de fechas de la reserva.
+#5 El Usuario selecciona la fecha que se encuentra en el rango de su reserva.
+#6 El sistema consulta si ya existe un itinerario.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#1 El Usuario no posee ninguna reserva el sistema le indicara que no posee ninguna reserva por lo tanto no podrá realizar un itinerario.
+
+|-
+|}
+
+{|
+!Caso de Uso
+|RES_CU_17_3 (Modificar Itinerario)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Conexión de Red
+#2 Sesión Iniciada
+|-
+!Condición Final del Éxito
+|Que el Usuario tenga Reservas (Vuelos o Cruceros)
+|-
+!Condición Final de Fallo
+|Que el Usuario no tenga Reservas (Vuelos o Cruceros)
+|-
+!Actor Primario
+|
+Cliente.
+|-
+!Disparador 
+|El Usuario selecciona “Guardar”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1 El Usuario selecciona si desea Itinerario.
+#2 El Sistema verifica las reservas que posee el Usuario.
+#3 El Usuario selecciona el destino de las reservas que dispone.
+#4 El Sistema verifica el rango de fechas de la reserva.
+#5 El Usuario selecciona la fecha que se encuentra en el rango de su reserva.
+#6 El sistema consulta si ya existe un itinerario.
+#7 El Usuario editar lo redactado en la actividad.
+#8 El Usuario selecciona “Guardar”.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#1 El Usuario al dejar en blanco el campo de actividad el sistema le indicara que dejo un campo en blanco y es imposible crear el itinerario.
+#2 El Usuario no posee ninguna reserva el sistema le indicara que no posee ninguna reserva por lo tanto no podrá realizar un itinerario.
+
+|-
+|}
+
+{|
+!Caso de Uso
+|RES_CU_17_4 (Eliminar Itinerario)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Conexión de Red
+#2 Sesión Iniciada
+|-
+!Condición Final del Éxito
+|Que el Usuario tenga Reservas (Vuelos o Cruceros)
+|-
+!Condición Final de Fallo
+|Que el Usuario no tenga Reservas (Vuelos o Cruceros)
+|-
+!Actor Primario
+|
+Cliente.
+|-
+!Disparador 
+|El Usuario selecciona “Eliminar”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1 El Usuario selecciona si desea Itinerario.
+#2 El Sistema verifica las reservas que posee el Usuario.
+#3 El Usuario selecciona el destino de las reservas que dispone.
+#4 El Sistema verifica el rango de fechas de la reserva.
+#5 El Usuario selecciona la fecha que se encuentra en el rango de su reserva.
+#6 El sistema consulta si ya existe un itinerario.
+#7 El Usuario selecciona “Eliminar”
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#1 El Usuario no posee ninguna reserva el sistema le indicara que no posee ninguna reserva por lo tanto no podrá realizar un itinerario.
+
+|-
+|}
+
+
 
 
 ==Módulo 5==
@@ -1925,11 +2856,426 @@ Este módulo se encarga del
 Este módulo se encarga del 
 
 
-==Módulo 9==
-=== Módulo para la ===
-Este módulo se encarga del 
+==Modulo 9==
+=== Módulo para la gestión de reserva de cruceros ===
+Este módulo se encarga de crear, consultar, modificar y eliminar las reservas de los cruceros.
+{|
+!Caso de Uso
+| RES_CU_FO_22_1 (Crear Reserva de Crucero)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber seleccionado un crucero para la reservación.
+# Haber completado los datos obligatorios para la reserva (cantidad de personas, la edad de las personas, la categoría que desee, el precio, sus datos personales, el camarote que desee, el tipo de cama, la forma de pago).
+|-
+!Condición Final del Éxito
+| La reserva se ha creado con éxito.
+|-
+!Condición Final de Fallo
+| La reserva no se pudo crear con éxito.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+| El actor presiona la opción Cruceros -> Reservar.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor realiza una búsqueda por cruceros.
+# El actor selecciona el crucero que desea.
+# El actor llena los datos del formulario para reservar el crucero.
+# El sistema valida los datos suministrados y consulta la disponibilidad del crucero.
+# Se realiza la reserva y se notifica al actor con un mensaje de éxito.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# El sistema consigue un error en la validación de los datos.
+# El actor modifica los datos y reenvía el formulario.
+|-
+|}
 
 
-==Módulo 10==
-=== Módulo para la ===
-Este módulo se encarga del 
+{|
+!Caso de Uso
+| RES_CU_FO_22_2 (Consultar reserva de Cruceros)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber iniciado sesión con un usuario del sistema.
+
+|-
+!Condición Final del Éxito
+| Se muestran las reservas activas de Crucero del usuario.
+|-
+!Condición Final de Fallo
+| N/A
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+| El actor presiona sobre la opción Cruceros -> Mis Reservas
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor consulta sus reservas activas.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# El actor no es un usuario valido del sistema.
+|-
+|}
+
+{|
+!Caso de Uso
+| RES_CU_FO_22_3 (Modificar reserva de crucero)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber iniciado sesión con un usuario del sistema.
+# Haber buscado las reservas que posee activas el usuario.
+|-
+!Condición Final del Éxito
+| Se modifica satisfactoriamente la reservación.
+|-
+!Condición Final de Fallo
+| No se puede modificar la reservación.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+| El actor presiona modificar reserva.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor busca sus reservas activas.
+# El actor selecciona la reserva a modificar y procede a editar sus datos.
+# El sistema verifica la disponibilidad del crucero para la modificación.
+# Se modifica la reservación y se notifica al usuario con un mensaje exitoso.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# El sistema no tiene disponibilidad para realizar la modificación de la reserva.
+
+|-
+|}
+
+{|
+!Caso de Uso
+| RES_CU_FO_22_4 (Eliminar reserva de Crucero)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber iniciado sesión con un usuario del sistema.
+# Haber buscado las reservas que posee activas el usuario.
+
+|-
+!Condición Final del Éxito
+| La reserva se elimina satisfactoriamente.
+|-
+!Condición Final de Fallo
+| La reserva no se pudo eliminar.
+|-
+!Actor Primario
+|
+* Usuario.
+|-
+!Disparador 
+| El actor presiona la opción eliminar reserva.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor revisa sus reservas.
+# El actor selecciona una reserva.
+# El actor realiza la eliminación de la reserva seleccionada.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# El actor no selecciono ninguna reserva a eliminar.
+
+|-
+|}
+
+
+==Modulo 10==
+=== Módulo para la gestión de revisión (Review) de restaurante u hotel.===
+Este es un módulo  que se basa en comentarios, calificaciones, opiniones, fotos y puntuaciones de los usuarios sobre hoteles y restaurantes que ya hayan visitado.
+
+
+{|
+!Caso de Uso
+|RES_CU_FO_10_1  (Crear revisión de Hotel)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber accedido al sistema como usuario.
+# Haber creado una reserva en el Hotel que se desea reseñar.
+# Haber confirmado una reserva en el Hotel que se desea reseñar.
+
+|-
+!Condición Final del Éxito
+|La revisión se creó con éxito.
+|-
+!Condición Final de Fallo
+|La revisión no se pudo crear.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|El actor le da clic al botón de "Agregar Revisión".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor cliquea en el perfil del Hotel, agregar una revisión.
+# El sistema muestra el formulario de crear una revisión.
+# El actor llena los datos del formulario, puntea al Hotel, ingresa el comentario, le da clic al botón agregar revisión. 
+# El sistema verifica la información del formulario, crea la revisión y envía un mensaje de éxito al actor. 
+# El actor termina, y continúa navegando la página web.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+3.1 El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+4.1 El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique error y lo envíe nuevamente.
+4.2 El actor corrige errores y reenvía el formulario.
+|-
+|}
+
+
+{|
+!Caso de Uso
+|RES_CU_FO_10_2  (Crear revisión de Restaurant)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber accedido al sistema como usuario.
+# Haber creado una reserva en el Restaurante que se desea reseñar.
+# Haber confirmado una reserva en el Restaurante que se desea reseñar.
+|-
+!Condición Final del Éxito
+|La revisión se creó con éxito.
+|-
+!Condición Final de Fallo
+|La revisión no se pudo crear.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|El actor le da clic al botón de "Agregar Revisión".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor cliquea en el perfil del Restaurante, agregar una revisión.
+# El sistema muestra el formulario de crear una revisión.
+# El actor llena los datos del formulario, puntea al Restaurante, ingresa el comentario, le da clic al botón agregar revisión. 
+# El sistema verifica la información del formulario, crea la revisión y envía un mensaje de éxito al actor. 
+# El actor termina, y continúa navegando la página web.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+3.1 El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+4.1 El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique error y lo envíe nuevamente.
+4.2 El actor corrige errores y reenvía el formulario.
+|-
+|}
+
+
+
+
+{|
+!Caso de Uso
+|RES_CU_FO_10_3  (Eliminar revisión de Hotel)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber accedido al sistema como usuario.
+# Haber creado una revisión de un Hotel.
+|-
+!Condición Final del Éxito
+|Eliminar la revisión de un Hotel con éxito
+|-
+!Condición Final de Fallo
+|No se pudo eliminar la revisión.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|El actor le da clic al botón de "Eliminar Revisión".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor ingresa en el perfil del hotel.
+# El actor ingresa en la revisión realizada por el que desea eliminar.
+# La página muestra una ventana emergente con las características de la revisión.
+# El actor da clic en un botón de Eliminar Reserva.
+# La página muestra un mensaje de confirmación.
+# El actor hace clic en Aceptar.
+# La página elimina la revisión y muestra mensaje de “realizado con éxito”.
+# El actor termina y puede continuar navegando o salir de la página web.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+4.1 El actor le da clic al botón de atrás y regresa a la vista anterior. 
+5.1 El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+7.1 La página no puede eliminar la revisión y muestra de un mensaje de error de confirmación “la revisión no se pudo eliminar”.
+|}
+
+
+
+
+{|
+!Caso de Uso
+|RES_CU_FO_10_4  (Eliminar revisión de Restaurante)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber accedido al sistema como usuario.
+# Haber creado una revisión de un Restaurante.
+|-
+!Condición Final del Éxito
+|Eliminar la revisión de un Restaurante con éxito
+|-
+!Condición Final de Fallo
+|No se pudo eliminar la revisión.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|El actor le da clic al botón de "Eliminar Revisión".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor ingresa en el perfil del restaurant.
+# El actor da clic en el enlace de la revisión realizada por el mismo que desea eliminar.
+# La página muestra una ventana emergente con las características de la revisión.
+# El actor da clic en un botón de Eliminar Reserva.
+# La página muestra un mensaje de confirmación.
+# El actor hace clic en Aceptar.
+# La página elimina la revisión y muestra mensaje de “realizado con éxito”.
+# El actor termina y puede continuar navegando o salir de la página web.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+4.1 El actor le da clic al botón de atrás y regresa a la vista anterior. 
+5.1 El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+7.1 La página no puede eliminar la revisión y muestra de un mensaje de error de confirmación “la revisión no se pudo eliminar”.
+
+|}
+
+
+
+
+{|
+!Caso de Uso
+|RES_CU_FO_10_5  (Consultar revisión de Hotel)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber accedido al sistema como usuario.
+# Haber creado una revisión de un Hotel.
+|-
+!Condición Final del Éxito
+|Mostrar la revisión de un Hotel con éxito.
+|-
+!Condición Final de Fallo
+|No se pudo mostrar la revisión.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|El actor le da clic al enlace de la revisión.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor ingresa en el perfil del hotel.
+# El actor da clic en el enlace de la revisión a consultar.
+# La página muestra una ventana emergente con las características de la revisión seleccionada.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+3.1. El actor puede regresar a la vista anterior. 
+|}
+
+
+
+{|
+!Caso de Uso
+|RES_CU_FO_10_6  (Consultar revisión de Restaurant)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber accedido al sistema como usuario.
+# Haber creado una revisión de un Restaurant.
+
+|-
+!Condición Final del Éxito
+|Mostrar la revisión de un Restaurant con éxito.
+|-
+!Condición Final de Fallo
+|No se pudo mostrar la revisión.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|El actor le da clic al enlace de la revisión.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor ingresa en el perfil del Restaurant.
+# El actor da clic en el enlace de la revisión a consultar.
+# La página muestra una ventana emergente con las características de la revisión 
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+3.1. El actor puede regresar a la vista anterior. 
+|}

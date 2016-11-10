@@ -247,7 +247,7 @@
 [robustez]:https://github.com/jesustrejo10/Reserva/wiki/Calidad#robustez
 [estandares]:https://github.com/jesustrejo10/Reserva/wiki/Calidad#est%C3%A1ndares
 [diagramaerdas]:https://github.com/jesustrejo10/Reserva/wiki/Diagrama-ER
-[diagramaclasedas]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases
+[diagramaclasedas]:https://github.com/jesustrejo10/Reserva/wiki/Diagrama-de-Clases
 
 
 

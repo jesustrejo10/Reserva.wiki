@@ -69,14 +69,16 @@ Ese link es el que copiaran tal cual en donde va el URL q aparece al editar el w
 ### Módulo de 
 
 ##Modulo 10
-### Módulo de 
+### Módulo de gestión de restaurantes por ciudad
+[ ![Diagrama de Caso de Uso M10] (http://i.imgur.com/nGKdOai.png) ](http://i.imgur.com/nGKdOai.png)
 
 ##Modulo 11
 ### Módulo para la gestión de ofertas y paquetes.
 [ ![Diagrama de Caso de Uso M11] (http://i.imgur.com/58W99dQ.png) ](http://i.imgur.com/58W99dQ.png)
 
 ##Modulo 12
-### Módulo de 
+### Módulo de Gestión de Usuarios
+[ ![Diagrama de Caso de Uso M12] (http://i.imgur.com/OMpot5f.png) ](http://i.imgur.com/OMpot5f.png)
 
 ##Modulo 13
 ### Módulo para la gestión de roles

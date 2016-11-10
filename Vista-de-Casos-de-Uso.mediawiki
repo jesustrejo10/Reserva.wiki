@@ -5250,12 +5250,53 @@ Este módulo se encarga de realizar la reserva de una habitación de hotel. Sus 
 |-
 |colspan="2"|
 #1.1. El actor le da clic al botón de cancelar y regresa a la vista anterior.
-#1.2. El actor le da clic al botón de cancelar y regresa a la opción anterior.
-#1.3. El sistema no puede modificar la reserva y muestra un mensaje de error de confirmación “La reserva no puede ser modificada”.
-#1.4.  El actor corrige errores y reenvía el formulario.
+#1.2. El sistema no puede modificar la reserva y muestra un mensaje de error de confirmación “La reserva no puede ser modificada”.
+#1.3.  El actor corrige errores y reenvía el formulario.
 |-
 |}
 
+{|
+!Caso de Uso
+|RES_CU_FO_07_6 (Cambiar fecha reserva)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Haber accedido al sistema como usuario.
+#2. Haber creado la reserva que se desea eliminar.
+|-
+!Condición Final del Éxito
+|La modificación se realizó con éxito.
+|-
+!Condición Final de Fallo
+|La modificación no se pudo realizar.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|El actor le da clic al botón de modificar fecha reserva.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor ingresa al sistema.
+#2. El actor hace clic en la opción Reserva de habitación.
+#3. El actor selecciona modificar fecha reserva.
+#4. El sistema muestra una ventana con las características de la reserva.
+#5. El actor da clic en el botón de modificar reserva.
+#6. El sistema  muestra un mensaje de confirmación.
+#7.  Se modifica la reserva y el sistema muestra mensaje “realizado con éxito”.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#1.1. El actor le da clic al botón de cancelar y regresa a la vista anterior.
+#1.2. El sistema no puede modificar la reserva y muestra un mensaje de error de confirmación “La reserva no puede ser modificada”.
+#1.3.  El actor corrige errores y reenvía el formulario.
+|-
+|}
 
 
 

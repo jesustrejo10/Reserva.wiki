@@ -260,8 +260,267 @@ Este módulo se encarga del
 
 
 ==Módulo 8==
-=== Módulo para la ===
-Este módulo se encarga del 
+=== Módulo para la gestión de vehículos ===
+Este módulo se encarga del registro de vehículos por ciudad.
+
+{|
+!Caso de Uso
+|RES_CU_BO_8_1 (Agregar Automóvil)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Haber accedido al sistema como administrador.
+
+|-
+!Condición Final del Éxito
+|Automóvil agregado a la base de datos.
+|-
+!Condición Final de Fallo
+|No se registra el automóvil.
+|-
+!Actor Primario
+|
+*Administrador.
+|-
+!Disparador 
+|Seleccionar la opción “Gestión de Automóvil” → “Agregar Automóvil”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor cliquea en de gestión de automóvil, agregar Automóvil.
+#2. El sistema despliega la interfaz de Agregar Automóvil.
+#3. El Administrador ingresa los datos para agregar el Automóvil.
+#4. El Administrador presiona el botón agregar, el sistema valida que todos los campos del formulario están llenos, se registra el automóvil en la base de datos. El caso de uso termina.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#3.1. El actor le da clic al botón de cancelar y regresar a la vista anterior.
+ #4.1. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique error y lo envíe nuevamente.
+
+#4.2. El actor corrige errores y envía el formulario.
+
+
+|-
+|}
+
+{|
+!Caso de Uso
+|RES_CU_BO_8_2 (Modificar Automóvil).
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Haber accedido al sistema como administrador.
+#2. Tener una lista de automóviles ya agregados para poder realizar la búsqueda y realizar la modificación.
+
+
+|-
+!Condición Final del Éxito
+|Modificación del automóvil realizada con éxito.
+|-
+!Condición Final de Fallo
+|No se pudo modificar el automóvil. 
+|-
+!Actor Primario
+|
+*Administrador
+|-
+!Disparador 
+|Seleccionar la opción “Gestión de Automóvil” →”Modificar Automóvil”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El Administrador selecciona la opción Gestión de automóvil → Modificar automóvil
+#2. El sistema despliega la interfaz donde se muestra el automóvil seleccionado.
+#3. El Administrador selecciona la opción de Modificar.
+#4. El administrador modifica toda la información que se necesite cambiar sobre el automóvil.
+#5. El administrador selecciona el botón Modificar.
+#6. El administrador guarda las modificaciones de la propuesta y actualiza la información en la base de datos. El caso de uso termina. 
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#1.1. El administrador envía el formulario de modificación de vuelo con algún campo vacío.
+
+
+|-
+|}
+
+{|
+!Caso de Uso
+|RES_CU_BO_8_2 (Buscar Automóvil).
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Haber accedido al sistema como Administrador.
+#2. Tener una lista de automóviles ya agregados para poder realizar la búsqueda.
+
+|-
+!Condición Final del Éxito
+|La búsqueda fue satisfactoria.
+|-
+!Condición Final de Fallo
+|No se pudo realizar la búsqueda.
+|-
+!Actor Primario
+|
+*Administrador.
+|-
+!Disparador 
+|Seleccionar la opción “Gestión de automóvil” →”Buscar Vuelo”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor selecciona gestión de automóvil, buscar.
+#2. El sistema muestra un conjunto de filtros para iniciar una búsqueda.
+#3. El actor llena los datos del filtro de búsqueda y le da al botón de buscar.
+#4. El sistema verifica la información y manda un mensaje sobre búsqueda
+#5. El actor termina, y continúa navegando la página web.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#4-1. El sistema verifica los datos y no encuentra coincidencias, envía un mensaje al
+         	Actor para notificarle que no se encontró ningún resultado
+#4-A1. El sistema verifica los datos y encuentra coincidencias, envía un mensaje al
+         	Actor para notificarle que se encontró el resultado y los muestra.
+|-
+|}
+
+{|
+!Caso de Uso
+|RES_CU_BO_8_4 (Listar automóviles).
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Haber accedido al sistema como administrador.
+#2. Existan datos de automóviles.
+|-
+!Condición Final del Éxito
+|Poder visualizar el listado de los automóviles.
+|-
+!Condición Final de Fallo
+|No se puede listar los automóviles
+|-
+!Actor Primario
+|
+*Administrador.
+|-
+!Disparador 
+|Seleccionar la opción “Gestión de automóvil” →”Listar automóvil”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor ingresa en gestión de automóvil.
+#2. El actor selecciona la pestaña listar automóviles
+#3. El actor visualiza el listado.
+#4. El actor termina, y continúa navegando la página web.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#3-1. El actor puede realizar consulta personal del auto, modificación del auto, activación y desactivación.
+
+|-
+|}
+
+{|
+!Caso de Uso
+|RES_CU_BO_8_5 (Activar automóviles).
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Que exista información de vehículos.
+#2. Vehículos desactivados.
+|-
+!Condición Final del Éxito
+|Poder activar con éxito un vehículo desactivado.
+|-
+!Condición Final de Fallo
+|No poder activar un vehículo.
+|-
+!Actor Primario
+|
+*Administrador.
+|-
+!Disparador 
+|Seleccionar la opción “Gestión de automóvil” →”Listar automóvil” →”Activar”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor ingresa en gestión de automóvil.
+#2. El actor selecciona la pestaña listar automóviles/buscar automóvil.
+#3. El actor selecciona vehículo.
+#4. El actor cambia estado de vehículo.
+#5. El actor termina, y continúa navegando la página web.
+#6. Se realiza una solicitud para la activación del vehículo por parte del front office.
+#7. Se realiza la activación.
+#8. Finaliza el flujo.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+
+|-
+|}
+
+{|
+!Caso de Uso
+|RES_CU_BO_8_6 (Desactivar automóviles).
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Que exista información de vehículos.
+#2. Vehículos activados.
+|-
+!Condición Final del Éxito
+|Poder desactivar con éxito un vehículo activado.
+|-
+!Condición Final de Fallo
+|No poder desactivar un vehículo.
+|-
+!Actor Primario
+|
+*Administrador.
+|-
+!Disparador 
+|Seleccionar la opción “Gestión de automóvil” →”Listar automóvil” →”desactivar”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor ingresa en gestión de automóvil.
+#2. El actor selecciona la pestaña listar automóviles/buscar automóvil.
+#3. El actor selecciona vehículo.
+#4. El actor cambia estado de vehículo.
+#5. El actor termina, y continúa navegando la página web.
+#6. Se realiza una solicitud para la desactivación del vehículo por parte del front office.
+#7. Se realiza la desactivación.
+#8. Finaliza el flujo.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+
+|-
+|}
 
 
 ==Módulo 9==
@@ -274,10 +533,267 @@ Este módulo se encarga del
 Este módulo se encarga del 
 
 
-==Módulo 11==
-=== Módulo para la ===
-Este módulo se encarga del 
+Este módulo se encarga de la consulta, modificación, activación y desactivación de las ofertas y paquetes
 
+==Módulo 11==
+=== Módulo para la gestión de ofertas y paquetes ===
+Este módulo se encarga de la consulta, modificación, activación y desactivación de las ofertas y paquetes
+{|
+!Caso de Uso
+| RES_CU_BO_11_1 (Crear Paquete)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. El usuario ingreso al sistema e inicio sesión.
+#2. El usuario selecciona la opción para crear un paquete.
+|-
+!Condición Final del Éxito
+| Se ha creado un paquete.
+|-
+!Condición Final de Fallo
+|No se crea el paquete.
+|-
+!Actor Primario
+|
+*Administrador.
+*Cargador
+|-
+!Disparador 
+|Seleccionar la opción “Gestión de Ofertas y Paquetes” → “Crear Paquete”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor selecciona “crear paquete” dentro de la pestaña de Gestión de Paquetes y Ofertas.
+#2. El sistema indica los parámetros necesarios para la creación del paquete.
+#3. El actor procede a ingresar los datos solicitados.
+#4. El actor selecciona guardar paquete.
+#5. El sistema muestra un mensaje de éxito.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#4.1 El actor selecciona cancelar y regresa a la vista anterior.
+#4.2 El sistema verifica los datos y encuentra errores, envía un mensaje al actor para modificar el error y enviarlo nuevamente.
+|-
+|}
+
+
+{|
+!Caso de Uso
+| RES_CU_BO_11_2 (Crear Oferta)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. El usuario ingreso al sistema e inicio sesión.
+#2. El usuario selecciona la opción para crear una oferta.
+|-
+!Condición Final del Éxito
+| Se ha creado una oferta.
+|-
+!Condición Final de Fallo
+|No se crea la oferta.
+|-
+!Actor Primario
+|
+*Administrador.
+|-
+!Disparador 
+|Seleccionar la opción “Gestión de Ofertas y Paquetes” → “Crear Oferta”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1.El actor selecciona “crear oferta” dentro de la pestaña de Gestión de Paquetes y Ofertas.
+#2.El sistema indica los parámetros necesarios para la creación de la oferta.
+#3.El actor procede a ingresar los datos solicitados.
+#4.El actor selecciona guardar oferta.
+#5.El sistema muestra un mensaje de éxito.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#4.1 El actor selecciona cancelar y regresa a la vista anterior.
+#4.2 El sistema verifica los datos y encuentra errores, envía un mensaje al actor para modificar el error y enviarlo nuevamente.
+|-
+|}
+
+
+
+{|
+!Caso de Uso
+| RES_CU_BO_11_3 (Modificar Paquete)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. El usuario ingreso al sistema e inicio sesión.
+#2. El usuario selecciona la opción para modificar un paquete.
+|-
+!Condición Final del Éxito
+| Se ha modificado un paquete.
+|-
+!Condición Final de Fallo
+|No se modifica el paquete.
+|-
+!Actor Primario
+|
+*Administrador.
+*Cargador.
+|-
+!Disparador 
+|Seleccionar la opción “Gestión de Ofertas y Paquetes” → “Modificar Paquete”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1.El actor selecciona “modificar paquete” dentro de la pestaña de Gestión de Paquetes y Ofertas.
+#2.El sistema muestra los diferentes paquetes.
+#3.El actor selecciona uno de los diferentes paquetes.
+#4.El sistema indica los parámetros que existen del paquete.
+#5.El actor procede a modificar los datos deseado.
+#6.El actor selección Activar/Desactivar Paquete.
+#7.El actor selecciona guardar paquete.
+#8.El sistema muestra un mensaje de éxito
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#3.1.El actor selecciona cancelar y regresa a la vista anterior.
+#7.1.El actor selecciona cancelar y regresa a la vista anterior.
+#7.2.El sistema verifica los datos y encuentra errores, envía un mensaje al actor para modificar el error y enviarlo nuevamente.
+|-
+|}
+
+
+
+{|
+!Caso de Uso
+| RES_CU_BO_11_4  (Modificar Oferta)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. El usuario ingreso al sistema e inicio sesión.
+#2. El usuario selecciona la opción para modificar una oferta.
+|-
+!Condición Final del Éxito
+| Se ha modificado una oferta.
+|-
+!Condición Final de Fallo
+|No se modifica la oferta.
+|-
+!Actor Primario
+|
+*Administrador.
+|-
+!Disparador 
+|Seleccionar la opción “Gestión de Ofertas y Paquetes” → “Modificar Oferta”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1.El actor selecciona “modificar oferta” dentro de la pestaña de Gestión de Paquetes y Ofertas.
+#2.El sistema muestra las diferentes ofertas.
+#3.El actor selecciona una de las diferentes ofertas.
+#4.El sistema indica los parámetros que existen de la oferta.
+#5.El actor procede a modificar los datos deseado.
+#6.El actor selección Activar/Desactiva Paquete.
+#7.El actor selecciona guardar oferta.
+#8.El sistema muestra un mensaje de éxito.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#3.1 El actor selecciona cancelar y regresa a la vista anterior.
+#7.1 El actor selecciona cancelar y regresa a la vista anterior.
+#7.2 El sistema verifica los datos y encuentra errores, envía un mensaje al actor para modificar el error y enviarlo nuevamente.
+|-
+|}
+
+{|
+!Caso de Uso
+| RES_CU_BO_11_5 (Consultar Paquete)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. El usuario ingreso al sistema e inicio sesión.
+#2. El usuario selecciona la opción para consultar un paquete.
+|-
+!Condición Final del Éxito
+| Se ha consultado un paquete.
+|-
+!Condición Final de Fallo
+|No se consulta el paquete.
+|-
+!Actor Primario
+|
+*Administrador.
+*Cargador
+|-
+!Disparador 
+|Seleccionar la opción “Gestión de Ofertas y Paquetes” → “Consultar Paquete”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1.El actor selecciona “consultar paquete” dentro de la pestaña de Gestión de Paquetes y Ofertas.
+#2.El sistema muestra los diferentes paquetes.
+#3.El actor selecciona el paquete que desea consultar.
+#4.El sistema muestra todos los parámetros del paquete seleccionado.
+#5.El actor selecciona el botón regresar.
+#6.El sistema muestra la pantalla de Gestión de Paquetes y Ofertas.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#2.1.El actor selecciona cancelar y regresa a la vista anterior.
+|-
+|}
+
+
+{|
+!Caso de Uso
+| RES_CU_BO_11_6 (Consulta Oferta)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. El usuario ingreso al sistema e inicio sesión.
+#2. El usuario selecciona la opción para consultar una oferta.
+|-
+!Condición Final del Éxito
+| Se ha consultado una oferta.
+|-
+!Condición Final de Fallo
+|No se consulta la oferta.
+|-
+!Actor Primario
+|
+*Administrador.
+|-
+!Disparador 
+|Seleccionar la opción “Gestión de Ofertas y Paquetes” → “Consultar Oferta”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1.El actor selecciona “consultar oferta” dentro de la pestaña de Gestión de Paquetes y Ofertas.
+#2.El sistema muestra las diferentes ofertas.
+#3.El actor selecciona la oferta que desea consultar.
+#4.El sistema muestra todos los parámetros de la oferta seleccionada.
+#5.El actor selecciona el botón regresar.
+#6.El sistema muestra la pantalla de Gestión de Paquetes y Ofertas.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#2.1 El actor selecciona cancelar y regresa a la vista anterior..
+|-
+|}
 
 ==Módulo 12==
 === Módulo para la ===
@@ -342,8 +858,329 @@ Este módulo se encarga del
 
 
 ==Módulo 2==
-=== Módulo para la ===
+=== Módulo para la búsqueda y reserva de boletos ===
 Este módulo se encarga del 
+{|
+!Caso de Uso
+|RES_CU_FO_2_1 (Buscar boletos por lugar de origen y destino)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Entrar en la seccion de busqueda.
+
+|-
+!Condición Final del Éxito
+|El sistema muestra todos los boletos que tienen como lugar de origen dado por el usuario.
+|-
+!Condición Final de Fallo
+|El sistema no muestra los boletos que tienen como lugar de origen dado por el usuario.
+|-
+!Actor Primario
+|
+*Cliente.
+|-
+!Disparador 
+|El actor le da click al botón de "Buscar".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1 El actor entrar a la seccion de busqueda.
+#2 El sistema muestra el formulario para ingresar los datos de la busqueda
+#3 El actor selecciona el lugar de origen y de destino.
+#4 El sistema hace una busqueda que cumpla con los especificaciones del actor.
+#5 El actor visualiza el resultado de la busqueda. 
+
+|-
+!colspan="2"|Extensiones
+|-
+
+
+|}
+
+{|
+!Caso de Uso
+|RES_CU_FO_2_2 (Buscar boletos  de "ida y vuelta" o "solo ida")
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Entrar en la seccion de busqueda.
+
+|-
+!Condición Final del Éxito
+|El sistema muestra todos los boletos que tienen como lugar de origen dado por el usuario de "solo ida" o "ida y vuelta".
+|-
+!Condición Final de Fallo
+|El sistema no muestra los boletos que tienen como lugar de origen dado por el usuario de "solo ida" o "ida y vuelta".
+|-
+!Actor Primario
+|
+*Cliente.
+|-
+!Disparador 
+|El actor le da click al botón de "Buscar".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1 El actor entrar a la seccion de busqueda.
+#2 El sistema muestra el formulario para ingresar los datos de la busqueda
+#3 El actor selecciona el lugar de origen y de destino.
+#4 El actor selecciona la opcion de "ida y vuelta".
+#5 El actor selecciona la fecha salida y de llegada. 
+#6 El sistema hace una busqueda que cumpla con los especificaciones del actor.
+#7 El actor visualiza el resultado de la busqueda. 
+
+|-
+!colspan="2"|Extensiones
+|-
+#4.1 El actor seleccciona la opcion de "solo ida".
+#5.1 El actor seleccionaria solo la fecha salida.
+#6.1 El sistema hace una busqueda que cumpla con los especificaciones del actor.
+#7.1 El actor visualiza el resultado de la busqueda. 
+
+|}
+
+{|
+!Caso de Uso
+|RES_CU_FO_2_3 (Buscar boletos por tipo y cantidad de pasajero)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Entrar en la seccion de busqueda.
+|-
+!Condición Final del Éxito
+|El sistema trae todos los vuelos que posean la cantidad de boletos requeridos.
+|-
+!Condición Final de Fallo
+|El sistema no trae los vuelos que posean la cantidad de boletos requeridos.
+|-
+!Actor Primario
+|
+*Cliente.
+|-
+!Disparador 
+|El actor le da click al botón de "Buscar".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1 El actor entrar a la seccion de busqueda.
+#2 El sistema muestra el formulario para ingresar los datos de la busqueda
+#3 El actor selecciona el lugar de origen y de destino.
+#4 El actor ingresa el numero de boletos de pasajeros que requiere.
+#5 El actor selecciona la fecha salida y de llegada. 
+#6 El sistema hace una busqueda que cumpla con los especificaciones del actor.
+#7 El actor visualiza el resultado de la busqueda. 
+
+|-
+!colspan="2"|Extensiones
+|-
+
+|}
+
+{|
+!Caso de Uso
+|RES_CU_FO_2_4 (Buscar boletos por aerolinea)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. haber generado una busqueda.
+|-
+!Condición Final del Éxito
+|El sistema trae todos los boletos de la aerolinea seleccionada por el usuario.
+|-
+!Condición Final de Fallo
+|El sistema no trae los boletos de la aerolinea seleccionada por el usuario.
+|-
+!Actor Primario
+|
+*Cliente.
+|-
+!Disparador 
+|El actor le da click al botón de "Buscar".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1 El actor entrar a la seccion de busqueda.
+#2 El sistema muestra el formulario para ingresar los datos de la busqueda
+#3 El sistema hace una busqueda que cumpla con los especificaciones del actor.
+#4 El actor visualiza el resultado de la busqueda. 
+#5 El actor selecciona la aerolina de su preferencia.
+#6 El actor visualiza el resultado de la busqueda.
+
+|-
+!colspan="2"|Extensiones
+|-
+
+|}
+
+{|
+!Caso de Uso
+|RES_CU_FO_2_5 (Buscar boletos por Clase Puestos)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. haber generado una busqueda.
+|-
+!Condición Final del Éxito
+|El sistema trae todos los vuelos que posean la clase de puestos selecionado por el cliente.
+|-
+!Condición Final de Fallo
+|El sistema no trae todos los vuelos que posean la clase de puestos selecionado por el cliente.
+|-
+!Actor Primario
+|
+*Cliente.
+|-
+!Disparador 
+|El actor le da click al botón de "Buscar".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1 El actor entrar a la seccion de busqueda.
+#2 El sistema muestra el formulario para ingresar los datos de la busqueda
+#3 El sistema hace una busqueda que cumpla con los especificaciones del actor.
+#4 El actor visualiza el resultado de la busqueda. 
+#5 El actor selecciona  clase puesto de su preferencia.
+#6 El actor visualiza el resultado de la busqueda.
+
+|-
+!colspan="2"|Extensiones
+|-
+
+|}
+
+
+{|
+!Caso de Uso
+|RES_CU_FO_2_6 (Buscar vuelos "con escalas" o "sin escalas")
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. haber generado una busqueda.
+|-
+!Condición Final del Éxito
+|El sistema trae todos los vuelos que segun la condidion de escalas o sin escalas.
+|-
+!Condición Final de Fallo
+|El sistema no trae los vuelos segun la condidion de escalas o sin escalas.
+|-
+!Actor Primario
+|
+*Cliente.
+|-
+!Disparador 
+|El actor le da click al botón de "Buscar".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1 El actor entrar a la seccion de busqueda.
+#2 El sistema muestra el formulario para ingresar los datos de la busqueda
+#3 El sistema hace una busqueda que cumpla con los especificaciones del actor.
+#4 El actor visualiza el resultado de la busqueda. 
+#5 El actor selecciona la condicion de vuelo de su preferencia (""con escalas"").
+#6 El actor visualiza el resultado de la busqueda.
+
+|-
+!colspan="2"|Extensiones
+|-
+#5.1 El actor selecciona la condicion de vuelo de su preferencia (""sin escalas"").
+#6.1 El actor visualiza el resultado de la busqueda.
+
+|}
+
+
+{|
+!Caso de Uso
+|RES_CU_FO_2_7 (Generar reserva)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Haber generado una busqueda.
+#2. Haber seleccionado una opcion de vuelo.
+#3. Haberse registrado en el sistema y  logueado
+
+|-
+!Condición Final del Éxito
+|El sistema agrega el boleto o los bolestos incluidos por el usuario a la reserva del mismo.
+|-
+!Condición Final de Fallo
+|El sistema no agrega el boleto o los bolestos incluidos por el usuario a la reserva del mismo.
+|-
+!Actor Primario
+|
+*Cliente.
+|-
+!Disparador 
+|El actor le da click al botón de "Generar Reserva". 
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1 El actor entrar a la seccion de busqueda.
+#2 El sistema muestra el formulario para ingresar los datos de la busqueda
+#3 El sistema hace una busqueda que cumpla con los especificaciones del actor.
+#4 El actor visualiza el resultado de la busqueda. 
+#5 El actor llena los datos de los boletos.
+#6 El actor de la click al boton para reservar boletos.
+
+
+|-
+!colspan="2"|Extensiones
+|-
+#5.1 El actor llena mal los datos de los boletos. El sistema le rechaza la reserva y lo devuelve a la carga de datos de los pasajeros.
+#6.1 El actor de la click al boton para reservar boletos.
+
+
+|}
+
+{|
+!Caso de Uso
+|RES_CU_FO_2_8 (Consultar reserva)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Haberse registrado en el sistema y  logueado
+#2. Haber generaro un proceso exitoso de reserva.
+
+|-
+!Condición Final del Éxito
+|El actor visualiza su reserva realizada.
+|-
+!Condición Final de Fallo
+|El actor no visualiza su reserva realizada.
+|-
+!Actor Primario
+|
+*Cliente.
+|-
+!Disparador 
+|El actor le da click al boton de "consultar las reservas generadas" 
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1 El actor se loguea en el sistema.
+#2 El actor se ubica en la seccion de Reservas de boletos.
+#3 El actor visualiza sus reservas realizadas.
+
+|-
+!colspan="2"|Extensiones
+|-
+
+|}
 
 
 ==Módulo 3==

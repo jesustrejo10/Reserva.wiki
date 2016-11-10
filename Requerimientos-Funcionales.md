@@ -224,6 +224,18 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 
 ### FrontOffice
 
+####Módulo 1
+
+|  Identificador    |      Requerimiento      |     Prioridad     |
+|:-----------------:|:-----------------------:|:-----------------:|
+| RES_RF_FO_1_01 | El sistema deberá registrar la información básica necesaria para la creación de las cuentas de usuarios, cargadores y probadores. | Alta |
+| RES_RF_FO_1_02 | El usuario deberá de confirmar la creación de su cuenta a través de un link generado por el sistema. | Alta |
+| RES_RF_FO_1_03 | El sistema deberá brindar el método de autenticación por contraseña. | Alta |
+| RES_RF_FO_1_04 | El sistema deberá predefinir un formato para la creación de contraseñas de 128 bits. | Alta |
+| RES_RF_FO_1_05 | El sistema deberá proporcionar un método de validación de usuarios contra bots. | Alta |
+| RES_RF_FO_1_06 | El sistema deberá suministrar un método de recuperación de contraseña predefinido, basado en recuperación de contraseña vía email. | Alta |
+| RES_RF_FO_1_07 | El sistema deberá permitir un método alterno de recuperación de contraseñas, basado en preguntas de seguridad. | Alta |
+
 ####Módulo 2
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
@@ -321,20 +333,3 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_FO_10_2 | El sistema deberá eliminar una revisión | Alta | 
 | RES_RF_FO_10_3 | El sistema deberá consultar una revisión | Alta | 
 | RES_RF_FO_10_4 | El sistema deberá permitir calificar las revisiones de otros usuarios | Alta | 
-
-
-**#REVISEN ESTO!!!!**
-
-|  Identificador    |      Requerimiento      |     Prioridad     |
-|:-----------------:|:-----------------------:|:-----------------:|
-| RES_RF_FO_14_01 | El sistema deberá registrar la información básica necesaria para la creación de las cuentas de usuarios, cargadores y probadores. | Alta |
-| RES_RF_FO_14_02 | El usuario deberá de confirmar la creación de su cuenta a través de un link generado por el sistema. | Alta |
-| RES_RF_FO_14_03 | El sistema deberá brindar el método de autenticación por contraseña. | Alta |
-| RES_RF_FO_14_04 | El sistema deberá predefinir un formato para la creación de contraseñas de 128 bits. | Alta |
-| RES_RF_FO_14_05 | El sistema deberá proporcionar un método de validación de usuarios contra bots. | Alta |
-| RES_RF_FO_14_06 | El sistema deberá suministrar un método de recuperación de contraseña predefinido, basado en recuperación de contraseña vía email. | Alta |
-| RES_RF_FO_14_07 | El sistema deberá permitir un método alterno de recuperación de contraseñas, basado en preguntas de seguridad. | Alta |
-
-
-
-

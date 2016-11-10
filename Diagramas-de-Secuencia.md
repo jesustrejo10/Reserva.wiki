@@ -33,8 +33,7 @@
 [ ![Diagrama Caso de Uso M07] (http://i.imgur.com/33HQUut.png) ](http://i.imgur.com/33HQUut.png)
 
 ##Modulo 8
-### Módulo de gestión de vehículos por ciudad 
-[ ![Diagrama Secuencia M08] (http://i.imgur.com/uzlrvsS.png) ](http://i.imgur.com/uzlrvsS.png)
+### Módulo de 
 
 ##Modulo 9
 ### Módulo de 
@@ -67,8 +66,31 @@
 
 
 ##Modulo 14
-### Módulo de 
+### Módulo de Gestión de Crucero
 
+### Agregar Crucero
+[ ![Diagrama Secuencia M14_1] (http://i.imgur.com/l6P1cx0.png) ](http://i.imgur.com/l6P1cx0.png)
+
+### Actualizar Crucero
+[ ![Diagrama Secuencia M14_2] (http://i.imgur.com/2f1z604.png) ](http://i.imgur.com/2f1z604.png)
+
+### Agregar Cabina
+[ ![Diagrama Secuencia M14_3] (http://i.imgur.com/fOx61qn.png) ](http://i.imgur.com/fOx61qn.png)
+
+### Actualizar Cabina
+[ ![Diagrama Secuencia M14_3] (http://i.imgur.com/R0YuPYJ.png) ](http://i.imgur.com/R0YuPYJ.png)
+
+### Agregar Camarote
+[ ![Diagrama Secuencia M14_3] (http://i.imgur.com/g5RoIKv.png) ](http://i.imgur.com/g5RoIKv.png)
+
+### Actualizar Camarote
+[ ![Diagrama Secuencia M14_3] (http://i.imgur.com/nrzmF0Q.png) ](http://i.imgur.com/nrzmF0Q.png)
+
+### Agregar Itinerario
+[ ![Diagrama Secuencia M14_3] (http://i.imgur.com/iSeIgOX.png) ](http://i.imgur.com/iSeIgOX.png)
+
+### Actualizar Itinerario
+[ ![Diagrama Secuencia M14_3] (http://i.imgur.com/F64MrCo.png) ](http://i.imgur.com/F64MrCo.png)
 
 
 #FrontOffice
@@ -105,4 +127,3 @@
 
 ##Modulo 10
 ### Gestión de revisión (review) de restaurante u hotel
-

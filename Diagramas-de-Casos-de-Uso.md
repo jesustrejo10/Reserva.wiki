@@ -73,13 +73,14 @@ Ese link es el que copiaran tal cual en donde va el URL q aparece al editar el w
 
 ##Modulo 11
 ### Módulo para la gestión de ofertas y paquetes.
-[ ![Diagrama de Caso de Uso M11] (http://i.imgur.com/58W99dQ.png) ](http://i.imgur.com/58W99dQ.png)
+[ ![Diagrama de Caso de Uso M11] (http://i.imgur.com/X7TSv4j.png) ](http://i.imgur.com/X7TSv4j.png)
 
 ##Modulo 12
 ### Módulo de 
 
 ##Modulo 13
 ### Módulo de 
+[ ![Diagrama de Caso de Uso M11] (http://i.imgur.com/X7TSv4j.png) ](http://i.imgur.com/58W99dQ.png)
 
 ##Modulo 14
 ### Módulo de 

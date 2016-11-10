@@ -5049,7 +5049,7 @@ Este es un módulo  que se basa en la reserva de automóvil durante la visita a 
 Este módulo se encarga de realizar la reserva de una habitación de hotel. Sus funcionalidades son, consultar disponibilidad de habitación para el hotel escogido, consultar características de cada habitación, modificar una reserva, activar y desactivar una reserva y eliminar la misma.
 {|
 !Caso de Uso
-|RES_CU_FO_20_1 (Agregar reserva)
+|RES_CU_FO_07_1 (Agregar reserva)
 |-
 !colspan="2"|Precondiciones
 |-

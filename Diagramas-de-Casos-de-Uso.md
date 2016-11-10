@@ -79,8 +79,8 @@ Ese link es el que copiaran tal cual en donde va el URL q aparece al editar el w
 ### Módulo de 
 
 ##Modulo 13
-### Módulo de 
-[ ![Diagrama de Caso de Uso M11] (http://i.imgur.com/X7TSv4j.png) ](http://i.imgur.com/58W99dQ.png)
+### Módulo para la gestión de roles
+[ ![Diagrama de Caso de Uso M13] (http://i.imgur.com/X7TSv4j.png) ](http://i.imgur.com/58W99dQ.png)
 
 ##Modulo 14
 ### Módulo de 

@@ -35,9 +35,9 @@
 | 11 | Módulo para la gestión de ofertas y paquetes | Carlos Machin | 11 | 
 | 11 | Módulo para la gestión de ofertas y paquetes | Carlos Arciniegas | 11 | 
 | 11 | Módulo para la gestión de ofertas y paquetes | Carolina Ustariz | 11 |  
-| 12 |Módulo de |  |  | 
-| 12 |Módulo de |  |  | 
-| 12 |Módulo de |  |  | 
+| 12 |Módulo de Gestión de Usuarios| Alfredo Cañizales | 12 | 
+| 12 |Módulo de Gestión de Usuarios| Carlos De Gois | 12 | 
+| 12 |Módulo de Gestión de Usuarios| Carlos Garcia | 12 | 
 | 13 |Módulo para la gestión de roles | Manuel Irazabal  | 13 | 
 | 13 |Módulo para la gestión de roles | Unai Lecue  | 13 | 
 | 13 |Módulo para la gestión de roles | Henry Rojas | 13 | 

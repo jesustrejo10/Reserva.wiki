@@ -85,7 +85,9 @@ La otra área que abarca el módulo de  reclamos es la relacionada con la admini
 
 Se encarga de realizar la planificación de las actividades a realizar por el viajero en sus vacaciones, mediante sus reservas realizadas seleccionando el destino de su vuelo o crucero. Entre sus funcionalidades se encuentran: agregar un itinerario por día de vacación, así como también modificar un itinerario ya existente, eliminarlo y descargarlo.
 
-•	Módulo para la gestión del diario del viaje.
+•	Gestión del diario del viaje.
+
+Permite a los clientes cargar una historia de uno de sus viajes, con sus opiniones y recomendaciones, el usuario puede calificar su viaje de 0 a 5 estrellas, y además subir fotos al momento de la carga. Se pueden listar los diarios de viaje así como filtrarlos por usuario, calificación o por fecha. Los usuarios que visualicen diarios de viaje de otras personas pueden puntuarlos.
 
 •	Gestión de reserva de automóviles.
 

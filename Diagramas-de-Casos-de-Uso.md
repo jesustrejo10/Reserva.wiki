@@ -59,7 +59,7 @@ Ese link es el que copiaran tal cual en donde va el URL q aparece al editar el w
 
 ##Modulo 7
 ### Módulo de gestión de extravío de equipaje.
-[ ![Diagrama de Caso de Uso M07]  (http://imgur.com/t0zJDmq) ](http://imgur.com/t0zJDmq)
+[ ![Diagrama de Caso de Uso M07]  (http://i.imgur.com/djDshi3.png) ](http://i.imgur.com/djDshi3.png)
 
 ##Modulo 8
 ### Módulo de gestión de vehículos por ciudad

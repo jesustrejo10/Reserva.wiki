@@ -85,12 +85,11 @@ Este módulo se encarga del registro, edición y consulta de aviones con sus car
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-#1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+ #1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
 #2. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique el error y lo envíe nuevamente.
 #3. El actor corrige errores y reenvía el formulario.
 |-
 |}
-
 {|
 !Caso de Uso
 |CU_B0_4_2 (Editar avión).
@@ -135,7 +134,91 @@ Este módulo se encarga del registro, edición y consulta de aviones con sus car
 #3. El actor corrige errores y reenvía el formulario.
 |-
 |}
+{|
+!Caso de Uso
+|CU_BO_2_3 (Agregar fallo)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Conexión de Red.
+#2. Ingresar al sistema como administrador
+|-
+!Condición Final del Éxito
+|Se agregó la falla con éxito.
+|-
+!Condición Final de Fallo
+|No se logró agregar la falla al sistema.
+|-
+!Actor Primario
+|
+*Administrador.
+|-
+!Disparador 
+|El administrador le da clic al botón agregar falla.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor ingresa al sistema
+#2. El actor cliquea en la opción Avión.
+#3. El sistema muestra la opción agregar fallo.
+#4. El actor llena los datos del formulario y le da clic al botón agregar fallo. 
+#5. El sistema verifica la información del formulario, agrega el fallo y envía un mensaje de éxito al actor.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#1.  El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+#2. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique el error y lo envíe nuevamente.
+#3. El actor corrige errores y reenvía el formulario.
+|-
+|}
+{|
+!Caso de Uso
+|CU_B0_4_4 (Deshabilitar avión).
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Conexión de Red.
+#2. Debe existir el avión a inactivar.
+#3. El usuario tiene que estar registrado en el sistema como administrador.
 
+|-
+!Condición Final del Éxito
+|Deshabilitar el avión con éxito
+|-
+!Condición Final de Fallo
+|Que no se inactive el avión. 
+|-
+!Actor Primario
+|
+*Administrador
+|-
+!Disparador 
+|Seleccionar la opción “Gestión de Avión” → ”Editar avión” →”Deshabilitar avión”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor ingresa en el sistema.
+#2. El actor ingresa en la opción avión
+#3. El actor selecciona Editar avión
+#4. El sistema muestra una ventana desplegable con las características del avión.
+#5. El actor da clic en un botón de Deshabilitar avión.
+#6. El sistema  muestra un mensaje de confirmación.
+#7. El actor hace clic en Aceptar.
+#8. Se deshabilita el avión y muestra mensaje “realizado con éxito”.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#1. El actor le da clic al botón de atrás y regresa a la opción anterior. 
+#2. El actor le da clic al botón de cancelar y regresa a la opción anterior. 
+#3. El sistema no puede deshabilitar el avión y muestra un mensaje de error de confirmación “El avión no se pudo deshabilitar”.
+|-
+|}
 
 ==Módulo 3==
 === Módulo para la ===

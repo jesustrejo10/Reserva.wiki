@@ -4128,6 +4128,48 @@ Este módulo se encarga de los reclamos que se presenten en el portal
 |-
 |}
 
+{|
+!Caso de Uso
+|RES_CU_FO_3_3 (Modificar Reclamo)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. El usuario tiene que haber iniciado sesión
+#2. El usuario debe haber realizado al menos  un reclamo en el sistema
+#3. El reclamo aun no debe estar en estado=procesado
+|-
+!Condición Final del Éxito
+| Reclamo Modificado exitosamente. Se registra la modificación en la BD |-
+!Condición Final de Fallo
+| No se pudo modificar el reclamo seleccionado
+|-
+!Actor Primario
+|
+*Cliente.
+|-
+!Disparador 
+| Seleccionar la opción “Gestión de Reclamos” -> Modificar Reclamo
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El cliente selecciona la opción Gestión de Reclamos → Modificar Reclamo
+#El sistema despliega la interfaz de Consultar Reclamo.
+#El cliente selecciona el reclamo a ser modificado.
+#El sistema despliega el formulario de modificación de reclamo
+#El cliente realiza los cambios deseados.
+#El cliente presiona la opción de guardar  los cambios realizados y el sistema valida que todos los campos estén llenos. El caso de uso termina
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#2-A. El cliente no ha realizado ningún reclamo.
+     A1. Se despliega un mensaje de advertencia.
+     A2. Vuelve a la página de inicio.
+#3-A. El cliente selecciona un reclamo que ya fue procesado.
+|-
+|}
 
 ==Módulo 4==
 === Modulo para la gestión de planificación de vacaciones (itinerario)===

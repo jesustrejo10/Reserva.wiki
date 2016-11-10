@@ -61,6 +61,11 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_BO_01_04 | El sistema debe permitir la recuperacion de la contraseña del usuario |Alta|
 | RES_RF_BO_01_05 | El sistema deberá permitir una sesion activa por usuario unicamente |Alta|
 | RES_RF_BO_01_06 | El sistema deberá redirigir al usuario tras el login a una pagina de inicio desde donde acceder a todos los modulos |Alta|
+| RES_RF_BO_05_01 | El sistema deberá permitir al administrador la emisión de boletos aéreos. |Alta|
+| RES_RF_BO_05_02 | El sistema deberá permitir la consulta del detalle de los boletos aéreos previamente emitidos. |Media|
+| RES_RF_BO_05_03 | El sistema proporcionará la opción de eliminación de boletos aéreos previamente generados. |Alta|
+| RES_RF_BO_05_04 | El sistema será capaz de aprobar la modificación de los datos de un boleto. |Media|
+| RES_RF_BO_05_05 | El sistema deberá procesar el check-in de los pasajeros y validar el equipaje.  |Alta|
 | RES_RF_BO_07_01 | El sistema deberá permitir la creación de un extravío.|Alta|
 | RES_RF_BO_07_02 | El sistema deberá permitir la eliminación de un extravío.|Alta|
 | RES_RF_BO_07_03 | El sistema deberá permitir la consulta de un extravío.|Alta|

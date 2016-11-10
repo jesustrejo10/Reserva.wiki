@@ -33,7 +33,9 @@ Ese link es el que copiaran tal cual en donde va el URL q aparece al editar el w
 [ ![Diagrama Caso de Uso M01] (http://i.imgur.com/Bp5Yay9.png) ](http://i.imgur.com/Bp5Yay9.png)
 
 ##Modulo 2
-### Módulo de 
+### Módulo para la gestión de aviones y sus características
+[ ![Diagrama Caso de Uso M01] (http://i.imgur.com/j5KnKBq.png) ](http://i.imgur.com/j5KnKBq.png)
+
 
 ##Modulo 3
 ### Módulo de Gestión de rutas comerciales

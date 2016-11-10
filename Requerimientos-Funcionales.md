@@ -77,21 +77,41 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_BO_03_02 | El sistema deberá permitir al usuario la modificación de rutas comerciales. |Alta|
 | RES_RF_BO_03_03 | El sistema deberá permitir al usuario la activación de rutas comerciales. |Alta|
 | RES_RF_BO_03_04 | El sistema deberá permitir al usuario la inactivación de rutas comerciales. |Alta|
+
+####Módulo 4
+
+|  Identificador    |      Requerimiento      |     Prioridad     |
+|:-----------------:|:-----------------------:|:-----------------:|
 | RES_RF_BO_04_01 | El sistema deberá El sistema deberá crear un vuelo. |Alta|
 | RES_RF_BO_04_02 | El sistema deberá eliminar un vuelo. |Alta|
 | RES_RF_BO_04_03 | El sistema deberá consultar un vuelo. |Alta|
 | RES_RF_BO_04_04 | El sistema deberá modificar un vuelo. |Alta|
 | RES_RF_BO_04_05 | El sistema deberá validar que un avión pueda recorrer la distancia de una ruta especificada. |Alta|
 | RES_RF_BO_04_06 | El sistema deberá calcular la fecha de llegada en dd/mm/aaaa hh:mm de un vuelo a su destino |Alta|
+
+####Módulo 5
+
+|  Identificador    |      Requerimiento      |     Prioridad     |
+|:-----------------:|:-----------------------:|:-----------------:|
 | RES_RF_BO_05_01 | El sistema deberá permitir al administrador la emisión de boletos aéreos. |Alta|
 | RES_RF_BO_05_02 | El sistema deberá permitir la consulta del detalle de los boletos aéreos previamente emitidos. |Media|
 | RES_RF_BO_05_03 | El sistema proporcionará la opción de eliminación de boletos aéreos previamente generados. |Alta|
 | RES_RF_BO_05_04 | El sistema será capaz de aprobar la modificación de los datos de un boleto. |Media|
 | RES_RF_BO_05_05 | El sistema deberá procesar el check-in de los pasajeros y validar el equipaje.  |Alta|
+
+####Módulo 7
+
+|  Identificador    |      Requerimiento      |     Prioridad     |
+|:-----------------:|:-----------------------:|:-----------------:|
 | RES_RF_BO_07_01 | El sistema deberá permitir la creación de un extravío.|Alta|
 | RES_RF_BO_07_02 | El sistema deberá permitir la eliminación de un extravío.|Alta|
 | RES_RF_BO_07_03 | El sistema deberá permitir la consulta de un extravío.|Alta|
 | RES_RF_BO_07_04 | El sistema deberá permitir la modificación de un extravío.|Alta|
+
+####Módulo 8
+
+|  Identificador    |      Requerimiento      |     Prioridad     |
+|:-----------------:|:-----------------------:|:-----------------:|
 | RES_RF_BO_08_01 | El sistema deberá permitir la creación de un Automóvil.|Alta|
 | RES_RF_BO_08_02 | El sistema deberá permitir la modificación de un Automóvil.|Alta|
 | RES_RF_BO_08_03 | El sistema deberá permitir la consulta de un Automóvil.|Alta|
@@ -99,6 +119,11 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_BO_08_05 | El sistema deberá listar vehículos.|Media|
 | RES_RF_BO_08_06 | El sistema deberá permitir la modificación de la disponibilidad del vehículo(activar).|Alta|
 | RES_RF_BO_08_07 |El sistema deberá permitir la modificación de la disponibilidad de vehículo(desactivar).|Alta|
+
+####Módulo 11
+
+|  Identificador    |      Requerimiento      |     Prioridad     |
+|:-----------------:|:-----------------------:|:-----------------:|
 | RES_RF_BO_11_01 | El sistema deberá permitir la creación de nuevos paquetes|Alta|
 | RES_RF_BO_11_02 | El sistema deberá permitir la creación de nuevas ofertas|Alta|
 | RES_RF_BO_11_03 | El sistema deberá permitir la consulta de los paquetes|Alta|
@@ -107,11 +132,21 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_BO_11_06 | El sistema deberá permitir la modificación de las ofertas|Alta|
 | RES_RF_BO_11_07 | El sistema deberá permitir la activar y desactivar los paquetes|Alta|
 | RES_RF_BO_11_08 | El sistema deberá permitir activar y desactivar las ofertas|Alta|
+
+####Módulo 16
+
+|  Identificador    |      Requerimiento      |     Prioridad     |
+|:-----------------:|:-----------------------:|:-----------------:|
 | RES_RF_BO_16_01 | El sistema deberá permitir el acceso a los reclamos generados| Alta |
 | RES_RF_BO_16_02 | El sistema deberá permitir a los administradores acceder a los datos del usuario| Alta |
 | RES_RF_BO_16_03 | El sistema deberá permitir a los administradores enviar respuesta a los reclamos realizados| Alta |
 | RES_RF_BO_16_04 | El sistema deberá permitir cargar un listado con los reclamos pendientes| Alta |
 | RES_RF_BO_16_05 | El sistema cambiara de forma automática el estado de un reclamo al ser gestionado | Alta |
+
+####Módulo 24
+
+|  Identificador    |      Requerimiento      |     Prioridad     |
+|:-----------------:|:-----------------------:|:-----------------:|
 | RES_RF_BO_24_01 | El sistema deberá permitir agregar cruceros | Alta | 
 | RES_RF_BO_24_02 | El sistema deberá permitir actualizar cruceros | Alta | 
 | RES_RF_BO_24_03 | El sistema deberá permitir eliminar cruceros | Alta | 

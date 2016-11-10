@@ -1,18 +1,18 @@
 ###Propósito
 ====
 
-En este documento se dispone a cumplir los propósitos que a continuación se plantean:
+En este documento cumple con los propósitos que se plantean a continuación:
 
-*Definir de manera clara y precisa a los desarrolladores, analistas y diseñadores las funcionalidades y restricciones del sistema que se desea construir.
+*Definir a los desarrolladores, analistas y diseñadores, de manera clara y precisa,  las funcionalidades y restricciones del sistema que se desea elaborar.
 
-*Definir al cliente y usuarios finales lo que van a obtener una vez culmine el desarrollo del sistema.
+*Definir al cliente y usuarios finales el producto a obtener una vez culmine el desarrollo del sistema.
 
-*Precisar este documento como el canal de comunicación entre las partes implicadas, ya que una vez aprobado será tomado como base para el desarrollo del nuevo sistema.
+*Precisar este documento como el canal de comunicación entre las partes implicadas. Una vez aprobado será tomado como base y guía para el desarrollo del nuevo sistema.
 
 ###Ámbito del Sistema
 ====
 
-El proyecto tendrá como nombre “Reserva”. Este software tiene como tiene como misión llevar toda la gestión de líneas aéreas y como visión suplantar a todos los sistemas actuales. Reserva no solo ofrece funcionalidades desde el punto de vista de líneas aéreas lo que denominamos “BackOffice” sino también desde el punto de vista del usuario  “FrontOffice” ofreciendo a través de distintas tecnologías un mejor soporte y una experiencia de calidad al usuario en general.
+El proyecto tendrá como nombre “**RESERVA**”. La misión de este Software es llevar toda la gestión de líneas aéreas, cruceros, y reserva de hoteles, y como visión suplantar a todos los sistemas actuales de manejo de Reservas. **RESERVA** no solo ofrece funcionalidades desde el punto de vista de administradores de líneas aéreas, cruceros, hoteles, y restaurant lo que denominamos “BackOffice” sino también desde el punto de vista del usuario  “FrontOffice” ofreciendo a través de distintas tecnologías un mejor soporte y una experiencia de calidad al usuario.
 
 
 ###Definiciones, Acrónimos y Abreviaciones
@@ -30,9 +30,9 @@ El proyecto tendrá como nombre “Reserva”. Este software tiene como tiene co
 
 * **Cliente**: El cliente es un usuario que tiene acceso a la página web mediante su login.
 
-* **Anónimo**: Es un usuario cualquiera en la página web
+* **Anónimo**: Es un usuario cualquiera en la página web sin haber ingresado al sistema.
 
-* **Caso de uso**: Es una descripción de los pasos o las actividades que deberán realizarse para llevar a cabo algún proceso.
+* **Caso de uso**: Es una descripción de las funcionalidad que puede ejecutar un actor en el sistema.
 
 * **Requerimiento Funcional**: Describen la interacción entre el sistema y su ambiente independientemente de su implementación.
 
@@ -50,4 +50,4 @@ El proyecto tendrá como nombre “Reserva”. Este software tiene como tiene co
 ###Resumen 
 ====
 
-Este documento se describe en tres secciones. La presente sección es la introducción donde se brinda los aspectos generales del documento ERS. En la sección dos se proporciona una descripción general del sistema a las partes implicadas, con el fin de dar a conocer las funcionalidades, los datos asociados, factores, restricciones y dependencias que afectan el desarrollo. Por último se definen detalladamente los requisitos que debe satisfacer el sistema en la sección tres.
+Este documento se descompone en tres secciones. La presente sección es la introducción donde se brinda los aspectos generales del documento ERS. En la sección dos se proporciona una descripción general del sistema a las partes implicadas, con el fin de dar a conocer las funcionalidades, los datos asociados, factores, restricciones y dependencias que afectan el desarrollo. Por último, en la tercera sección, se definen detalladamente los requisitos que debe satisfacer el sistema.

@@ -5137,7 +5137,7 @@ Este módulo se encarga de realizar la reserva de una habitación de hotel. Sus 
 |-
 |colspan="2"|
 #1. Haber accedido al sistema como usuario.
-#2. Haber creado la reserva que se desea editar.
+#2. Haber creado la reserva que se desea consultar.
 |-
 !Condición Final del Éxito
 |La consulta se realizó con éxito.

@@ -5,7 +5,8 @@
 ### Módulo de 
 
 ##Modulo 2
-### Módulo de 
+### Módulo de Gestion de aviones
+[ ![Diagrama Caso de Uso M02] (http://i.imgur.com/Z8S6okF.png) ](http://i.imgur.com/Z8S6okF.png)
 
 ##Modulo 3
 ### Módulo de 

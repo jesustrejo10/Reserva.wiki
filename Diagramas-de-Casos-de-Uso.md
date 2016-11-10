@@ -1,32 +1,5 @@
 ﻿A continuación se muestran los diagramas de Casos de Uso
 
-
-
-##PASOS A SEGUIR PARA AGREGAR IMAGENES
-
-
-luego de registrarse en  http://imgur.com  , le dan click en Images
-
-[ ![Ejemplo1] (http://i.imgur.com/3rRREll.png) ](http://i.imgur.com/3rRREll.png)
-
-
-luego le dan click en ADD images
-
-
-[ ![Ejemplo2] (http://i.imgur.com/rKYUf1v.png) ](http://i.imgur.com/rKYUf1v.png)
-
-
-Luego arrastran la imagen a la ventana q les aparece
-
-
-[ ![Ejemplo3] (http://i.imgur.com/1NhyRve.png) ](http://i.imgur.com/1NhyRve.png)
-
-
-Esperan q carguen y le dan click en la imagen y seleccionan el link en la opcion señalada
-
-[ ![Ejemplo4] (http://i.imgur.com/8LykW18.png) ](http://i.imgur.com/8LykW18.png)
-
-Ese link es el que copiaran tal cual en donde va el URL q aparece al editar el wiki...(Cualquier cosa vean el Módulo 10 de FO)
 #BackOffice
 ##Modulo 1
 ### Módulo de ingreso, seguridad y landing page

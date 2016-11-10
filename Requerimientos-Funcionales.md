@@ -55,6 +55,11 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
+| RES_RF_BO_07_01 | El sistema deberá permitir la creación de un extravío.|Alta|
+| RES_RF_BO_07_02 | El sistema deberá permitir eliminar un extravío.|Alta|
+| RES_RF_BO_07_03 | El sistema deberá permitir consultar un extravío.|Alta|
+| RES_RF_BO_07_04 | El sistema deberá permitir modificar un extravío.|Alta|
+| RES_RF_BO_07_05 | El sistema deberá permitir la creación de un extravío.|Alta|
 | RES_RF_BO_11_01 | El sistema deberá permitir la creación de nuevos paquetes|Alta|
 | RES_RF_BO_11_02 | El sistema deberá permitir la creación de nuevas ofertas|Alta|
 | RES_RF_BO_11_03 | El sistema deberá permitir la consulta de los paquetes|Alta|
@@ -99,25 +104,6 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_FO_06_03 | El sistema deberá permitir modificar la reserva de automóvil del cliente | Alta | 
 | RES_RF_FO_06_04 | El sistema deberá permitir la consulta de las reservas de automóviles del cliente | Alta | 
 | RES_RF_FO_06_05 | El sistema deberá permitir la consulta de disponibilidad de automóviles | Alta |
-| RES_RF_FO_07_01 | Un cliente que ingresa al sistema puede ver la lista de habitaciones por hotel | Alta |
-| RES_RF_FO_07_02 | Un cliente seleccionar una clasification o tipo de habitacion para ver su detalle | Alta |
-| RES_RF_FO_07_03 | Un cliente puede realizar (insert) una reserva de habitacion. | Alta |
-| RES_RF_FO_07_04 | Un cliente puede ver su historial de reservas. | Alta |
-| RES_RF_FO_07_05 | Un cliente puede modificar (update) alguna reserva realizada. | Alta |
-| RES_RF_FO_07_06 | Un cliente puede desactivar (update) alguna reserva realizada. | Alta |
-| RES_RF_FO_07_07 | Un cliente puede calificar (update) alguna reserva realizada. | Alta |
-| RES_RF_FO_07_08 | Un cliente puede hacer alguna observacion (update) de alguna reserva realizada. | Alta |
-| RES_RF_FO_07_09 | Un cliente puede eliminar (delete) alguna reserva realizada. | Alta |
-| RES_RF_FO_07_10 | Un administrador puede ver los tipos de habitaciones. | Alta |
-| RES_RF_FO_07_11 | Un administrador puede crear tipos de habitaciones. | Alta |
-| RES_RF_FO_07_12 | Un administrador puede modificar tipos de habitaciones. | Alta |
-| RES_RF_FO_07_13 | Un administrador puede desactivar tipos de habitaciones. | Alta |
-| RES_RF_FO_07_14 | Un administrador puede eliminar tipos de habitaciones. | Alta |
-| RES_RF_FO_07_15 | Un administrador puede ver las habitaciones a un hotel. | Alta |
-| RES_RF_FO_07_16 | Un administrador puede crear habitaciones a un hotel. | Alta |
-| RES_RF_FO_07_17 | Un administrador puede modificar habitaciones a un hotel. | Alta |
-| RES_RF_FO_07_18 | Un administrador puede desactivar habitaciones a un hotel. | Alta |
-| RES_RF_FO_07_19 | Un administrador puede eliminar habitaciones a un hotel. | Alta |
 | RES_RF_FO_09_01 | El sistema deberá crear una reserva de cruceros | Alta |
 | RES_RF_FO_09_02 | El sistema deberá consultar una reserva de cruceros | Alta |
 | RES_RF_FO_09_03 | El sistema deberá modificar una reserva de cruceros | Alta |

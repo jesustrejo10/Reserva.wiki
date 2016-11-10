@@ -1,4 +1,4 @@
-A continuación se muestran los diagramas de Casos de Uso
+﻿A continuación se muestran los diagramas de Casos de Uso
 
 
 
@@ -36,8 +36,8 @@ Ese link es el que copiaran tal cual en donde va el URL q aparece al editar el w
 ### Módulo de 
 
 ##Modulo 3
-### Módulo de 
-
+### Módulo de Gestión de rutas comerciales
+[ ![Diagrama Caso de Uso M03] (http://i.imgur.com/83Y4KDg.png) ](http://i.imgur.com/83Y4KDg.png)
 ##Modulo 4
 ### Módulo de Gestion de vuelos
 [ ![Diagrama Caso de Uso M04] (http://i.imgur.com/2edXI38.png) ](http://i.imgur.com/2edXI38.png)

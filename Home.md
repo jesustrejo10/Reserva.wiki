@@ -27,9 +27,9 @@
 | 8 |Módulo de gestión de vehículos por ciudad. | Daniel Rivetti | 8 |
 | 8 |Módulo de gestión de vehículos por ciudad. | Luis Pérez | 8 |
 | 8 |Módulo de gestión de vehículos por ciudad. | Jesús Trejo | 8 |
-| 9 |Módulo de |  |   |
-| 9 |Módulo de |  |   |
-| 9 |Módulo de |  |   |
+| 9 |Módulo para la gestión de hoteles por ciudad. | Aimee Rodríguez | 9 |
+| 9 |Módulo para la gestión de hoteles por ciudad. | Lindsay Rodríguez | 9 |
+| 9 |Módulo para la gestión de hoteles por ciudad. | Karolyn Méndez | 9 |
 | 10 |Módulo para la gestión de restaurantes por ciudad | Giancarlos Pepino | 10 | 
 | 10 |Módulo para la gestión de restaurantes por ciudad | Simón Peraza | 10 |  
 | 11 | Módulo para la gestión de ofertas y paquetes | Carlos Machin | 11 | 

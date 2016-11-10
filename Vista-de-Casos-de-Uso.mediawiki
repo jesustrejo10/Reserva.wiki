@@ -41,8 +41,197 @@ Este módulo se encarga del inicio de sesión..........
 |}
 
 ==Módulo 1==
-=== Módulo para la ===
-Este módulo se encarga del 
+=== Módulo de ingreso, seguridad y landing page===
+Este módulo se encarga del del ingreso al BackOffice del sistema, asi como de su
+seguridad mediante tecnicas de encriptamiento y un servicio de login.
+
+{|
+!Caso de Uso
+|RES_CU_BO_01_1 (Iniciar sesión)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+|-
+!Condición Final del Éxito
+|Ingreso del Usuario al Sistema.
+|-
+!Condición Final de Fallo
+|El usuario no logre ingresar al sistema.
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador 
+|Introduce su “Usuario” y “Contraseña” y luego selecciona la opción “Aceptar”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario introduce su Usuario y Contraseña y luego selecciona la opción Aceptar.
+# El sistema despliega el Dashboard inicial desde donde se accede a los distintos módulos. El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# 1-A. El Usuario o el Password introducido es incorrecto.
+# 1-A1. El sistema muestra un mensaje informativo “Usuario o Contraseña Incorrecta”.
+|-
+|}
+
+{|
+!Caso de Uso
+|RES_CU_BO_01_2 (Cerrar de sesión)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Sesión del usuario activa.
+|-
+!Condición Final del Éxito
+|Sesión de usuario cerrada.
+|-
+!Condición Final de Fallo
+|No se logra realizar el cierre de la sesion del usuario.
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|El usuario selecciona la opción “Cerrar Sesión”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona la opción “Cerrar Sesión”.
+# El sistema cierra la sesion y muestra un mensaje indicando “Sesión Cerrada”. El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+No existen extensiones para este caso de uso
+|-
+|}
+
+{|
+!Caso de Uso
+|RES_CU_BO_01_3 (Recuperar contraseña)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Usuario registrado en el sistema.
+|-
+!Condición Final del Éxito
+|El usuario modifica su contraseña.
+|-
+!Condición Final de Fallo
+|La contraseña del usuario no se modifica.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador
+|Seleccionar la opción “Recuperar contraseña” y seguidamente introducir nombre de usuario.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona la opción “Recuperar contraseña” e introduce su nombre de Usuario.
+# El sistema despliega una caja donde el usuario debe introducir su correo electronico y un código de verificacion/activacion.
+# El usuario presiona la opción “Aceptar”.
+# El sistema despliega un formulario donde debe introducir su nueva contraseña y confirmarla.
+# El usuario introduce la nueva contraseña y selecciona el boton “Aceptar”.
+# El sistema despliega nuevamente el formulario de “Inicio de Sesión”. El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# 1-A. El nombre de usuario introducido no está registrado en la base de datos del sistema.
+# 1-A1. El sistema despliega un mensaje indicando que “El nombre de usuario introducido no existe”.
+# 2-A. El código de activación o el correo introducido son invalidos.
+# 2-A1. El sistema despliega un mensaje indicando “Datos invalidos”.
+# 3-A. La contraseña de confirmacion es distinta a la contraseña que se quiere cambiar.
+# 3-A1. El sistema despliega un mensaje informando que las contraseñas deben ser iguales. 
+|-
+|}
+
+{|
+!Caso de Uso
+|RES_CU_BO_01_4 (Verificar Usuario)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# El nombre de usuario y la contraseña han sido introducidas.
+|-
+!Condición Final del Éxito
+|El Usuario es verificado.
+|-
+!Condición Final de Fallo
+|El usuario no puede ser verificado
+|-
+!Actor Primario
+|  
+*Sistema.
+|-
+!Disparador 
+|El sistema recibe el “Usuario” y “Password” de un usuario determinado.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El sistema recibe el nombre de usuario y la contraseña de un usuario del sistema.
+# El sistema verifica que el usuario existe en la base de datos. 
+# El sistema corrobora que el password pertenece a dicho nombre de usuario. El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# 1-A. El Usuario no existe en el sistema o la contraseña recibida es incorrecta.
+# 1-A1. El sistema prohibe el ingreso del usuario al sistema.
+|-
+|}
+{|
+!Caso de Uso
+|RES_CU_BO_01_5 (Gestionar aplicación)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Usuario verificado.
+# Login exitoso
+|-
+!Condición Final del Éxito
+|Se ingresa a la página de inicio.
+|-
+!Condición Final de Fallo
+|El usuario no tiene acceso a los módulos del sistema.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador
+| Verificación de usuario.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El sistema verifica al usuario para su ingreso al sistema.
+# El sistema despliega la pagina de inico desde donde se accede a los distintos módulos del mismo. El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+No existen extensiones para este caso de uso.
+|-
+|}
 
 
 

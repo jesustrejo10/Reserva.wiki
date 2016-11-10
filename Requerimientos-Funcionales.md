@@ -93,11 +93,6 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_BO_16_03 | El sistema deberá permitir a los administradores enviar respuesta a los reclamos realizados| Alta |
 | RES_RF_BO_16_04 | El sistema deberá permitir cargar un listado con los reclamos pendientes| Alta |
 | RES_RF_BO_16_05 | El sistema cambiara de forma automática el estado de un reclamo al ser gestionado | Alta |
-
-
-
-|  Identificador    |      Requerimiento      |     Prioridad     |
-|:-----------------:|:-----------------------:|:-----------------:|
 | RES_RF_BO_24_01 | El sistema deberá permitir agregar cruceros | Alta | 
 | RES_RF_BO_24_02 | El sistema deberá permitir actualizar cruceros | Alta | 
 | RES_RF_BO_24_03 | El sistema deberá permitir eliminar cruceros | Alta | 

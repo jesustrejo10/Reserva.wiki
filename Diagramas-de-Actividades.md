@@ -86,7 +86,8 @@
 [ ![Diagrama Actividades M6] (http://i.imgur.com/eJpGFhF.png)
 
 ##Modulo 7
-### Módulo de 
+### Módulo para la gestión de reserva de habitación de hotel.
+[ ![Diagrama Actividades M7] (http://i.imgur.com/iLYXkvw.png)
 
 ##Modulo 8
 ### Módulo de 

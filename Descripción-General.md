@@ -38,7 +38,7 @@ El presente módulo se encarga del manejo de la venta de boletos aéreos. Su fun
 
 •	Gestión de extravío de equipaje.
 
-En dicho módulo se podrán manejar distintas acciones tales como: crear, modificar, consultar y eliminar, todo esto con respecto al extravío de equipaje. Al momento de crear el extravío de equipaje se extraen los datos de un formulario llenado con anterioridad y se crea una tabla con los distintos extravíos. Luego si se desea modificar, entonces se habilitará un listado de los distintos estatus en los que puede estar dicho equipaje (perdido, en proceso, entregado). Si por otro lado se quiere realizar una consulta, entonces se podrá visualizar nuevamente la lista de los extravíos y realizar una búsqueda más precisa dependiendo de cómo se desee filtrar la información. El actor involucrado en ésta tarea será el Operador.
+En dicho módulo se podrán manejar distintas acciones tales como: crear, modificar, consultar y eliminar. Para la creación de un extravío, se usará un método para extraer los datos, llenados por el cliente previamente, a continuación, los datos serán insertados en una tabla. En relación a la consulta, bastará con seleccionar el reclamo deseado desde la tabla, para observarlo. En cuanto a la modificación de un extravío, los mismos se podrán seleccionar desde la tabla antes mencionada, y ser modificados, campo a campo como por ejemplo el estatus del extravío. Y para la eliminación, únicamente habrá que seleccionar el reclamo, y presionar en el botón indicado, para eliminar. El actor involucrado en ésta tarea será el Operador.
 
 •	Gestión de automóviles por ciudad.
 

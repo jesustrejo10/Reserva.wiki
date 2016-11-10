@@ -62,7 +62,7 @@ Ese link es el que copiaran tal cual en donde va el URL q aparece al editar el w
 
 ##Modulo 8
 ### Módulo de gestión de vehículos por ciudad.
-[ ![Diagrama de Caso de Uso M08] ()
+[ ![Diagrama de Caso de Uso M08] (http://i.imgur.com/mg3etH3.jpg)
 
 ##Modulo 9
 ### Módulo de 

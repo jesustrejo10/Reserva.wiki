@@ -100,3 +100,5 @@
 
 ##Modulo 10
 ### Gestión de revisión (review) de restaurante u hotel
+![Diagrama Actividades M10] (http://i.imgur.com/Ng93O68.png)
+

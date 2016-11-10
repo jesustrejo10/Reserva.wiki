@@ -61,7 +61,8 @@ Ese link es el que copiaran tal cual en donde va el URL q aparece al editar el w
 ### Módulo de 
 
 ##Modulo 8
-### Módulo de 
+### Módulo de gestión de vehículos por ciudad.
+[ ![Diagrama de Caso de Uso M08] ()
 
 ##Modulo 9
 ### Módulo de 
@@ -70,7 +71,7 @@ Ese link es el que copiaran tal cual en donde va el URL q aparece al editar el w
 ### Módulo de 
 
 ##Modulo 11
-### Módulo de gestión para las ofertas y paquetes.
+### Módulo para la gestión de ofertas y paquetes.
 [ ![Diagrama de Caso de Uso M11] (http://i.imgur.com/58W99dQ.png) ](http://i.imgur.com/58W99dQ.png)
 
 ##Modulo 12

@@ -90,7 +90,7 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_BO_04_05 | El sistema deberá validar que un avión pueda recorrer la distancia de una ruta especificada. |Alta|
 | RES_RF_BO_04_06 | El sistema deberá calcular la fecha de llegada en dd/mm/aaaa hh:mm de un vuelo a su destino |Alta|
 
-####Módulo 5 Modulo para la venta de boletos y ejecucin decheck-in, incluye el equipaje.
+####Módulo 5 Módulo para la venta de boletos y ejecución de check-in, incluye el equipaje.
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|

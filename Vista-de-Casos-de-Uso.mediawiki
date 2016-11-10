@@ -260,8 +260,267 @@ Este módulo se encarga del
 
 
 ==Módulo 8==
-=== Módulo para la ===
-Este módulo se encarga del 
+=== Módulo para la gestión de vehículos ===
+Este módulo se encarga del registro de vehículos por ciudad.
+
+{|
+!Caso de Uso
+|RES_CU_BO_8_1 (Agregar Automóvil)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Haber accedido al sistema como administrador.
+
+|-
+!Condición Final del Éxito
+|Automóvil agregado a la base de datos.
+|-
+!Condición Final de Fallo
+|No se registra el automóvil.
+|-
+!Actor Primario
+|
+*Administrador.
+|-
+!Disparador 
+|Seleccionar la opción “Gestión de Automóvil” → “Agregar Automóvil”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor cliquea en de gestión de automóvil, agregar Automóvil.
+#2. El sistema despliega la interfaz de Agregar Automóvil.
+#3. El Administrador ingresa los datos para agregar el Automóvil.
+#4. El Administrador presiona el botón agregar, el sistema valida que todos los campos del formulario están llenos, se registra el automóvil en la base de datos. El caso de uso termina.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#3.1. El actor le da clic al botón de cancelar y regresar a la vista anterior.
+ #4.1. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique error y lo envíe nuevamente.
+
+#4.2. El actor corrige errores y envía el formulario.
+
+
+|-
+|}
+
+{|
+!Caso de Uso
+|RES_CU_BO_8_2 (Modificar Automóvil).
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Haber accedido al sistema como administrador.
+#2. Tener una lista de automóviles ya agregados para poder realizar la búsqueda y realizar la modificación.
+
+
+|-
+!Condición Final del Éxito
+|Modificación del automóvil realizada con éxito.
+|-
+!Condición Final de Fallo
+|No se pudo modificar el automóvil. 
+|-
+!Actor Primario
+|
+*Administrador
+|-
+!Disparador 
+|Seleccionar la opción “Gestión de Automóvil” →”Modificar Automóvil”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El Administrador selecciona la opción Gestión de automóvil → Modificar automóvil
+#2. El sistema despliega la interfaz donde se muestra el automóvil seleccionado.
+#3. El Administrador selecciona la opción de Modificar.
+#4. El administrador modifica toda la información que se necesite cambiar sobre el automóvil.
+#5. El administrador selecciona el botón Modificar.
+#6. El administrador guarda las modificaciones de la propuesta y actualiza la información en la base de datos. El caso de uso termina. 
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#1.1. El administrador envía el formulario de modificación de vuelo con algún campo vacío.
+
+
+|-
+|}
+
+{|
+!Caso de Uso
+|RES_CU_BO_8_2 (Buscar Automóvil).
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Haber accedido al sistema como Administrador.
+#2. Tener una lista de automóviles ya agregados para poder realizar la búsqueda.
+
+|-
+!Condición Final del Éxito
+|La búsqueda fue satisfactoria.
+|-
+!Condición Final de Fallo
+|No se pudo realizar la búsqueda.
+|-
+!Actor Primario
+|
+*Administrador.
+|-
+!Disparador 
+|Seleccionar la opción “Gestión de automóvil” →”Buscar Vuelo”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor selecciona gestión de automóvil, buscar.
+#2. El sistema muestra un conjunto de filtros para iniciar una búsqueda.
+#3. El actor llena los datos del filtro de búsqueda y le da al botón de buscar.
+#4. El sistema verifica la información y manda un mensaje sobre búsqueda
+#5. El actor termina, y continúa navegando la página web.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#4-1. El sistema verifica los datos y no encuentra coincidencias, envía un mensaje al
+         	Actor para notificarle que no se encontró ningún resultado
+#4-A1. El sistema verifica los datos y encuentra coincidencias, envía un mensaje al
+         	Actor para notificarle que se encontró el resultado y los muestra.
+|-
+|}
+
+{|
+!Caso de Uso
+|RES_CU_BO_8_4 (Listar automóviles).
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Haber accedido al sistema como administrador.
+#2. Existan datos de automóviles.
+|-
+!Condición Final del Éxito
+|Poder visualizar el listado de los automóviles.
+|-
+!Condición Final de Fallo
+|No se puede listar los automóviles
+|-
+!Actor Primario
+|
+*Administrador.
+|-
+!Disparador 
+|Seleccionar la opción “Gestión de automóvil” →”Listar automóvil”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor ingresa en gestión de automóvil.
+#2. El actor selecciona la pestaña listar automóviles
+#3. El actor visualiza el listado.
+#4. El actor termina, y continúa navegando la página web.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#3-1. El actor puede realizar consulta personal del auto, modificación del auto, activación y desactivación.
+
+|-
+|}
+
+{|
+!Caso de Uso
+|RES_CU_BO_8_5 (Activar automóviles).
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Que exista información de vehículos.
+#2. Vehículos desactivados.
+|-
+!Condición Final del Éxito
+|Poder activar con éxito un vehículo desactivado.
+|-
+!Condición Final de Fallo
+|No poder activar un vehículo.
+|-
+!Actor Primario
+|
+*Administrador.
+|-
+!Disparador 
+|Seleccionar la opción “Gestión de automóvil” →”Listar automóvil” →”Activar”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor ingresa en gestión de automóvil.
+#2. El actor selecciona la pestaña listar automóviles/buscar automóvil.
+#3. El actor selecciona vehículo.
+#4. El actor cambia estado de vehículo.
+#5. El actor termina, y continúa navegando la página web.
+#6. Se realiza una solicitud para la activación del vehículo por parte del front office.
+#7. Se realiza la activación.
+#8. Finaliza el flujo.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+
+|-
+|}
+
+{|
+!Caso de Uso
+|RES_CU_BO_8_6 (Desactivar automóviles).
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Que exista información de vehículos.
+#2. Vehículos activados.
+|-
+!Condición Final del Éxito
+|Poder desactivar con éxito un vehículo activado.
+|-
+!Condición Final de Fallo
+|No poder desactivar un vehículo.
+|-
+!Actor Primario
+|
+*Administrador.
+|-
+!Disparador 
+|Seleccionar la opción “Gestión de automóvil” →”Listar automóvil” →”desactivar”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor ingresa en gestión de automóvil.
+#2. El actor selecciona la pestaña listar automóviles/buscar automóvil.
+#3. El actor selecciona vehículo.
+#4. El actor cambia estado de vehículo.
+#5. El actor termina, y continúa navegando la página web.
+#6. Se realiza una solicitud para la desactivación del vehículo por parte del front office.
+#7. Se realiza la desactivación.
+#8. Finaliza el flujo.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+
+|-
+|}
 
 
 ==Módulo 9==

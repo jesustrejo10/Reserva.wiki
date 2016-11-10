@@ -145,8 +145,11 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_BO_09_03 | El sistema deberá permitir consultar hoteles.|Alta|
 | RES_RF_BO_09_04 | El sistema deberá permitir eliminar hoteles.|Alta|
 
-
 ####Módulo 10 Módulo para la gestión de restaurantes por ciudad.
+| RES_RF_BO_10_01 | El sistema deberá permitir registrar restaurantes.|Alta|
+| RES_RF_BO_10_02 | El sistema deberá permitir modificar restaurantes.|Alta|
+| RES_RF_BO_10_03 | El sistema deberá permitir eliminar restaurantes.|Alta|
+| RES_RF_BO_10_04 | El sistema deberá permitir consultar restaurantes.|Alta|
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|

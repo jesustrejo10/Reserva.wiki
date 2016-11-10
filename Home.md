@@ -25,7 +25,7 @@
 | 7 |Módulo para la gestión de extravío de equipaje. | Michelle Serrano  | 7 |
 | 7 |Módulo para la gestión de extravío de equipaje. | Enrique Vilagut | 7 |
 | 8 |Módulo de gestión de vehículos por ciudad. | Daniel Rivetti | 8 |
-| 8 |Módulo de gestión de vehículos por ciudad. | luis Pérez | 8 |
+| 8 |Módulo de gestión de vehículos por ciudad. | Luis Pérez | 8 |
 | 8 |Módulo de gestión de vehículos por ciudad. | Jesús Trejo | 8 |
 | 9 |Módulo de |  |   |
 | 9 |Módulo de |  |   |

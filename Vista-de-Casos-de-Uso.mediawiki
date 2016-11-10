@@ -4078,10 +4078,10 @@ Este módulo se encarga de los reclamos que se presenten en el portal
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-# 3-A. El cliente envía el formulario de reclamos con algún campo en blanco.
+3-A. El cliente envía el formulario de reclamos con algún campo en blanco.
      A1. Se despliega un mensaje de error.
      A2. Vuelve al paso 2.
-#4-A. El cliente presiona el botón cancelar
+4-A. El cliente presiona el botón cancelar
      A1.Se despliega un mensaje de cancelación.
      A2.Vuelve a la página de inicio
 |-
@@ -4122,10 +4122,10 @@ Este módulo se encarga de los reclamos que se presenten en el portal
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-#2-A El cliente no ha realizado ningún reclamo.
+2-A El cliente no ha realizado ningún reclamo.
          A1. Se despliega un mensaje de advertencia.
          A2. Vuelve a la página de inicio.
-#5-A El reclamo aun no ha sido procesado
+5-A El reclamo aun no ha sido procesado
          A1.Se despliega un mensaje de advertencia con el estado actual del reclamo 
 |-
 |}
@@ -4181,6 +4181,54 @@ Este módulo se encarga de los reclamos que se presenten en el portal
      A2.Vuelve a la página de inicio
 |-
 |}
+
+{|
+!Caso de Uso
+|RES_CU_FO_3_4 (Eliminar Reclamo)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. El usuario tiene que haber iniciado sesión
+#2. El usuario debe haber realizado al menos  un reclamo en el sistema
+#3. El reclamo aun no debe estar en estado=procesado
+|-
+!Condición Final del Éxito
+| Reclamo Eliminado exitosamente. Se borra el registro en la BD
+|-
+!Condición Final de Fallo
+| No se pudo eliminar el reclamo seleccionado
+|-
+!Actor Primario
+|
+*Cliente.
+|-
+!Disparador 
+| Seleccionar la opción “Gestión de Reclamos” -> Eliminar Reclamo
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El cliente selecciona la opción Gestión de Reclamos → Eliminar Reclamo
+#El sistema despliega la interfaz de Consultar Reclamo.
+#El cliente selecciona el reclamo a ser eliminado.
+#El cliente presiona la opción de eliminar reclamo y el sistema elimina el registro. El caso de uso termina
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2-A. El cliente no ha realizado ningún reclamo.
+     A1. Se despliega un mensaje de advertencia.
+     A2. Vuelve a la página de inicio.
+4-A. El cliente selecciona un reclamo que ya fue procesado.
+     A1. Se despliega un mensaje de error.
+     A2. Vuelve a la página de inicio.
+4-B. El cliente presiona el botón cancelar
+     A1.Se despliega un mensaje de cancelación.
+     A2.Vuelve a la página de inicio
+|-
+|}
+
 
 ==Módulo 4==
 === Modulo para la gestión de planificación de vacaciones (itinerario)===

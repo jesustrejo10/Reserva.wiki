@@ -4865,10 +4865,391 @@ Cliente.
 
 
 
-
 ==Módulo 5==
-=== Módulo para la ===
-Este módulo se encarga del 
+=== Módulo para la gestión de diarios de viaje.===
+Permite a los clientes cargar una historia de uno de sus viajes, con sus opiniones y recomendaciones, el usuario puede calificar su viaje de 0 a 5 estrellas, y además subir fotos al momento de la carga. Se pueden listar los diarios de viaje así como filtrarlos por usuario, calificación o por fecha. Los usuarios que visualicen diarios de viaje de otras personas pueden puntuarlos.
+
+
+{|
+!Caso de Uso
+|RES_CU_FO_18_01  (Listar Diarios de Viaje)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# 1) Haber accedido a la web.
+
+
+
+
+|-
+!Condición Final del Éxito
+|Se lista una previsualización de los diaros de viaje.
+|-
+!Condición Final de Fallo
+|No se listan las previsualizaciones de los diarios de viaje.
+
+
+|-
+!Actor Primario
+|
+*Anónimo.
+|-
+!Disparador 
+| El actor escoge la opción de diario de viajes.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor selecciona la opción de Diario de Viajes dentro del menú de navegación.
+# Se listan las previsualizaciones de los diarios de viajes.
+
+
+
+
+
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# No aplica
+|-
+|}
+
+
+
+
+{|
+!Caso de Uso
+|RES_CU_FO_18_02  (Ver un Diario de Viaje)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber accedido a la web.
+# Haber ingresado a la sección de Diario de Viaje.
+
+|-
+!Condición Final del Éxito
+|Se despliega el diario de viaje en toda la página.
+|-
+!Condición Final de Fallo
+|No se despliega el diario de viaje en toda la página.
+|-
+!Actor Primario
+|
+*Anónimo
+|-
+!Disparador 
+| El actor pulsa click encima de las previsualizaciones que aparecen en el listado de Diarios de Viaje.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor escoge una opción del listado de previsualización de Diarios de Viaje.
+# Se despliega el Diario de viaje. (El texto, la calificación, los likes, las fotos, la información del usuario, la fecha de publicación y las fechas de viaje).
+ 
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# No aplica
+|-
+|}
+
+
+
+
+
+
+
+
+{|
+!Caso de Uso
+|RES_CU_FO_18_03  (Filtrar por Fecha)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber ingresado a la web.
+# Haber seleccionado la opción de Diario de Viajes en la barra de navegación.
+
+|-
+!Condición Final del Éxito
+|Se muestra la previsualización de diarios de viaje, filtradas por fecha.
+|-
+!Condición Final de Fallo
+|No se muestra la previsualización de diarios de viaje, filtradas por fecha.
+|-
+!Actor Primario
+|
+*Anónimo.
+|-
+!Disparador 
+|El actor elige la opción de filtrado por fecha.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# Se despliegan previsualizaciones de Diarios de Viaje ordenados por fechas.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# No Aplica
+|}
+
+
+
+
+
+
+
+
+{|
+!Caso de Uso
+|RES_CU_FO_18_04  (Filtrar por Ubicación)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber ingresado a la web.
+# Haber seleccionado la opción de Diario de Viajes en la barra de navegación.
+
+|-
+!Condición Final del Éxito
+|Se muestra la previsualización de diarios de viaje, filtradas por ubicación.
+|-
+!Condición Final de Fallo
+|No se muestra la previsualización de diarios de viaje, filtradas por ubicación.
+|-
+!Actor Primario
+|
+*Anónimo.
+|-
+!Disparador 
+| El actor elige la opción de filtrado por Ubicación.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# Se despliegan previsualizaciones de Diarios de Viaje ordenados por Ubicación.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# No Aplica
+|}
+
+
+
+
+{|
+!Caso de Uso
+|RES_CU_FO_18_05  (Filtrar por Rating)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber ingresado a la web.
+# Haber seleccionado la opción de Diario de Viajes en la barra de navegación.
+
+|-
+!Condición Final del Éxito
+|Se muestra la previsualización de diarios de viaje, filtradas por Rating.
+|-
+!Condición Final de Fallo
+|No se muestra la previsualización de diarios de viaje, filtradas por rating.
+|-
+!Actor Primario
+|
+*Anónimo.
+|-
+!Disparador 
+|El actor elige la opción de filtrado por Ubicación.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# Se despliegan previsualizaciones de Diarios de Viaje ordenados por Ubicación.
+
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# No Aplica
+|}
+
+
+
+{|
+!Caso de Uso
+|RES_CU_FO_18_06  (Dar Dislike)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber ingresado a la web.
+# Haber hecho login como cliente.
+# Haber seleccionado la opción de Diario de Viajes en la barra de navegación.
+
+
+|-
+!Condición Final del Éxito
+|Se marca el botón de dislike y en un label se contabiliza el número de votos
+|-
+!Condición Final de Fallo
+|No se contabiliza el voto, aunque se marque una opción, el label sigue sin aumentar.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|El actor le da clic al botón Dislike
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# Se contabiliza el Dislike.
+
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# No Aplica
+|}
+
+
+
+{|
+!Caso de Uso
+|RES_CU_FO_18_07  (Dar Like)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber ingresado a la web.
+# Haber hecho login como cliente.
+# Haber seleccionado la opción de Diario de Viajes en la barra de navegación.
+
+
+|-
+!Condición Final del Éxito
+|Se marca el botón de like y en un label se contabiliza el número de votos
+|-
+!Condición Final de Fallo
+|No se muestra la previsualización de diarios de viaje, filtradas por rating.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|El actor le da clic al botón Like
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# Se contabiliza el Like.
+
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# No Aplica
+|}
+
+
+
+
+{|
+!Caso de Uso
+|RES_CU_FO_18_08  (Crear Diario de Viaje)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber ingresado a la web.
+# Haber hecho login como cliente.
+# Haber seleccionado la opción de Diario de Viajes en la barra de navegación.
+
+
+|-
+!Condición Final del Éxito
+|Se crea el diario de Viaje
+|-
+!Condición Final de Fallo
+|No se crea el diario de Viaje
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|El actor le da clic al botón de Crear Diario de Viaje
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# Se genera un Diario de Viaje.
+
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# El actor le da clic al botón de cancelar y regresa a la opción anterior. 
+# El sistema encuentra errores, envía un mensaje al actor para que modifique el error y lo envíe nuevamente.
+|}
+
+{|
+!Caso de Uso
+|RES_CU_FO_18_09  (Calificar)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber ingresado a la web.
+# Haber hecho login como cliente.
+# Haber seleccionado la opción de Diario de Viajes en la barra de navegación.
+# Estar en la ventana de creación de Diario de Viaje
+
+
+|-
+!Condición Final del Éxito
+|La calificación se guarda con éxito
+|-
+!Condición Final de Fallo
+|La calificación no se guarda.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|El actor le da clic en alguna de las estrellas que referencian la calificación.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El Actor selecciona la opción de su preferencia.
+# La opción se marca 
+
+
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+3.1 El actor le da clic al botón de cancelar y regresa a la opción anterior. 
+4.1. El sistema encuentra errores, envía un mensaje al actor para que modifique el error y lo envíe nuevamente.
+
+|}
 
 
 

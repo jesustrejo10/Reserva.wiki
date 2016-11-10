@@ -60,15 +60,14 @@ Este módulo está conformado por dos áreas, la primera la del usuario que requ
 
 La otra área que abarca el módulo de  reclamos es la relacionada con la administración de los reclamos generados  por los usuarios y la respuesta que se le da a los mismos por parte de los administradores del sistema
 
-
 •	Gestión de planificación de vacaciones.
 
 Se encarga de realizar la planificación de las actividades a realizar por el viajero en sus vacaciones, mediante sus reservas realizadas seleccionando el destino de su vuelo o crucero. Entre sus funcionalidades se encuentran: agregar un itinerario por día de vacación, así como también modificar un itinerario ya existente, eliminarlo y descargarlo.
 
-
 •	Módulo para la gestión del diario del viaje.
 
 •	Gestión de reserva de automóviles.
+
 Se encarga de realizar la reserva de automóviles durante la visita a la ciudad destino del cliente. Entre sus funcionalidades se encuentra: consultar la disponibilidad de automóviles,cancelar reserva, modificar algún dato de la reserva y consultar la(s) reserva(s) que tenga el cliente.
 
 •	Gestión de reserva de habitación de hotel.

@@ -57,7 +57,10 @@
 ### Módulo de 
 
 ##Modulo 13
-### Módulo de 
+### Módulo para la gestión de roles 
+[ ![Diagrama Secuencia M13] (http://i.imgur.com/zukxgZG.png) ](http://i.imgur.com/zukxgZG.png)
+
+
 
 ##Modulo 14
 ### Módulo de 

@@ -113,7 +113,8 @@
 ### Módulo de 
 
 ##Modulo 6
-### Módulo de 
+### Módulo para la gestión de reserva de automóviles.
+[ ![Diagrama Secuencia M6] (http://i.imgur.com/4rS9o0W.png)
 
 ##Modulo 7
 ### Módulo de 

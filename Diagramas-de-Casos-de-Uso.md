@@ -115,7 +115,8 @@ Ese link es el que copiaran tal cual en donde va el URL q aparece al editar el w
 ### Módulo de 
 
 ##Modulo 9
-### Módulo de 
+### Módulo para la gestión de reserva de cruceros.
+[ ![Diagrama Caso de Uso M9] (http://i.imgur.com/PWqj5D8.png) ](http://i.imgur.com/PWqj5D8.png)
 
 ##Modulo 10
 ### Gestión de revisión (review) de restaurante u hotel

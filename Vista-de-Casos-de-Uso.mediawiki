@@ -4140,9 +4140,9 @@ Este es un módulo  que se basa en la reserva de automóvil durante la visita a 
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-1) El actor selecciona el botón “Reservas” de la pestaña “Automóvil”.
-2) El actor introduce el código de la reserva y le da al botón buscar.
-3) El actor visualiza los datos de la reserva buscada.
+# El actor selecciona el botón “Reservas” de la pestaña “Automóvil”.
+# El actor introduce el código de la reserva y le da al botón buscar.
+# El actor visualiza los datos de la reserva buscada.
 |-
 !colspan="2"|Extensiones
 |-
@@ -4185,12 +4185,12 @@ Este es un módulo  que se basa en la reserva de automóvil durante la visita a 
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-1) El actor selecciona el botón “Reservas” de la pestaña “Automóvil”.
-2) El actor introduce el código de la reserva y le da al botón buscar.
-3) El actor visualiza los datos de la reserva buscada.
-4) El actor procede a modificar cualquiera de los datos de la reserva (lugar de entrega, fecha de entrega, hora de entrega, lugar de devolución, fecha de devolución, hora de devolución, datos del conductor, cambiar accesorio o agregar accesorio).
-5) El actor selecciona el botón “Guardar”.
-6) El sistema guarda los cambios. Se muestra un mensaje de que los datos fueron modificados con éxito.
+# El actor selecciona el botón “Reservas” de la pestaña “Automóvil”.
+# El actor introduce el código de la reserva y le da al botón buscar.
+# El actor visualiza los datos de la reserva buscada.
+# El actor procede a modificar cualquiera de los datos de la reserva (lugar de entrega, fecha de entrega, hora de entrega, lugar de devolución, fecha de devolución, hora de devolución, datos del conductor, cambiar accesorio o agregar accesorio).
+# El actor selecciona el botón “Guardar”.
+# El sistema guarda los cambios. Se muestra un mensaje de que los datos fueron modificados con éxito.
 |-
 !colspan="2"|Extensiones
 |-
@@ -4235,11 +4235,11 @@ Este es un módulo  que se basa en la reserva de automóvil durante la visita a 
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-1) El actor selecciona el botón “Reservas” de la pestaña “Automóvil”.
-2) El actor introduce el código de la reserva y le da al botón buscar.
-3) El actor visualiza los datos de la reserva buscada.
-4) El actor procede a cancelar la reserva seleccionando el botón “Eliminar”.
-5) El sistema elimina la reserva y muestra un mensaje de éxito.
+# El actor selecciona el botón “Reservas” de la pestaña “Automóvil”.
+# El actor introduce el código de la reserva y le da al botón buscar.
+# El actor visualiza los datos de la reserva buscada.
+# El actor procede a cancelar la reserva seleccionando el botón “Eliminar”.
+# El sistema elimina la reserva y muestra un mensaje de éxito.
 
 
 |-

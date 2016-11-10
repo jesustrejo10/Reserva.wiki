@@ -457,9 +457,52 @@ Este módulo se encarga del
 
 
 ==Módulo 6==
-=== Módulo para la ===
-Este módulo se encarga del 
+=== Módulo para la gestión de comidas y bebidas por vuelo ===
+Este módulo se encarga de agregar comidas y bebidas a los distintos vuelos en base al tiempo del mismo.
 
+{|
+!Caso de Uso
+|CU_BO_06_1 (Agregar Plato al vuelo)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# 1. El actor debe haber accedido al sistema como usuario.
+# 2. Debe existir algún vuelo.
+
+|-
+!Condición Final del Éxito
+|Se agregan platos al vuelo.
+|-
+!Condición Final de Fallo
+|No se agregan platos al vuelo.
+|-
+!Actor Primario
+|
+*Administrador.
+*Cargador.
+|-
+!Disparador 
+|Seleccionar la opción “Gestión de comidas” →”Agregar por vuelo”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1.	El actor selecciona un vuelo dentro de la pestaña de Gestión de Comida/Agregar por vuelo.
+#2.	El sistema indica las características especificas del vuelo (hora de salida, hora de llegada, cuantas comidas se tienen que asignar para ese vuelo, cantidad de platos por vuelo por clase).
+#3.	El actor procede a seleccionar cuales son las comidas a asignar.
+#4.	El sistema procede a la verificación total de platos seleccionados y esta concuerde con la cantidad de platos por vuelo por clase.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# 1.1) El usuario presiona el botón cancelar, por ende el caso de uso termina.
+# 4.1) No coinciden la cantidad de platos seleccionados con la cantidad de platos por vuelos por clase.
+
+
+|-
+|}
 
 ==Módulo 7==
 === Módulo para la ===

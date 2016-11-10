@@ -54,11 +54,12 @@ Ese link es el que copiaran tal cual en donde va el URL q aparece al editar el w
 
 
 ##Modulo 6
-### Módulo de gestion de comidas y bebidas por vuelo
+### Módulo de gestión de comidas y bebidas por vuelo
 [ ![Diagrama de Caso de Uso M06] (http://i.imgur.com/inJQfjp.png) ](http://i.imgur.com/inJQfjp.png)
 
 ##Modulo 7
-### Módulo de 
+### Módulo de gestión de extravío de equipaje.
+[ ![Diagrama de Caso de Uso M07]  (http://imgur.com/t0zJDmq) ](http://imgur.com/t0zJDmq)
 
 ##Modulo 8
 ### Módulo de gestión de vehículos por ciudad

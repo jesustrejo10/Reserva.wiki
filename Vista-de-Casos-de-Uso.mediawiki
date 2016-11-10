@@ -342,6 +342,54 @@ Este módulo se encarga de la gestión de boletos en su totalidad.
 |-
 |}
 
+{|
+!Caso de Uso
+|RES_CU_BO_5_3 (Eliminar Boleto)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. El actor debe haber accedido al sistema como usuario.
+#2. El boleto en cuestión debe existir en el sistema previamente.
+|-
+!Condición Final del Éxito
+|Se elimina el boleto del sistema, y se actualiza la disponibilidad de asientos del vuelo(s) involucrado.
+|-
+!Condición Final de Fallo
+|La eliminación del boleto no pudo proceder.
+|-
+!Actor Primario
+|
+*Administrador.
+|-
+!Disparador 
+|Seleccionar el botón de eliminación boleto.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor selecciona “eliminar boleto” dentro de la pestaña de vuelos.
+#2. El sistema indica los parámetros necesarios para la búsqueda del boleto (tanto el nombre y apellido del pasajero, como el código de boleto/reserva.
+#3. El actor procede a ingresar los datos solicitados.
+#4. El sistema procede a la verificación de los datos, y muestra el detalle del boleto incluyendo fechas de partida y de llegada, origen y destino, hora de vuelo, vuelo, entre otros. 
+#5. El actor selecciona que si está seguro de eliminar.
+#6. El sistema verifica posibilidad de un reembolso según las políticas de la aerolínea involucrada, se emite un mensaje con los resultados. 
+#7. El actor visualiza las políticas de reembolso de la aerolínea y el procedimiento a seguir.
+#8. El sistema actualiza la disponibilidad de asientos del vuelo involucrado.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#1.1. El usuario presiona el botón cancelar, por ende el caso de uso termina.
+#3.1. Omisión de un parámetro obligatorio, se despliega un mensaje de error, regresar al paso 3.
+#3.2. El usuario introduce un valor incorrecto, se despliega un mensaje de error, volver al paso 3.
+#4.1. No coinciden los parámetros de búsqueda con algún boleto en la base de datos, se despliega un mensaje de error, el caso de uso termina.
+#5.1. El usuario presiona que no desea eliminar, por ende se culmina el caso de uso.
+#6.1. No se cumplen las políticas de reembolso, por ende solo se actualiza la disponibilidad de asientos dentro del vuelo, y se emite un mensaje.
+|-
+|}
+
 
 ==Módulo 6==
 === Módulo para la ===

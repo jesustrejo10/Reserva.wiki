@@ -102,6 +102,8 @@ Este modulo posee 2 puntos de vista:
 
 •	Gestión de reserva de cruceros.
 
+Se encarga de realizar la gestión de todo lo relacionado a la creación de una reserva de un crucero de su preferencia buscándolo por cruceros o itinerarios propuestos, consultando la disponibilidad de los mismos en una fecha especificada. Luego de la creación de múltiples reservas el usuario podrá consultar sus reservas realizadas junto al estatus de las mismas y si lo requiere podrá modificar y/o eliminar dichas reservas.
+
 •	Gestión de revisión de restaurante u hotel.
 
 El usuario puede opinar y valorar su visita a un restaurant u hotel. Este módulo se encargará de la gestión de dichas revisiones. Una revisión está compuesta por un breve comentario del usuario sobre su experiencia en el sitio, y una puntuación del 1 al 5. Otros usuarios pueden valorar la revisión de un tercero, si les fue útil o no. El usuario autor de una revisión podrá editarla posteriormente o eliminarla.

@@ -4169,6 +4169,15 @@ Este módulo se encarga de los reclamos que se presenten en el portal
      A1. Se despliega un mensaje de advertencia.
      A2. Vuelve a la página de inicio.
 #3-A. El cliente selecciona un reclamo que ya fue procesado.
+     A1. Se despliega un mensaje de error.
+     A2. Vuelve a la página de inicio.
+#6-A. El formulario de modificación cuenta con algún campo en blanco
+     A1.Se despliega un mensaje de cancelación.
+     A2.Vuelve al número 4
+#6-B. El cliente presiona el botón cancelar 
+     A1.Se despliega un mensaje de cancelación.
+     A2.Vuelve a la página de inicio
+
 |-
 |}
 

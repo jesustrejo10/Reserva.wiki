@@ -2490,7 +2490,7 @@ Este módulo se encarga del
 
 ==Módulo 4==
 === Modulo para la gestión de planificación de vacaciones (itinerario)===
-Este módulo se encarga de la planificación de vacaciones..........
+Este módulo se encarga de la planificación de vacaciones.
 {|
 !Caso de Uso
 |RES_CU_17_1 (Agregar Itinerario)
@@ -2509,7 +2509,7 @@ Este módulo se encarga de la planificación de vacaciones..........
 |-
 !Actor Primario
 |
-*Cliente.
+Cliente.
 |-
 !Disparador 
 |El Usuario selecciona “Guardar”.
@@ -2524,7 +2524,8 @@ Este módulo se encarga de la planificación de vacaciones..........
 #5 El Usuario selecciona la fecha que se encuentra en el rango de su reserva.
 #6 El sistema consulta si ya existe un itinerario.
 #7 El Usuario redacta la actividad que realizará en la fecha seleccionada.
-#8 El Usuario selecciona “Guardar”.|-
+#8 El Usuario selecciona “Guardar”.
+|-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|

@@ -240,8 +240,8 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 |:-----------------:|:-----------------------:|:-----------------:|
 | RES_RF_FO_10_1 | El sistema deberá crear una revisión | Alta | 
 | RES_RF_FO_10_2 | El sistema deberá eliminar una revisión | Alta | 
-| RES_RF_FO_10_1 | El sistema deberá consultar una revisión | Alta | 
-| RES_RF_FO_10_1 | El sistema deberá permitir calificar las revisiones de otros usuarios | Alta | 
+| RES_RF_FO_10_3 | El sistema deberá consultar una revisión | Alta | 
+| RES_RF_FO_10_4 | El sistema deberá permitir calificar las revisiones de otros usuarios | Alta | 
 
 
 **#REVISEN ESTO!!!!**

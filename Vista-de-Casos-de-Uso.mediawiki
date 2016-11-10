@@ -51,7 +51,7 @@ Este módulo se encarga del
 Este módulo se encarga del registro, edición y consulta de aviones con sus características. 
 {|
 !Caso de Uso
-|RES_CU_BO_2_1 (Agregar avión)
+|CU_BO_2_1 (Agregar avión)
 |-
 !colspan="2"|Precondiciones
 |-
@@ -86,11 +86,55 @@ Este módulo se encarga del registro, edición y consulta de aviones con sus car
 |-
 |colspan="2"|
  #1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
- #2. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique 
-     el error y lo envíe nuevamente.
-
+#2. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique el error y lo envíe nuevamente.
+#3. El actor corrige errores y reenvía el formulario.
 |-
 |}
+{|
+!Caso de Uso
+|CU_B0_4_2 (Editar avión).
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Conexión de Red.
+#2. Debe existir el avión a editar.
+#3. El usuario tiene que estar registrado en el sistema como administrador o cargador.
+
+|-
+!Condición Final del Éxito
+|Información del avión modificada y guardada en la base de datos correctamente.
+|-
+!Condición Final de Fallo
+|Que no se modifique el avión. 
+|-
+!Actor Primario
+|
+*Administrador
+*Operador
+|-
+!Disparador 
+|Seleccionar la opción “Gestión de Avión” →”Editar avión”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor ingresa al sistema
+#2. El actor cliquea en la opción avión.
+#3. El actor selecciona editar avión 
+#4. El sistema muestra el formulario con los datos del avión para su edición.
+#5.  El actor llena los datos del formulario y le da clic al botón continuar. 
+#6. El sistema verifica la información del formulario, edita el avión y envía un mensaje de éxito al actor.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+#2. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique el error y lo envíe nuevamente.
+#3. El actor corrige errores y reenvía el formulario.
+|-
+|}
+
 
 ==Módulo 3==
 === Módulo para la ===

@@ -4055,7 +4055,8 @@ Este módulo se encarga de los reclamos que se presenten en el portal
 #1. El usuario tiene que haber iniciado sesión
 |-
 !Condición Final del Éxito
-| Reclamo creado. Se guarda en la base de datos y en el listado de reclamos que el usuario haya creado |-
+| Reclamo creado. Se guarda en la base de datos y en el listado de reclamos que el usuario haya creado 
+|-
 !Condición Final de Fallo
 | No se pudo crear el reclamo
 |-

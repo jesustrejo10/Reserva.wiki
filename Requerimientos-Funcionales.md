@@ -41,17 +41,11 @@ El formato para identificar los casos de usos  es el siguiente: **CU_(FO-BO)_NM_
 **NCU:** Número Caso de Uso
 
 
-## Requerimientos Funcionales
+# Requerimientos Funcionales
 
 A continuación se describen los requerimientos Funcionales, divididos por Módulos.
 
 ### BackOffice 
-
-
-|  Identificador    |      Requerimiento      |     Prioridad     |
-|:-----------------:|:-----------------------:|:-----------------:|
-| RES_RF_(FO-BO)_NM_NR | **BASE**........ | Alta - Media - Baja | 
-| RES_RF_BO_100_00 | **EJEMPLO** El sistema deberá permitir el inicio de Sesión | Alta |
 
 ####Módulo 1 Módulo de ingreso, seguridad y landing page. 
 
@@ -195,7 +189,7 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_BO_14_11 | El sistema deberá permitir eliminar itinerarios| Alta | 
 | RES_RF_BO_14_12 | El sistema deberá permitir consultar itinerarios| Alta | 
 
-####Módulo 16(REVISEN ESTE)
+**#Módulo 16(REVISEN ESTE)**
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
@@ -209,13 +203,6 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 
 
 ### FrontOffice
-
-|  Identificador    |      Requerimiento      |     Prioridad     |
-|:-----------------:|:-----------------------:|:-----------------:|
-| RES_RF_(FO-BO)_NM_NR | **BASE**........ | Alta - Media - Baja | 
-| RES_RF_FO_100_00 | **EJEMPLO** El sistema deberá permitir el inicio de Sesión | Alta |
-
-
 
 ####Módulo 4
 
@@ -250,7 +237,7 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 
 
 
-####REVISEN ESTO!!!!
+**#REVISEN ESTO!!!!**
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|

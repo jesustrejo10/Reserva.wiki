@@ -31,9 +31,8 @@
 | 9 |Módulo de |  |   |
 | 9 |Módulo de |  |   |
 | 9 |Módulo de |  |   |
-| 10 |Módulo de |  |  | 
-| 10 |Módulo de |  |  | 
-| 10 |Módulo de |  |  | 
+| 10 |Módulo para la gestión de restaurantes por ciudad | Giancarlos Pepino | 10 | 
+| 10 |Módulo para la gestión de restaurantes por ciudad | Simón Peraza | 10 |  
 | 11 | Módulo para la gestión de ofertas y paquetes | Carlos Machin | 11 | 
 | 11 | Módulo para la gestión de ofertas y paquetes | Carlos Arciniegas | 11 | 
 | 11 | Módulo para la gestión de ofertas y paquetes | Carolina Ustariz | 11 |  

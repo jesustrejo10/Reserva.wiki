@@ -34,9 +34,9 @@
 | 10 |Módulo de |  |  | 
 | 10 |Módulo de |  |  | 
 | 10 |Módulo de |  |  | 
-| 11 | Módulo de gestión de ofertas y paquetes | Carlos Machin | 11 | 
-| 11 | Módulo de gestión de ofertas y paquetes | Carlos Arciniegas | 11 | 
-| 11 | Módulo de gestión de ofertas y paquetes | Carolina Ustariz | 11 |  
+| 11 | Módulo para la gestión de ofertas y paquetes | Carlos Machin | 11 | 
+| 11 | Módulo para la gestión de ofertas y paquetes | Carlos Arciniegas | 11 | 
+| 11 | Módulo para la gestión de ofertas y paquetes | Carolina Ustariz | 11 |  
 | 12 |Módulo de |  |  | 
 | 12 |Módulo de |  |  | 
 | 12 |Módulo de |  |  | 

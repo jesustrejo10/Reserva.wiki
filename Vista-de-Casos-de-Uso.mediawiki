@@ -202,37 +202,44 @@ Este módulo se encarga del registro de vuelos con sus respectivas escalas y con
 
 {|
 !Caso de Uso
-|RES_CU_BO_100_1 (Inicio de sesión)
+|CU_B0_4_4 (Consultar Vuelo).
 |-
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
 #1. Conexión de Red.
+#2. El usuario tiene que estar registrado en el sistema como administrador y tener que haber ingresado al mismo.
+#3. Debe existir algún vuelo.
+
 |-
 !Condición Final del Éxito
-|Ingreso del Usuario al Sistema.
+|Despliegue de la interfaz en donde se muestra toda la información general del vuelo.
 |-
 !Condición Final de Fallo
-|Que el usuario no logre ingresar al sistema.
+|No exista ningún vuelo.
 |-
 !Actor Primario
 |
-*Usuario.
+*Administrador.
+*Cargador.
+*Operador.
 |-
 !Disparador 
-|Introduce su “Usuario” y “Contraseña” y luego selecciona la opción “Aceptar”.
+|Seleccionar la opción “Gestión de Vuelos” →”Consultar Vuelo”.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#1. El usuario introduce su Usuario y Contraseña y luego selecciona la opción Aceptar.
-#2. El sistema despliega el Dashboard inicial desde donde se accede a los distintos módulos. El CU termina.
+#1. El administrador o el usuario selecciona la opción “Gestión de Vuelos” →”Consultar Vuelo” →”Seleccionar Vuelo”.
+#2. El sistema despliega una interfaz en donde se muestra toda la información pertinente al vuelo seleccionado. El caso de uso termina.
+
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-1-A. El Usuario o el Password introducido es incorrecto.
-1-A. El sistema muestra un mensaje informativo “Usuario o Contraseña Incorrecta”. El CU termina.
+#2-A. El vuelo no se encuentra en la lista de vuelos.
+#2-A1. Vuelve al paso 1. El caso de uso termina
+
 
 |-
 |}

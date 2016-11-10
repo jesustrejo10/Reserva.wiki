@@ -16,9 +16,9 @@
 | 4 |Módulo de |  |   |
 | 4 |Módulo de |  |   |
 | 4 |Módulo de |  |   |
-| 5 |Módulo de |  |   |
-| 5 |Módulo de |  |   |
-| 5 |Módulo de |  |   |
+| 5 |Módulo venta de boletos y ejecución del check-in. | Luis García | 5 |
+| 5 |Módulo venta de boletos y ejecución del check-in. | Daniel Rendón | 5 |
+| 5 |Módulo venta de boletos y ejecución del check-in. | Andrea Soto | 5 |
 | 6 |Módulo de |  |   |
 | 6 |Módulo de |  |   |
 | 6 |Módulo de |  |   |

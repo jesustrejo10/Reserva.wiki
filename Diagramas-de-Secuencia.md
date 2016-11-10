@@ -27,7 +27,9 @@
 ### Módulo de 
 
 ##Modulo 7
-### Módulo de 
+### Módulo de gestión de extravío de equipaje.
+
+[ ![Diagrama Caso de Uso M07] (http://i.imgur.com/33HQUut.png) ](http://i.imgur.com/33HQUut.png)
 
 ##Modulo 8
 ### Módulo de 

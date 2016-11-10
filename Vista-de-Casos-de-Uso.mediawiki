@@ -47,7 +47,7 @@ Este módulo se encarga del
 
 
 ==Módulo 2==
-=== Módulo para la ===
+=== Módulo para la Gestión de aviones y sus caracaterísticas===
 Este módulo se encarga del 
 
 

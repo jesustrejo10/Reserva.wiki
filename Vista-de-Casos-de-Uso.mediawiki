@@ -58,9 +58,45 @@ Este módulo se encarga del
 
 
 ==Módulo 4==
-=== Módulo para la ===
-Este módulo se encarga del 
+=== Módulo para la gestión de vuelos ===
+Este módulo se encarga del registro de vuelos con sus respectivas escalas y con sus características generales.
 
+{|
+!Caso de Uso
+|CU_B0_4_1 (Agregar Vuelo)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Conexión de Red.
+|-
+!Condición Final del Éxito
+|Ingreso del Usuario al Sistema.
+|-
+!Condición Final de Fallo
+|Que el usuario no logre ingresar al sistema.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|Introduce su “Usuario” y “Contraseña” y luego selecciona la opción “Aceptar”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El usuario introduce su Usuario y Contraseña y luego selecciona la opción Aceptar.
+#2. El sistema despliega el Dashboard inicial desde donde se accede a los distintos módulos. El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1-A. El Usuario o el Password introducido es incorrecto.
+1-A. El sistema muestra un mensaje informativo “Usuario o Contraseña Incorrecta”. El CU termina.
+
+|-
+|}
 
 ==Módulo 5==
 === Módulo para la ===

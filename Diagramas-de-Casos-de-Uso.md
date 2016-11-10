@@ -85,8 +85,8 @@ Ese link es el que copiaran tal cual en donde va el URL q aparece al editar el w
 [ ![Diagrama de Caso de Uso M13] (http://i.imgur.com/X7TSv4j.png) ](http://i.imgur.com/X7TSv4j.png)
 
 ##Modulo 14
-### Módulo de 
-
+### Módulo de Gestión de Crucero
+[ ![Diagrama de Caso de Uso M14] (http://i.imgur.com/FOoxMPK.png) ](http://i.imgur.com/FOoxMPK.png)
 
 
 #FrontOffice

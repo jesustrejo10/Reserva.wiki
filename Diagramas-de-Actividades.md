@@ -72,7 +72,10 @@
 ### Módulo de 
 
 ##Modulo 3
-### Módulo de 
+### Módulo de Gestión de Reclamos
+[ ![Diagrama Actividades M3] (http://i.imgur.com/fkyHlVi.png)
+
+[ ![Diagrama Actividades M3] (http://i.imgur.com/aHxosg5.png)
 
 ##Modulo 4
 ### Módulo para la gestión de planificación de vacaciones (itinerario)

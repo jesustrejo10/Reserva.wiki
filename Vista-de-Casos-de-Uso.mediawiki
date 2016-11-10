@@ -50,8 +50,6 @@ Este módulo se encarga del
 === Módulo para la  Gestión de aviones y sus características ===
 Este módulo se encarga del registro, edición y consulta de aviones con sus características. 
 
-
-
 ==Módulo 3==
 === Módulo para la ===
 Este módulo se encarga del 

@@ -1,0 +1,108 @@
+A continuación se muestran los diagramas de Casos de Uso 
+
+#BackOffice
+
+##PASOS A SEGUIR PARA AGREGAR IMAGENES
+
+
+luego de registrarse en  http://imgur.com  , le dan click en Images
+
+[ ![Ejemplo1] (http://i.imgur.com/3rRREll.png) ](http://i.imgur.com/3rRREll.png)
+
+
+luego le dan click en ADD images
+
+
+[ ![Ejemplo2] (http://i.imgur.com/rKYUf1v.png) ](http://i.imgur.com/rKYUf1v.png)
+
+
+Luego arrastran la imagen a la ventana q les aparece
+
+
+[ ![Ejemplo3] (http://i.imgur.com/1NhyRve.png) ](http://i.imgur.com/1NhyRve.png)
+
+
+Esperan q carguen y le dan click en la imagen y seleccionan el link en la opcion señalada
+
+[ ![Ejemplo4] (http://i.imgur.com/8LykW18.png) ](http://i.imgur.com/8LykW18.png)
+
+Ese link es el que copiaran tal cual en donde va el URL q aparece al editar el wiki...(Cualquier cosa vean el Módulo 10 de FO)
+
+##Modulo 1
+### Módulo de 
+
+##Modulo 2
+### Módulo de 
+
+##Modulo 3
+### Módulo de 
+
+##Modulo 4
+### Módulo de 
+
+##Modulo 5
+### Módulo de 
+
+##Modulo 6
+### Módulo de 
+
+##Modulo 7
+### Módulo de 
+
+##Modulo 8
+### Módulo de 
+
+##Modulo 9
+### Módulo de 
+
+##Modulo 10
+### Módulo de 
+
+##Modulo 11
+### Módulo de 
+
+##Modulo 12
+### Módulo de 
+
+##Modulo 13
+### Módulo de 
+
+##Modulo 14
+### Módulo de 
+
+
+
+#FrontOffice
+
+
+##Modulo 1
+### Módulo de 
+
+##Modulo 2
+### Módulo de 
+
+##Modulo 3
+### Módulo de 
+
+##Modulo 4
+### Módulo de 
+
+##Modulo 5
+### Módulo de 
+
+##Modulo 6
+### Módulo de 
+
+##Modulo 7
+### Módulo de 
+
+##Modulo 8
+### Módulo de 
+
+##Modulo 9
+### Módulo de 
+
+##Modulo 10
+### Gestión de revisión (review) de restaurante u hotel
+[ ![Diagrama Caso de Uso M10] (http://i.imgur.com/7P2Pl6g.png) ](http://i.imgur.com/7P2Pl6g.png)
+

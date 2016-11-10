@@ -33,6 +33,7 @@
 [funciones]:https://github.com/jesustrejo10/Reserva/wiki/Descripci%C3%B3n-General#funciones-del-producto
 [caracteristicas]:https://github.com/jesustrejo10/Reserva/wiki/Descripci%C3%B3n-General#caracter%C3%ADsticas-del-usuario
 [restricciones]:https://github.com/jesustrejo10/Reserva/wiki/Descripci%C3%B3n-General#restricciones
+[asunciones]:https://github.com/jesustrejo10/Reserva/wiki/Descripci%C3%B3n-General#suposiciones-y-dependencias
 
 
 [requerimientos]:https://github.com/jesustrejo10/Reserva/wiki/Requerimientos-Funcionales

@@ -263,5 +263,3 @@
 [diagramaclasemodulo10F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-10-1
 
 
-
-[diagramasecuenciadas]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia

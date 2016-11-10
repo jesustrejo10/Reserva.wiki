@@ -58,6 +58,8 @@ Este módulo se encarga de crear, actualizar, eliminar y consultar (CRUD), tanto
 
 •	Registro de usuario, autentificación y recuperación de clave.
 
+Este módulo se encargará de controlar el registro de los usuarios, así como de permitirles ingresar al portal con una sesión propia. Además podrá recuperar su contraseña, introduciendo su correo electrónico o respondiendo a su pregunta secreta. 
+
 •	Modulo para la búsqueda y compra de boletos.
 
 •	Modulo de gestión de reclamos.

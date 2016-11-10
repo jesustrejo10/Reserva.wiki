@@ -4081,18 +4081,18 @@ Este es un módulo  que se basa en la reserva de automóvil durante la visita a 
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-1) El actor selecciona el botón “ Buscar Auto” dentro de la pestaña de Automóvil.
-2) El sistema indica los parámetros necesarios para la búsqueda de automoviles (lugar de entrega del auto, fecha de entrega del auto, hora de entrega del auto,lugar de devolución del auto, fecha de devolución del auto, hora de devolución del auto).
-3) El actor procede a ingresar los datos solicitados para la reserva.
-4) El sistema procede a la verificación de los datos ingresados, y muestra el detalle de todos los autos disponibles y los accesorios disponibles para los automóviles.
-5) El actor selecciona el automóvil deseado.
-6) El actor selecciona el (los) accesorio(s) deseado(s).
-7) El sistema retorna un mensaje con el detalle de la reserva y el costo.
-8) El actor selecciona el botón “reservar”.
-9) El sistema provee un formulario a llenar con los datos del conductor.
-10)El sistema provee la plataforma para realizar el pago de la reserva.
-11) El actor selecciona el botón “Reservar”.
-12) El sistema guarda la reserva. 
+# El actor selecciona el botón “ Buscar Auto” dentro de la pestaña de Automóvil.
+# El sistema indica los parámetros necesarios para la búsqueda de automoviles (lugar de entrega del auto, fecha de entrega del auto, hora de entrega del auto,lugar de devolución del auto, fecha de devolución del auto, hora de devolución del auto).
+# El actor procede a ingresar los datos solicitados para la reserva.
+# El sistema procede a la verificación de los datos ingresados, y muestra el detalle de todos los autos disponibles y los accesorios disponibles para los automóviles.
+# El actor selecciona el automóvil deseado.
+# El actor selecciona el (los) accesorio(s) deseado(s).
+# El sistema retorna un mensaje con el detalle de la reserva y el costo.
+# El actor selecciona el botón “reservar”.
+# El sistema provee un formulario a llenar con los datos del conductor.
+# El sistema provee la plataforma para realizar el pago de la reserva.
+# El actor selecciona el botón “Reservar”.
+# El sistema guarda la reserva. 
 |-
 !colspan="2"|Extensiones
 |-

@@ -36,6 +36,8 @@ El presente módulo se encarga del manejo de la venta de boletos aéreos. Su fun
 
 •	Gestión de comida y bebida del vuelo.
 
+El presente módulo se encarga del manejo de las comidas y bebidas que se deben asignar por vuelo en base al tiempo del mismo, ya que dependiendo de cuál sea la duración de éste se determinará la cantidad exacta de platos y de bebidas que corresponden a ese vuelo, se tendrá que validar que exista dicho vuelo; además de agregar platos y bebidas nuevas a la base de datos y, cuando algún plato o bebida no esté disponible se deberá modificar su estatuas de habilitaron a inhabilitado y viceversa, además de consultar cuales son los vuelos que tienen asignados ya sus comidas y los que no tienen asignado todavía.
+
 •	Gestión de extravío de equipaje.
 
 En dicho módulo se podrán manejar distintas acciones tales como: crear, modificar, consultar y eliminar. Para la creación de un extravío, se usará un método para extraer los datos, llenados por el cliente previamente, a continuación, los datos serán insertados en una tabla. En relación a la consulta, bastará con seleccionar el reclamo deseado desde la tabla, para observarlo. En cuanto a la modificación de un extravío, los mismos se podrán seleccionar desde la tabla antes mencionada, y ser modificados, campo a campo como por ejemplo el estatus del extravío. Y para la eliminación, únicamente habrá que seleccionar el reclamo, y presionar en el botón indicado, para eliminar. El actor involucrado en ésta tarea será el Operador.

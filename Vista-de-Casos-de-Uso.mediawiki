@@ -347,7 +347,6 @@ Este módulo se encarga del registro, edición y consulta de aviones con sus car
 #2. El sistema encuentra errores, envía un mensaje al actor para que modifique el error y lo envíe nuevamente.
 |-
 |}
-
 {|
 !Caso de Uso
 |CU_B0_2_8 (Consultar fallo).
@@ -388,8 +387,52 @@ Este módulo se encarga del registro, edición y consulta de aviones con sus car
 |colspan="2"|
 #1. El actor le da clic al botón de cancelar y regresa a la opción anterior. 
 #2. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique el error y lo envíe nuevamente.
-#3. El actor corrige errores y reenvía los datos.|-
+#3. El actor corrige errores y reenvía los datos.
+|-
 |}
+
+
+{|
+!Caso de Uso
+|CU_B0_2_9 (Consultar características).
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Conexión de Red.
+#2. El usuario tiene que estar registrado en el sistema como administrador u operador.
+
+|-
+!Condición Final del Éxito
+|Consultar las características con éxito
+|-
+!Condición Final de Fallo
+|Que no se pueda consultar las características del avión. 
+|-
+!Actor Primario
+|
+*Administrador
+*Operador
+|-
+!Disparador 
+|Seleccionar la opción “Gestión de Avión” → ”Consultar características”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor ingresa al sistema
+#2. El actor cliquea en la opción avión.
+#3. El actor selecciona consultar características
+#4. El sistema muestra las características.
+ |-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#1. El actor le da clic al botón de cancelar y regresa a la opción anterior. 
+#2. El sistema encuentra errores, envía un mensaje al actor para que modifique el error y lo envíe nuevamente.
+|-
+|}
+
 
 ==Módulo 3==
 === Módulo para la ===

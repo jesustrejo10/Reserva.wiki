@@ -5081,9 +5081,9 @@ Este módulo se encarga de realizar la reserva de una habitación de hotel. Sus 
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-1.1. El actor le da clic al botón de cancelar y regresa a la vista anterior.
-1.2. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique el error y lo envíe nuevamente.
-1.3. El actor corrige errores y reenvía el formulario.
+#1.1. El actor le da clic al botón de cancelar y regresa a la vista anterior.
+#1.2. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique el error y lo envíe nuevamente.
+#1.3. El actor corrige errores y reenvía el formulario.
 |-
 |}
 

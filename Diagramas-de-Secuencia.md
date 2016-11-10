@@ -141,5 +141,5 @@
 
 ##Modulo 10
 ### Gestión de revisión (review) de restaurante u hotel
-[ ![Diagrama Secuencia M9] (http://i.imgur.com/0GBqqli.png)
+ ![Diagrama Secuencia M9] (http://i.imgur.com/0GBqqli.png)
 

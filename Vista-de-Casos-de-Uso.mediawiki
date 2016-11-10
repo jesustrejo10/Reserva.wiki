@@ -4892,7 +4892,8 @@ Cliente.
 #1 El Usuario selecciona si desea Itinerario.
 #2 El Sistema verifica las reservas que posee el Usuario.
 #3 El Usuario selecciona el destino de las reservas que dispone.
-#4 El Usuario selecciona “Descargar”|-
+#4 El Usuario selecciona “Descargar”
+|-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|

@@ -4111,7 +4111,7 @@ Este módulo se encarga de los reclamos que se presenten en el portal
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-# El Cliente selecciona la opción Gestión de Reclamos → Consultar Reclamo
+# El Cliente selecciona la opción Gestión de Reclamos -> Consultar Reclamo
 # El sistema despliega la interfaz de Consultar Reclamo.
 # El Cliente selecciona el reclamo a consultar.
 # El sistema despliega la interfaz de Status del reclamo que contiene datos del reclamo y estado actual del mismo.

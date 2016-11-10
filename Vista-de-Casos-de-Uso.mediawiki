@@ -625,7 +625,7 @@ Este módulo se encarga del registro, edición y consulta de aviones con sus car
 
 ==Módulo 3==
 === Módulo para la ===
-Este módulo se encarga del 
+Este módulo se encarga de la gestión de rutas, agregar, consultar, modificar, activar y desactivar rutas comerciales, tanto marítimas como aéreas.
 
 
 ==Módulo 4==

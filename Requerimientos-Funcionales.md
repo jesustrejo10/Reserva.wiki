@@ -142,6 +142,13 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_FO_09_03 | El sistema deberá modificar una reserva de cruceros | Alta |
 | RES_RF_FO_09_04 | El sistema deberá eliminar una reserva de cruceros | Alta |
 | RES_RF_FO_09_05 | El sistema deberá permitir consultar la disponibilidad actual existente de cruceros e itinerarios para el servicio de reservas | Alta |
+| RES_RF_FO_14_01 | El sistema deberá registrar la información básica necesaria para la creación de las cuentas de usuarios, cargadores y probadores. | Alta |
+| RES_RF_FO_14_02 | El usuario deberá de confirmar la creación de su cuenta a través de un link generado por el sistema. | Alta |
+| RES_RF_FO_14_03 | El sistema deberá brindar el método de autenticación por contraseña. | Alta |
+| RES_RF_FO_14_04 | El sistema deberá predefinir un formato para la creación de contraseñas de 128 bits. | Alta |
+| RES_RF_FO_14_05 | El sistema deberá proporcionar un método de validación de usuarios contra bots. | Alta |
+| RES_RF_FO_14_06 | El sistema deberá suministrar un método de recuperación de contraseña predefinido, basado en recuperación de contraseña vía email. | Alta |
+| RES_RF_FO_14_07 | El sistema deberá permitir un método alterno de recuperación de contraseñas, basado en preguntas de seguridad. | Alta |
 | RES_RF_FO_16_01 | El sistema deberá permitir la creación de un reclamo | Alta |
 | RES_RF_FO_16_02 | El sistema deberá permitir el registro de todos los datos del usuario en el reclamo tales como : Datos Personales, Tipo de reclamo y Descripción de la situación | Alta |
 | RES_RF_FO_16_03 | El sistema deberá generar un numero identificador del reclamo | Alta |

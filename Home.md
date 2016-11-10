@@ -60,9 +60,8 @@
 | 4 |Módulo para la gestión de planificación de vacaciones (itinerario) | David Lopez | 17 |
 | 4 |Módulo para la gestión de planificación de vacaciones (itinerario) | Venecia Castillo | 17 |
 | 4 |Módulo para la gestión de planificación de vacaciones (itinerario) | Jorge Socas Bischoff | 17 |
-| 5 |Módulo de |  |   |
-| 5 |Módulo de |  |   |
-| 5 |Módulo de |  |   |
+| 5 |Módulo para la gestión del Diario de Viaje | Gustavo Lara  | 18  |
+| 5 |Módulo para la gestión del Diario de Viaje | Carlos Velasco | 18  |
 | 6 |Módulo para la gestión de reserva de automóviles | Ana Gabriela Durán | 19  |
 | 6 |Módulo para la gestión de reserva de automóviles | Gabriela Gonzalez |  19 |
 | 6 |Módulo para la gestión de reserva de automóviles | Dumar Figueroa  | 19  |

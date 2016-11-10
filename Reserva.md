@@ -18,6 +18,27 @@ El proyecto tendrá como nombre “Reserva”. Este software tiene como tiene co
 ###Definiciones, Acrónimos y Abreviaciones
 =====
 
+ERS: Especificación de Requisitos de Software.
+
+Administrador: El administrador es un empleado de Reserva y tiene un rol de administrador del sistema
+
+Operador: Es un usuario y/o empleado de Reserva y tiene acceso al sistema 
+
+Cargador: Es un usuario y/o empleado de Reserva y tiene acceso al sistema
+
+Cliente: El cliente es un usuario que tiene acceso a la página web mediante su login.
+
+Anónimo: Es un usuario cualquiera en la página web
+
+Caso de uso: Es una descripción de los pasos o las actividades que deberán realizarse para llevar a cabo algún proceso.
+
+Requerimiento Funcional: Describen la interacción entre el sistema y su ambiente independientemente de su implementación.
+
+Requerimiento no Funcional: Describen aspectos del sistema que son visibles por el usuario que no incluyen una relación directa con el comportamiento funcional del sistema. Los requerimientos no funcionales incluyen restricciones como el tiempo de respuesta (desempeño), la precisión, recursos consumidos, seguridad, etc.
+
+BD (Base de Datos): Es un conjunto de datos relacionados entre sí y almacenados sistemáticamente para su posterior uso.
+Gestión o Gestionar: En este sistema específico se refiere a las operaciones CRUD es decir Agregar, Consultar, Modificar, Eliminar y dependiendo del caso Activar e Inactivar.
+
 
 ###Referencias
 ===

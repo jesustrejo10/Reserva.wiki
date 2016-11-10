@@ -33,7 +33,8 @@
 [ ![Diagrama Caso de Uso M07] (http://i.imgur.com/33HQUut.png) ](http://i.imgur.com/33HQUut.png)
 
 ##Modulo 8
-### Módulo de 
+### Módulo de gestión de vehículos por ciudad 
+(http://i.imgur.com/uzlrvsS.png) ](http://i.imgur.com/uzlrvsS.png)
 
 ##Modulo 9
 ### Módulo de 

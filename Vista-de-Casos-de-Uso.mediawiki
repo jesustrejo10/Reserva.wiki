@@ -50,8 +50,6 @@ Este módulo se encarga del
 === Módulo para la Gestión de aviones y sus características===
 Este módulo se encarga del 
 
-=== Módulo para la Gestión de login ===
-Este módulo se encarga del inicio de sesión..........
 {|
 !Caso de Uso
 |RES_CU_BO_100_1 (Inicio de sesión)

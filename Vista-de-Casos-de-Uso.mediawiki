@@ -2853,9 +2853,9 @@ Este es un módulo  que se basa en comentarios, calificaciones, opiniones, fotos
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
-#1 Haber accedido al sistema como usuario.
-#2 Haber creado una reserva en el Hotel que se desea reseñar.
-#3 Haber confirmado una reserva en el Hotel que se desea reseñar.
+# Haber accedido al sistema como usuario.
+# Haber creado una reserva en el Hotel que se desea reseñar.
+# Haber confirmado una reserva en el Hotel que se desea reseñar.
 
 |-
 !Condición Final del Éxito

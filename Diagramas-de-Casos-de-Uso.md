@@ -38,7 +38,8 @@ Ese link es el que copiaran tal cual en donde va el URL q aparece al editar el w
 ### Módulo de 
 
 ##Modulo 4
-### Módulo de 
+### Módulo de Gestion de vuelos
+[ ![Diagrama Caso de Uso M04] (http://i.imgur.com/281tSPN.png) ](http://i.imgur.com/281tSPN.png)
 
 ##Modulo 5
 ### Módulo de 

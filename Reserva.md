@@ -20,7 +20,7 @@ El proyecto tendrá como nombre “Reserva”. Este software tiene como tiene co
 
 * **ERS**: Especificación de Requisitos de Software.
 
-* **BD**: Es un conjunto de datos relacionados entre sí y almacenados sistemáticamente para su posterior uso.
+* **BD**: Base de datos. Es un conjunto de datos relacionados entre sí y almacenados sistemáticamente para su posterior uso.
 
 * **Administrador**: El administrador es un empleado de Reserva y tiene un rol de administrador del sistema
 

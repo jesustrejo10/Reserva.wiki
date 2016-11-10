@@ -2490,7 +2490,7 @@ Este módulo se encarga del
 
 ==Módulo 4==
 === Modulo para la gestión de planificación de vacaciones (itinerario)===
-Este módulo se encarga de la planificación de vacaciones.
+Este módulo se encarga de la planificación de vacaciones..........
 {|
 !Caso de Uso
 |RES_CU_17_1 (Agregar Itinerario)
@@ -2509,7 +2509,7 @@ Este módulo se encarga de la planificación de vacaciones.
 |-
 !Actor Primario
 |
-Cliente.
+*Cliente.
 |-
 !Disparador 
 |El Usuario selecciona “Guardar”.
@@ -2524,8 +2524,7 @@ Cliente.
 #5 El Usuario selecciona la fecha que se encuentra en el rango de su reserva.
 #6 El sistema consulta si ya existe un itinerario.
 #7 El Usuario redacta la actividad que realizará en la fecha seleccionada.
-#8 El Usuario selecciona “Guardar”.
-|-
+#8 El Usuario selecciona “Guardar”.|-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
@@ -2568,10 +2567,11 @@ Este módulo se encarga de crear, consultar, modificar y eliminar las reservas d
 |-
 |colspan="2"|
 # Haber seleccionado un crucero para la reservación.
-# Haber completado los datos obligatorios para la reserva (cantidad de personas, la edad de las personas, la categoría que desee, el precio, sus datos personales, el camarote que desee, el tipo de cama, la forma de pago)
+# Haber completado los datos obligatorios para la reserva (cantidad de personas, la edad de las personas, la categoría que desee, el precio, sus datos personales, el camarote que desee, el tipo de cama, la forma de pago).
 |-
 !Condición Final del Éxito
-| La reserva se ha creado con éxito.|-
+| La reserva se ha creado con éxito.
+|-
 !Condición Final de Fallo
 | La reserva no se pudo crear con éxito.
 |-
@@ -2589,14 +2589,16 @@ Este módulo se encarga de crear, consultar, modificar y eliminar las reservas d
 # El actor selecciona el crucero que desea.
 # El actor llena los datos del formulario para reservar el crucero.
 # El sistema valida los datos suministrados y consulta la disponibilidad del crucero.
-# Se realiza la reserva y se notifica al actor con un mensaje de éxito.|-
+# Se realiza la reserva y se notifica al actor con un mensaje de éxito.
+|-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-# 1.1. El sistema consigue un error en la validación de los datos.
-# 1.2. El actor modifica los datos y reenvía el formulario.
+# El sistema consigue un error en la validación de los datos.
+# El actor modifica los datos y reenvía el formulario.
 |-
 |}
+
 
 {|
 !Caso de Uso

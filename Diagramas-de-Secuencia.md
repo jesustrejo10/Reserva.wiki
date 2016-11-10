@@ -123,7 +123,8 @@
 [ ![Diagrama Secuencia M6] (http://i.imgur.com/4rS9o0W.png)
 
 ##Modulo 7
-### Módulo de 
+### Módulo para la gestión de reserva de habitación de hotel.
+[ ![Diagrama Secuencia M7] (http://i.imgur.com/QpmG3k1.png)
 
 ##Modulo 8
 ### Módulo de 

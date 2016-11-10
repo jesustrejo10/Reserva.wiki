@@ -99,6 +99,11 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_BO_05_04 | El sistema será capaz de aprobar la modificación de los datos de un boleto. |Media|
 | RES_RF_BO_05_05 | El sistema deberá procesar el check-in de los pasajeros y validar el equipaje.  |Alta|
 
+####Módulo 6
+
+|  Identificador    |      Requerimiento      |     Prioridad     |
+|:-----------------:|:-----------------------:|:-----------------:|
+
 ####Módulo 7
 
 |  Identificador    |      Requerimiento      |     Prioridad     |

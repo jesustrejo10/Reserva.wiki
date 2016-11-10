@@ -2703,6 +2703,50 @@ Cliente.
 |-
 |}
 
+{|
+!Caso de Uso
+|RES_CU_17_3 (Modificar Itinerario)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Conexión de Red
+#2 Sesión Iniciada
+|-
+!Condición Final del Éxito
+|Que el Usuario tenga Reservas (Vuelos o Cruceros)
+|-
+!Condición Final de Fallo
+|Que el Usuario no tenga Reservas (Vuelos o Cruceros)
+|-
+!Actor Primario
+|
+Cliente.
+|-
+!Disparador 
+|El Usuario selecciona “Guardar”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1 El Usuario selecciona si desea Itinerario.
+#2 El Sistema verifica las reservas que posee el Usuario.
+#3 El Usuario selecciona el destino de las reservas que dispone.
+#4 El Sistema verifica el rango de fechas de la reserva.
+#5 El Usuario selecciona la fecha que se encuentra en el rango de su reserva.
+#6 El sistema consulta si ya existe un itinerario.
+#7 El Usuario editar lo redactado en la actividad.
+#8 El Usuario selecciona “Guardar”.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#1 El Usuario al dejar en blanco el campo de actividad el sistema le indicara que dejo un campo en blanco y es imposible crear el itinerario.
+#2 El Usuario no posee ninguna reserva el sistema le indicara que no posee ninguna reserva por lo tanto no podrá realizar un itinerario.
+
+|-
+|}
+
 
 
 

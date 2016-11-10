@@ -11,7 +11,8 @@
 ### Módulo de 
 
 ##Modulo 4
-### Módulo de 
+### Módulo para la gestión de planificación de vacaciones (itinerario)
+[ ![Diagrama Actividades M4] (http://i.imgur.com/84KpJl1.png)
 
 ##Modulo 5
 ### Módulo de venta de boletos y ejecución del check-in

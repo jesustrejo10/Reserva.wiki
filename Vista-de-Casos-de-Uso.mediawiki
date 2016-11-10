@@ -580,7 +580,7 @@ Este módulo se encarga de asignar comidas y bebidas a los distintos vuelos en b
 |-
 |colspan="2"|
 #	El actor selecciona la pestaña de Gestión de Comida/Consultar.
-#	El sistema muestra los vuelos con sus comidas disponibles.
+#	El sistema muestra los vuelos con sus comidas y bebidas disponibles.
 |-
 !colspan="2"|Extensiones
 |-

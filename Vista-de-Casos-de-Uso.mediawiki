@@ -2573,7 +2573,7 @@ Este módulo se encarga del
 
 ==Módulo 4==
 === Modulo para la gestión de planificación de vacaciones (itinerario)===
-Este módulo se encarga de la planificación de vacaciones..........
+Este módulo se encarga de la planificación de vacaciones.
 {|
 !Caso de Uso
 |RES_CU_17_1 (Agregar Itinerario)

@@ -2592,7 +2592,7 @@ Este módulo se encarga de la planificación de vacaciones.
 |-
 !Actor Primario
 |
-*Cliente.
+Cliente.
 |-
 !Disparador 
 |El Usuario selecciona “Guardar”.

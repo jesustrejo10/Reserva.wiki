@@ -54,7 +54,8 @@ Ese link es el que copiaran tal cual en donde va el URL q aparece al editar el w
 
 
 ##Modulo 6
-### Módulo de 
+### Módulo de gestion de comidas y bebidas por vuelo
+[ ![Diagrama de Caso de Uso M06] (http://i.imgur.com/inJQfjp.png) ](http://i.imgur.com/inJQfjp.png)
 
 ##Modulo 7
 ### Módulo de 
@@ -116,4 +117,3 @@ Ese link es el que copiaran tal cual en donde va el URL q aparece al editar el w
 ##Modulo 10
 ### Gestión de revisión (review) de restaurante u hotel
 [ ![Diagrama Caso de Uso M10] (http://i.imgur.com/7P2Pl6g.png) ](http://i.imgur.com/7P2Pl6g.png)
-

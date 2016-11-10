@@ -255,9 +255,46 @@ Este módulo se encarga del
 
 
 ==Módulo 7==
-=== Módulo para la ===
+=== Módulo para la gestión de extravío de equipaje.  ===
 Este módulo se encarga del 
 
+{|
+!Caso de Uso
+|RES_CU_BO_07_1 (Agregar extravío de equipaje)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Haber accedido al sistema como operador.
+#2. Haber recibido un reclamo de tipo extravío de equipaje.
+|-
+!Condición Final del Éxito
+|El extravío se creó con éxito.
+|-
+!Condición Final de Fallo
+|El extravío no se pudo crear.
+|-
+!Actor Primario
+|
+*Operador.
+|-
+!Disparador 
+|El actor le da clic al botón de agregar extravío.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor cliquea en el perfil de extravío de equipaje, el botón agregar un extravío.
+#2. El actor usa un método, para extraer los datos del formulario de los reclamos de tipo equipaje, y cargarlos en una tabla, cliqueando en cargar extravío.
+#3. El sistema verifica la información del formulario, crea el extravío de equipaje y envía un mensaje de éxito al actor. 
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#2.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+#3.1. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique error y lo envíe nuevamente.
+|-
+|}
 
 ==Módulo 8==
 === Módulo para la ===

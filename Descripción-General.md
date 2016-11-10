@@ -1,7 +1,7 @@
 ###Perspectiva del Producto
 ====
 
-RESERVA es un sistema que optimizará la gestión de reservas de vuelos y cruceros por medio de dos aplicaciones: El BackOffice, que se encargará de las funcionalidades administrativas de la parte de Línea Aérea, gestión de Cruceros y algunos rubros necesarios para los viajes como gestión de pérdida de equipaje, hoteles, automóviles, restaurantes y  paquetes turísticos; Y el FrontOffice que facilitara, a través de una página web, todo lo relacionado con reservas de vuelos y cruceros, un apartado para diarios de viajes, y las reservas pertinentes a hoteles, automóviles, restaurantes.
+RESERVA es un sistema que optimizará la gestión de reservas de vuelos y cruceros por medio de dos aplicaciones: El BackOffice, que se encargará de las funcionalidades administrativas de la parte de Línea Aérea, gestión de Cruceros y algunos rubros necesarios para los viajes como gestión de pérdida de equipaje, hoteles, automóviles, restaurantes y  paquetes turísticos; Y el FrontOffice que facilitará, a través de una página web, todo lo relacionado con reservas de vuelos y cruceros, un apartado para diarios de viajes, y las reservas pertinentes a hoteles, automóviles, restaurantes.
 
 
 ###Funciones del Producto
@@ -13,8 +13,8 @@ RESERVA es un sistema que optimizará la gestión de reservas de vuelos y crucer
 
 •	Módulo de ingreso, seguridad y landing page.
 
-Este módulo se encargará del ingreso al BackOffice del sistema, asi como de su
-seguridad mediante tecnicas de encriptamiento y un servicio de login.
+Este módulo se encargará del ingreso al BackOffice del sistema, así como de su
+seguridad mediante técnicas de encriptamiento y un servicio de login.
 
 •	Gestión de aviones y sus características.
 
@@ -22,7 +22,7 @@ En este módulo se podrán manejar acciones como agregar, editar y consultar avi
 
 •	Gestión de rutas comerciales.
 
- Consiste en crear, modificar, activar e inactivar las rutas comerciales que cubriran tanto los aviones como los cruceros, actúan dos roles, Administrador (Crea, modifica, activa e inactiva) y Colocador (Crea y modifica).
+ Consiste en crear, modificar, activar e inactivar las rutas comerciales que cubrirán tanto los aviones como los cruceros, actúan dos roles, administrador (Crea, modifica, activa e inactiva) y colocador (Crea y modifica).
 
 •	Gestión de vuelos y sus características.
 
@@ -50,7 +50,7 @@ En este módulo se podrán manejar acciones como agregar, editar y consultar avi
 
 **FrontOffice:** Aplicación Web por medio de la cual los clientes interactuarán con los servicios ofrecidos por la empresa
 
-•	Registro de usuario, autenticación y recuperación de clave.
+•	Registro de usuario, autentificación y recuperación de clave.
 
 •	Modulo para la búsqueda y compra de boletos.
 

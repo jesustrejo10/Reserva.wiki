@@ -76,7 +76,8 @@ Ese link es el que copiaran tal cual en donde va el URL q aparece al editar el w
 [ ![Diagrama de Caso de Uso M11] (http://i.imgur.com/58W99dQ.png) ](http://i.imgur.com/58W99dQ.png)
 
 ##Modulo 12
-### Módulo de 
+### Módulo de Gestión de Usuarios
+[ ![Diagrama de Caso de Uso M12] (http://i.imgur.com/OMpot5f.png) ](http://i.imgur.com/OMpot5f.png)
 
 ##Modulo 13
 ### Módulo para la gestión de roles

@@ -195,7 +195,7 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_BO_14_11 | El sistema deberá permitir eliminar itinerarios| Alta | 
 | RES_RF_BO_14_12 | El sistema deberá permitir consultar itinerarios| Alta | 
 
-####Módulo 16
+####Módulo 16(REVISEN ESTE)
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
@@ -215,6 +215,10 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_(FO-BO)_NM_NR | **BASE**........ | Alta - Media - Baja | 
 | RES_RF_FO_100_00 | **EJEMPLO** El sistema deberá permitir el inicio de Sesión | Alta |
 
+
+
+####Módulo 4
+
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
 | RES_RF_FO_04_01 | El sistema deberá permitir al usuario agregar un itinerario a sus vacaciones | Alta | 
@@ -222,16 +226,34 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_FO_04_03 | El sistema deberá permitir al usuario modificar el itinerario de sus vacaciones | Alta | 
 | RES_RF_FO_04_04 | El sistema deberá permitir descargar el itinerario a su vacación | Alta | 
 | RES_RF_FO_04_05 | El sistema deberá permitir eliminar el itinerario de sus vacaciones | Alta | 
+
+####Módulo 6
+
+|  Identificador    |      Requerimiento      |     Prioridad     |
+|:-----------------:|:-----------------------:|:-----------------:|
 | RES_RF_FO_06_01 | El sistema deberá permitir la reserva de un automóvil | Alta | 
 | RES_RF_FO_06_02 | El sistema deberá permitir cancelar la reserva de automóvil del cliente | Alta | 
 | RES_RF_FO_06_03 | El sistema deberá permitir modificar la reserva de automóvil del cliente | Alta | 
 | RES_RF_FO_06_04 | El sistema deberá permitir la consulta de las reservas de automóviles del cliente | Alta | 
 | RES_RF_FO_06_05 | El sistema deberá permitir la consulta de disponibilidad de automóviles | Alta |
+
+####Módulo 9
+
+|  Identificador    |      Requerimiento      |     Prioridad     |
+|:-----------------:|:-----------------------:|:-----------------:|
 | RES_RF_FO_09_01 | El sistema deberá crear una reserva de cruceros | Alta |
 | RES_RF_FO_09_02 | El sistema deberá consultar una reserva de cruceros | Alta |
 | RES_RF_FO_09_03 | El sistema deberá modificar una reserva de cruceros | Alta |
 | RES_RF_FO_09_04 | El sistema deberá eliminar una reserva de cruceros | Alta |
 | RES_RF_FO_09_05 | El sistema deberá permitir consultar la disponibilidad actual existente de cruceros e itinerarios para el servicio de reservas | Alta |
+
+
+
+
+####REVISEN ESTO!!!!
+
+|  Identificador    |      Requerimiento      |     Prioridad     |
+|:-----------------:|:-----------------------:|:-----------------:|
 | RES_RF_FO_14_01 | El sistema deberá registrar la información básica necesaria para la creación de las cuentas de usuarios, cargadores y probadores. | Alta |
 | RES_RF_FO_14_02 | El usuario deberá de confirmar la creación de su cuenta a través de un link generado por el sistema. | Alta |
 | RES_RF_FO_14_03 | El sistema deberá brindar el método de autenticación por contraseña. | Alta |

@@ -32,7 +32,9 @@
 ### Módulo de 
 
 ##Modulo 8
-### Módulo de 
+### Módulo de gestión de vehículos por ciudad
+### Administrador: gestión vehicular
+[ ![Diagrama Actividades M08] (http://i.imgur.com/Om3G9SA.png) ](http://i.imgur.com/Om3G9SA.png)
 
 ##Modulo 9
 ### Módulo de 

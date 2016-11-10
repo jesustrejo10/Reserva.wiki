@@ -344,6 +344,327 @@ Este módulo se encarga del
 ==Módulo 2==
 === Módulo para la ===
 Este módulo se encarga del 
+{|
+!Caso de Uso
+|RES_CU_FO_2_1 (Buscar boletos por lugar de origen y destino)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Entrar en la seccion de busqueda.
+
+|-
+!Condición Final del Éxito
+|El sistema muestra todos los boletos que tienen como lugar de origen dado por el usuario.
+|-
+!Condición Final de Fallo
+|El sistema no muestra los boletos que tienen como lugar de origen dado por el usuario.
+|-
+!Actor Primario
+|
+*Cliente.
+|-
+!Disparador 
+|El actor le da click al botón de "Buscar".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1 El actor entrar a la seccion de busqueda.
+#2 El sistema muestra el formulario para ingresar los datos de la busqueda
+#3 El actor selecciona el lugar de origen y de destino.
+#4 El sistema hace una busqueda que cumpla con los especificaciones del actor.
+#5 El actor visualiza el resultado de la busqueda. 
+
+|-
+!colspan="2"|Extensiones
+|-
+
+
+|}
+
+{|
+!Caso de Uso
+|RES_CU_FO_2_2 (Buscar boletos  de "ida y vuelta" o "solo ida")
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Entrar en la seccion de busqueda.
+
+|-
+!Condición Final del Éxito
+|El sistema muestra todos los boletos que tienen como lugar de origen dado por el usuario de "solo ida" o "ida y vuelta".
+|-
+!Condición Final de Fallo
+|El sistema no muestra los boletos que tienen como lugar de origen dado por el usuario de "solo ida" o "ida y vuelta".
+|-
+!Actor Primario
+|
+*Cliente.
+|-
+!Disparador 
+|El actor le da click al botón de "Buscar".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1 El actor entrar a la seccion de busqueda.
+#2 El sistema muestra el formulario para ingresar los datos de la busqueda
+#3 El actor selecciona el lugar de origen y de destino.
+#4 El actor selecciona la opcion de "ida y vuelta".
+#5 El actor selecciona la fecha salida y de llegada. 
+#6 El sistema hace una busqueda que cumpla con los especificaciones del actor.
+#7 El actor visualiza el resultado de la busqueda. 
+
+|-
+!colspan="2"|Extensiones
+|-
+#4.1 El actor seleccciona la opcion de "solo ida".
+#5.1 El actor seleccionaria solo la fecha salida.
+#6.1 El sistema hace una busqueda que cumpla con los especificaciones del actor.
+#7.1 El actor visualiza el resultado de la busqueda. 
+
+|}
+
+{|
+!Caso de Uso
+|RES_CU_FO_2_3 (Buscar boletos por tipo y cantidad de pasajero)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Entrar en la seccion de busqueda.
+|-
+!Condición Final del Éxito
+|El sistema trae todos los vuelos que posean la cantidad de boletos requeridos.
+|-
+!Condición Final de Fallo
+|El sistema no trae los vuelos que posean la cantidad de boletos requeridos.
+|-
+!Actor Primario
+|
+*Cliente.
+|-
+!Disparador 
+|El actor le da click al botón de "Buscar".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1 El actor entrar a la seccion de busqueda.
+#2 El sistema muestra el formulario para ingresar los datos de la busqueda
+#3 El actor selecciona el lugar de origen y de destino.
+#4 El actor ingresa el numero de boletos de pasajeros que requiere.
+#5 El actor selecciona la fecha salida y de llegada. 
+#6 El sistema hace una busqueda que cumpla con los especificaciones del actor.
+#7 El actor visualiza el resultado de la busqueda. 
+
+|-
+!colspan="2"|Extensiones
+|-
+
+|}
+
+{|
+!Caso de Uso
+|RES_CU_FO_2_4 (Buscar boletos por aerolinea)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. haber generado una busqueda.
+|-
+!Condición Final del Éxito
+|El sistema trae todos los boletos de la aerolinea seleccionada por el usuario.
+|-
+!Condición Final de Fallo
+|El sistema no trae los boletos de la aerolinea seleccionada por el usuario.
+|-
+!Actor Primario
+|
+*Cliente.
+|-
+!Disparador 
+|El actor le da click al botón de "Buscar".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1 El actor entrar a la seccion de busqueda.
+#2 El sistema muestra el formulario para ingresar los datos de la busqueda
+#3 El sistema hace una busqueda que cumpla con los especificaciones del actor.
+#4 El actor visualiza el resultado de la busqueda. 
+#5 El actor selecciona la aerolina de su preferencia.
+#6 El actor visualiza el resultado de la busqueda.
+
+|-
+!colspan="2"|Extensiones
+|-
+
+|}
+
+{|
+!Caso de Uso
+|RES_CU_FO_2_5 (Buscar boletos por Clase Puestos)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. haber generado una busqueda.
+|-
+!Condición Final del Éxito
+|El sistema trae todos los vuelos que posean la clase de puestos selecionado por el cliente.
+|-
+!Condición Final de Fallo
+|El sistema no trae todos los vuelos que posean la clase de puestos selecionado por el cliente.
+|-
+!Actor Primario
+|
+*Cliente.
+|-
+!Disparador 
+|El actor le da click al botón de "Buscar".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1 El actor entrar a la seccion de busqueda.
+#2 El sistema muestra el formulario para ingresar los datos de la busqueda
+#3 El sistema hace una busqueda que cumpla con los especificaciones del actor.
+#4 El actor visualiza el resultado de la busqueda. 
+#5 El actor selecciona  clase puesto de su preferencia.
+#6 El actor visualiza el resultado de la busqueda.
+
+|-
+!colspan="2"|Extensiones
+|-
+
+|}
+
+
+{|
+!Caso de Uso
+|RES_CU_FO_2_6 (Buscar vuelos "con escalas" o "sin escalas")
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. haber generado una busqueda.
+|-
+!Condición Final del Éxito
+|El sistema trae todos los vuelos que segun la condidion de escalas o sin escalas.
+|-
+!Condición Final de Fallo
+|El sistema no trae los vuelos segun la condidion de escalas o sin escalas.
+|-
+!Actor Primario
+|
+*Cliente.
+|-
+!Disparador 
+|El actor le da click al botón de "Buscar".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1 El actor entrar a la seccion de busqueda.
+#2 El sistema muestra el formulario para ingresar los datos de la busqueda
+#3 El sistema hace una busqueda que cumpla con los especificaciones del actor.
+#4 El actor visualiza el resultado de la busqueda. 
+#5 El actor selecciona la condicion de vuelo de su preferencia (""con escalas"").
+#6 El actor visualiza el resultado de la busqueda.
+
+|-
+!colspan="2"|Extensiones
+|-
+#5.1 El actor selecciona la condicion de vuelo de su preferencia (""sin escalas"").
+#6.1 El actor visualiza el resultado de la busqueda.
+
+|}
+
+
+{|
+!Caso de Uso
+|RES_CU_FO_2_7 (Generar reserva)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Haber generado una busqueda.
+#2. Haber seleccionado una opcion de vuelo.
+#3. Haberse registrado en el sistema y  logueado
+
+|-
+!Condición Final del Éxito
+|El sistema agrega el boleto o los bolestos incluidos por el usuario a la reserva del mismo.
+|-
+!Condición Final de Fallo
+|El sistema no agrega el boleto o los bolestos incluidos por el usuario a la reserva del mismo.
+|-
+!Actor Primario
+|
+*Cliente.
+|-
+!Disparador 
+|El actor le da click al botón de "Generar Reserva". 
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1 El actor entrar a la seccion de busqueda.
+#2 El sistema muestra el formulario para ingresar los datos de la busqueda
+#3 El sistema hace una busqueda que cumpla con los especificaciones del actor.
+#4 El actor visualiza el resultado de la busqueda. 
+#5 El actor llena los datos de los boletos.
+#6 El actor de la click al boton para reservar boletos.
+
+
+|-
+!colspan="2"|Extensiones
+|-
+#5.1 El actor llena mal los datos de los boletos. El sistema le rechaza la reserva y lo devuelve a la carga de datos de los pasajeros.
+#6.1 El actor de la click al boton para reservar boletos.
+
+
+|}
+
+{|
+!Caso de Uso
+|RES_CU_FO_2_8 (Consultar reserva)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Haberse registrado en el sistema y  logueado
+#2. Haber generaro un proceso exitoso de reserva.
+
+|-
+!Condición Final del Éxito
+|El actor visualiza su reserva realizada.
+|-
+!Condición Final de Fallo
+|El actor no visualiza su reserva realizada.
+|-
+!Actor Primario
+|
+*Cliente.
+|-
+!Disparador 
+|El actor le da click al boton de "consultar las reservas generadas" 
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1 El actor se loguea en el sistema.
+#2 El actor se ubica en la seccion de Reservas de boletos.
+#3 El actor visualiza sus reservas realizadas.
+
+|-
+!colspan="2"|Extensiones
+|-
+
+|}
 
 
 ==Módulo 3==

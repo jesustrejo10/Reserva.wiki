@@ -109,7 +109,10 @@
 
 
 ##Modulo 3
-### Módulo de 
+### Módulo de gestión de reclamos
+[ ![Diagrama Secuencia M16 FrontOffice] (https://i.imgur.com/pogm2GJ.png)
+
+[ ![Diagrama Secuencia M16 BackOffice] (https://i.imgur.com/FWXdyW0.png)
 
 ##Modulo 4
 ### Módulo para la gestión de planificación de vacaciones (itinerario)

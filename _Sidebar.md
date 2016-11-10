@@ -140,6 +140,7 @@
    + [MODULO 9][diagramaclasemodulo9F]
    + [MODULO 10][diagramaclasemodulo10F]
 * [Diagrama de Secuencia][diagramasecuenciadas]
+* [BackOffice][backS]
    + [MODULO 1][diagramasecuenciamodulo1]
    + [MODULO 2][diagramasecuenciamodulo2]
    + [MODULO 3][diagramasecuenciamodulo3]
@@ -150,6 +151,22 @@
    + [MODULO 8][diagramasecuenciamodulo8]
    + [MODULO 9][diagramasecuenciamodulo9]
    + [MODULO 10][diagramasecuenciamodulo10]
+   + [MODULO 11][diagramasecuenciamodulo11]
+   + [MODULO 12][diagramasecuenciamodulo12]
+   + [MODULO 13][diagramasecuenciamodulo13]
+   + [MODULO 14][diagramasecuenciamodulo14]
+* [FrontOffice][frontS]
+   + [MODULO 1][diagramasecuenciamodulo1F]
+   + [MODULO 2][diagramasecuenciamodulo2F]
+   + [MODULO 3][diagramasecuenciamodulo3F]
+   + [MODULO 4][diagramasecuenciamodulo4F]
+   + [MODULO 5][diagramasecuenciamodulo5F]
+   + [MODULO 6][diagramasecuenciamodulo6F]
+   + [MODULO 7][diagramasecuenciamodulo7F]
+   + [MODULO 8][diagramasecuenciamodulo8F]
+   + [MODULO 9][diagramasecuenciamodulo9F]
+   + [MODULO 10][diagramasecuenciamodulo10F]
+
 
 [representacionarquitectonica]:https://github.com/jesustrejo10/Reserva/wiki/Reserva-DAS#representaci%C3%B3n-arquitect%C3%B3nica
 [metasarquitectura]:https://github.com/jesustrejo10/Reserva/wiki/Reserva-DAS#metas-de-la-arquitectura-y-restricciones
@@ -263,3 +280,36 @@
 [diagramaclasemodulo10F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-10-1
 
 
+
+
+[diagramasecuenciadas]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Secuencia
+
+[backS]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Secuencia#backoffice
+
+[diagramasecuenciamodulo1]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Secuencia#modulo-1
+[diagramasecuenciamodulo2]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Secuencia#modulo-2
+[diagramasecuenciamodulo3]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Secuencia#modulo-3
+[diagramasecuenciamodulo4]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Secuencia#modulo-4
+[diagramasecuenciamodulo5]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Secuencia#modulo-5
+[diagramasecuenciamodulo6]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Secuencia#modulo-6
+[diagramasecuenciamodulo7]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Secuencia#modulo-7
+[diagramasecuenciamodulo8]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Secuencia#modulo-8
+[diagramasecuenciamodulo9]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Secuencia#modulo-9
+[diagramasecuenciamodulo10]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Secuencia#modulo-10
+[diagramasecuenciamodulo11]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Secuencia#modulo-11
+[diagramasecuenciamodulo12]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Secuencia#modulo-12
+[diagramasecuenciamodulo13]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Secuencia#modulo-13
+[diagramasecuenciamodulo14]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Secuencia#modulo-14
+
+[frontS]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Secuencia#frontoffice
+
+[diagramasecuenciamodulo1F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Secuencia#modulo-1-1
+[diagramasecuenciamodulo2F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Secuencia#modulo-2-1
+[diagramasecuenciamodulo3F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Secuencia#modulo-3-1
+[diagramasecuenciamodulo4F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Secuencia#modulo-4-1
+[diagramasecuenciamodulo5F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Secuencia#modulo-5-1
+[diagramasecuenciamodulo6F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Secuencia#modulo-6-1
+[diagramasecuenciamodulo7F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Secuencia#modulo-7-1
+[diagramasecuenciamodulo8F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Secuencia#modulo-8-1
+[diagramasecuenciamodulo9F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Secuencia#modulo-9-1
+[diagramasecuenciamodulo10F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Secuencia#modulo-10-1

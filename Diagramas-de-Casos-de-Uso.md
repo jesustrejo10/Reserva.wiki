@@ -113,7 +113,7 @@ Ese link es el que copiaran tal cual en donde va el URL q aparece al editar el w
 
 ##Modulo 6
 ### Módulo para la gestión de reserva de automóviles 
-[ ![Diagrama Caso de Uso M6] (http://i.imgur.com/50etzeF.png)
+[ ![Diagrama Caso de Uso M6] (http://i.imgur.com/Mx7st5W.png)
 
 ##Modulo 7
 ### Módulo de 

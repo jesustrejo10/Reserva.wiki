@@ -62,6 +62,11 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
+| RES_RF_BO_02_01 | El sistema deberá crear una revisión |Alta|
+| RES_RF_BO_02_02 | El sistema deberá eliminar una revisión |Alta|
+| RES_RF_BO_02_03 | El sistema deberá consultar una revisión |Alta|
+| RES_RF_BO_02_04 | El sistema deberá permitir calificar las revisiones de otras personas |Alta|
+
 
 ####Módulo 3 Modulo para la gestion de rutas comerciales.
 

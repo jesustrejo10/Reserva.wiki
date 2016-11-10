@@ -5256,13 +5256,6 @@ Este módulo se encarga de realizar la reserva de una habitación de hotel. Sus 
 |-
 |}
 
-
-
-
-
-
-
-
 {|
 !Caso de Uso
 |RES_CU_FO_07_6 (Cambiar fecha reserva)
@@ -5306,14 +5299,6 @@ Este módulo se encarga de realizar la reserva de una habitación de hotel. Sus 
 |-
 |}
 
-
-
-
-
-
-
-
-
 {|
 !Caso de Uso
 |RES_CU_FO_07_7 (Modificar observación)
@@ -5355,14 +5340,6 @@ Este módulo se encarga de realizar la reserva de una habitación de hotel. Sus 
 #1.3.  El actor corrige errores y reenvía el formulario.
 |-
 |}
-
-
-
-
-
-
-
-
 
 {|
 !Caso de Uso
@@ -5443,6 +5420,46 @@ Este módulo se encarga de realizar la reserva de una habitación de hotel. Sus 
 |-
 |}
 
+{|
+!Caso de Uso
+|RES_CU_FO_07_10 (Consultar disponibilidad)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Haber accedido al sistema como usuario.
+|-
+!Condición Final del Éxito
+|La consulta se realizó con éxito.
+|-
+!Condición Final de Fallo
+|La consulta no se pudo realizar.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|El actor le da clic al botón de consultar disponibilidad.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor ingresa al sistema.
+#2. El actor hace clic en la opción Reserva de habitación.
+#3. El sistema muestra un formulario, el actor deberá ingresar los datos requeridos.
+#4. El actor hace clic en el botón consultar.
+#5. El sistema muestra un formulario con la información de disponibilidad de habitaciones.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#1.1. El actor le da clic al botón de cancelar y regresa a la vista anterior.
+#1.2. El actor ingresa los datos de forma incorrecta y el sistema muestra un mensaje de error.
+#1.3. El sistema encuentra errores, envía un mensaje al actor para que modifique el error y lo envíe nuevamente.
+#1.4.  El actor corrige errores y reenvía el formulario.
+|-
+|}
 
 
 ==Módulo 8==

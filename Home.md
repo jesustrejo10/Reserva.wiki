@@ -7,9 +7,9 @@
 | 1 |Módulo de ingreso, seguridad y landing page. | María Angulo | 1 | 
 | 1 |Módulo de ingreso, seguridad y landing page. | David Botello | 1 | 
 | 1 |Módulo de ingreso, seguridad y landing page. | José Angel Soto | 1 | 
-| 2 |Módulo de |  |   |
-| 2 |Módulo de |  |   |
-| 2 |Módulo de |  |   |
+| 2 |Módulo para la gestión de aviones y sus características. | José Cabeza | 2  |
+| 2 |Módulo para la gestión de aviones y sus características. | Valeria Vargas | 2  |
+| 2 |Módulo para la gestión de aviones y sus características. | Karliana Suárez | 2  |
 | 3 |Módulo para la gestión de rutas comerciales. | Giovanni Falco | 3 |
 | 3 |Módulo para la gestión de rutas comerciales. | Daniel Moncada | 3 |
 | 3 |Módulo para la gestión de rutas comerciales. | Manuel Pimentel | 3 |

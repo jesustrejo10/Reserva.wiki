@@ -41,7 +41,16 @@
 ### Módulo de 
 
 ##Modulo 11
-### Módulo de 
+### Módulo para la gestión de ofertas y paquetes
+### Administrador: Gestión de paquetes y ofertas (Escenario de éxito)
+[ ![Diagrama Secuencia M11_1] (http://i.imgur.com/Rm128MU.png) ](http://i.imgur.com/Rm128MU.png)
+### Administrador: Gestión de paquetes y ofertas (Escenario de fallo)
+[ ![Diagrama Secuencia M11_2] (http://i.imgur.com/REdNRoq.png) ](http://i.imgur.com/REdNRoq.png)
+### Cargador: Gestión de paquetes y oferta (Escenario de éxito)
+[ ![Diagrama Secuencia M11_3] (http://i.imgur.com/MvSH5Wr.png) ](http://i.imgur.com/MvSH5Wr.png)
+### Cargador: Gestión de paquetes y ofertas (Escenario de fallo)
+[ ![Diagrama Secuencia M11_4] (http://i.imgur.com/Uj6ub7U.png) ](http://i.imgur.com/Uj6ub7U.png)
+
 
 ##Modulo 12
 ### Módulo de 

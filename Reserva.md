@@ -1,7 +1,7 @@
 ###Propósito
 ====
 
-En este documento cumple con los propósitos que se plantean a continuación:
+Este documento cumple con los propósitos que se plantean a continuación:
 
 *Definir a los desarrolladores, analistas y diseñadores, de manera clara y precisa,  las funcionalidades y restricciones del sistema que se desea elaborar.
 

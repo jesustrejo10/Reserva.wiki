@@ -2407,7 +2407,7 @@ El actor ingresa al sistema
 
 |-
 !Disparador 
-|El actor le da clic a la opción de eliminar  el Privilegio.
+|El actor le da clic a la opción de eliminar  el ROL.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-

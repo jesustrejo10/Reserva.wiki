@@ -2065,7 +2065,7 @@ Este módulo se encarga de la creación, modificación, eliminación y visualiza
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-1. El actor llena los campos solicitados para el registro
+#1. El actor llena los campos solicitados para el registro
 #2. El actor hace click en el botón “Crear Usuario” para enviar los datos
 #3. El sistema valida los campos y verifica que el usuario no exista en BD
 #4. El sistema realiza la inserción de los datos en la DB
@@ -3982,10 +3982,10 @@ Este es un módulo  que se basa en la reserva de automóvil durante la visita a 
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-1). El actor selecciona el botón “ Buscar Auto” dentro de la pestaña de Automóvil.
-2) El sistema indica los parámetros necesarios para la búsqueda de automoviles (lugar de entrega del auto, fecha de entrega del auto, hora de entrega del auto,lugar de devolución del auto, fecha de devolución del auto, hora de devolución del auto).
-3). El actor procede a ingresar los datos solicitados para la consulta.
-4). El sistema procede a la verificación de los datos ingresados, y muestra el detalle de todos los autos disponibles y los accesorios disponibles para los automóviles.
+# El actor selecciona el botón “ Buscar Auto” dentro de la pestaña de Automóvil.
+#El sistema indica los parámetros necesarios para la búsqueda de automoviles (lugar de entrega del auto, fecha de #entrega del auto, hora de entrega del auto,lugar de devolución del auto, fecha de devolución del auto, hora de devolución del auto).
+# El actor procede a ingresar los datos solicitados para la consulta.
+# El sistema procede a la verificación de los datos ingresados, y muestra el detalle de todos los autos disponibles y los accesorios disponibles para los automóviles.
 
 
 

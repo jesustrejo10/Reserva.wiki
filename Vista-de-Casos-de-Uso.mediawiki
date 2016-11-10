@@ -68,10 +68,10 @@ Este módulo se encarga del registro de vuelos con sus respectivas escalas y con
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
-#1. Conexión de Red.
-#2. El usuario debe registrarse como administrador
-#3. Registro previo de aviones y sus características.
-#4. El usuario seleccionó la opción de registrar vuelo.
+Conexión de Red.
+El usuario debe registrarse como administrador
+Registro previo de aviones y sus características.
+El usuario seleccionó la opción de registrar vuelo.
 
 |-
 !Condición Final del Éxito

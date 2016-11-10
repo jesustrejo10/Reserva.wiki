@@ -25,7 +25,9 @@
 [ ![Diagrama Secuencia M05_2] (http://i.imgur.com/zJjsvzT.png) ](http://i.imgur.com/zJjsvzT.png)
 
 ##Modulo 6
-### Módulo de 
+### Módulo de gestion de comidas y bebidas por vuelo
+
+[ ![Diagrama Caso de Uso M06] (http://i.imgur.com/2UcGZ2p.png) ](http://i.imgur.com/2UcGZ2p.png)
 
 ##Modulo 7
 ### Módulo de gestión de extravío de equipaje.

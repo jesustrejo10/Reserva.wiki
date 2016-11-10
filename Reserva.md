@@ -22,11 +22,11 @@ El proyecto tendrá como nombre “**RESERVA**”. La misión de este Software e
 
 * **BD**: Base de datos. Es un conjunto de datos relacionados entre sí y almacenados sistemáticamente para su posterior uso.
 
-* **Administrador**: El administrador es un empleado de Reserva y tiene un rol de administrador del sistema
+* **Administrador**: El administrador es un empleado de Reserva y tiene un rol de administrador del sistema.
 
-* **Operador**: Es un usuario y/o empleado de Reserva y tiene acceso al sistema 
+* **Operador**: Es un usuario y/o empleado de Reserva y tiene acceso al sistema.
 
-* **Cargador**: Es un usuario y/o empleado de Reserva y tiene acceso al sistema
+* **Cargador**: Es un usuario y/o empleado de Reserva y tiene acceso al sistema.
 
 * **Cliente**: El cliente es un usuario que tiene acceso a la página web mediante su login.
 
@@ -38,7 +38,7 @@ El proyecto tendrá como nombre “**RESERVA**”. La misión de este Software e
 
 * **Requerimiento no Funcional**: Describen aspectos del sistema que son visibles por el usuario que no incluyen una relación directa con el comportamiento funcional del sistema. Los requerimientos no funcionales incluyen restricciones como el tiempo de respuesta (desempeño), la precisión, recursos consumidos, seguridad, etc.
 
-* **Gestión**: En este sistema específico se refiere a las operaciones CRUD es decir Agregar, Consultar, Modificar, Eliminar y dependiendo del caso Activar e Inactivar.
+* **Gestión**: En este sistema específico se refiere a las operaciones CRUD, es decir, Agregar, Consultar, Modificar, Eliminar y, dependiendo del caso, Activar e Inactivar.
 
 
 ###Referencias

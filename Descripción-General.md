@@ -1,7 +1,7 @@
 ###Perspectiva del Producto
 ====
 
-RESERVA es un sistema que optimizará la gestión de reservas de vuelos y cruceros por medio de dos aplicaciones: El BackOffice, que se encargará de las funcionalidades administrativas de la parte de Línea Aérea, gestión de Cruceros y algunos rubros necesarios para los viajes como gestión de pérdida de equipaje, hoteles, automóviles, restaurantes y  paquetes turísticos; Y el FrontOffice que facilitará, a través de una página web, todo lo relacionado con reservas de vuelos y cruceros, un apartado para diarios de viajes, y las reservas pertinentes a hoteles, automóviles, restaurantes.
+**RESERVA** es un sistema que optimizará la gestión de reservas de vuelos, cruceros, habitaciones, y restaurant por medio de dos aplicaciones: El BackOffice, que se encargará de las funcionalidades administrativas de la parte de Línea Aérea, gestión de Cruceros y algunos rubros necesarios para los viajes como gestión de pérdida de equipaje, hoteles, automóviles, restaurantes y  paquetes turísticos; Y el FrontOffice que facilitará, a través de una página web, todo lo relacionado con reservas de vuelos y cruceros, un apartado para diarios de viajes, y las reservas pertinentes a hoteles, automóviles, restaurantes.
 
 
 ###Funciones del Producto
@@ -62,7 +62,7 @@ Este módulo se encarga de gestionar las ofertas y paquetes que serán ofrecidos
 
 Este módulo se encarga de crear, actualizar, eliminar y consultar (CRUD), tanto los cruceros como sus cabinas y camarotes. Además también se encarga de gestionar un itinerario de viaje que tendrá un crucero determinado, que incluye las rutas que ejecutará entre unas fechas determinadas. Los actores involucrados son el Administrador y el Cargador.
 
-**FrontOffice:** Aplicación Web por medio de la cual los clientes interactuarán con los servicios ofrecidos por la empresa
+**FrontOffice:** Aplicación Web por medio de la cual los clientes interactúan con los servicios ofrecidos por la empresa
 
 •	Registro de usuario, autentificación y recuperación de clave.
 
@@ -97,7 +97,9 @@ Este modulo posee 2 puntos de vista:
 
 •	Gestión de reserva de cruceros.
 
-•	Módulo para la gestión de revisión de restaurante u hotel.
+•	Gestión de revisión de restaurante u hotel.
+
+El usuario puede opinar y valorar su visita a un restaurant u hotel. Este módulo se encargará de la gestión de dichas revisiones. Una revisión está compuesta por un breve comentario del usuario sobre su experiencia en el sitio, y una puntuación del 1 al 5. Otros usuarios pueden valorar la revisión de un tercero, si les fue útil o no. El usuario autor de una revisión podrá editarla posteriormente o eliminarla.
 
 
 ###Características del Usuario

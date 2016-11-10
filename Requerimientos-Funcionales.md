@@ -1,4 +1,4 @@
-
+﻿
 # Especificación de Estándares
 
 En el sistema Reserva ha definido un estándar para los Requerimientos Funcionales, No Funcionales y para los Casos de uso que se presentan de la siguiente manera : 
@@ -61,6 +61,10 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_BO_01_04 | El sistema debe permitir la recuperacion de la contraseña del usuario |Alta|
 | RES_RF_BO_01_05 | El sistema deberá permitir una sesion activa por usuario unicamente |Alta|
 | RES_RF_BO_01_06 | El sistema deberá redirigir al usuario tras el login a una pagina de inicio desde donde acceder a todos los modulos |Alta|
+| RES_RF_BO_03_01 | El sistema deberá permitir al usuario la creación de rutas comerciales. |Alta|
+| RES_RF_BO_03_02 | El sistema deberá permitir al usuario la modificación de rutas comerciales. |Alta|
+| RES_RF_BO_03_03 | El sistema deberá permitir al usuario la activación de rutas comerciales. |Alta|
+| RES_RF_BO_03_04 | El sistema deberá permitir al usuario la inactivación de rutas comerciales. |Alta|
 | RES_RF_BO_04_01 | El sistema deberá El sistema deberá crear un vuelo. |Alta|
 | RES_RF_BO_04_02 | El sistema deberá eliminar un vuelo. |Alta|
 | RES_RF_BO_04_03 | El sistema deberá consultar un vuelo. |Alta|

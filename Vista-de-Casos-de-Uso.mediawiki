@@ -842,11 +842,12 @@ Este módulo se encarga de solventar los extravíos de equipaje.
 # El actor cliquea en el perfil de extravío de equipaje, el botón agregar un extravío.
 #El actor usa un método, para extraer los datos del formulario de los reclamos de tipo equipaje, y cargarlos en una tabla, cliqueando en cargar extravío.
 #El sistema verifica la información del formulario, crea el extravío de equipaje y envía un mensaje de éxito al actor.
-|-
+ |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
 2.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+
 3.1. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique error y lo envíe nuevamente.
 |-
 |}
@@ -880,7 +881,7 @@ Este módulo se encarga de solventar los extravíos de equipaje.
 # El actor cliquea en el perfil de extravío de equipaje, el botón editar un extravío.
 #El sistema muestra el formulario de editar un extravío.
  #El actor modifica los datos del formulario, da clic al botón editar extravío.
-|-
+ |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
@@ -922,7 +923,7 @@ Este módulo se encarga de solventar los extravíos de equipaje.
 #La página muestra el resultado de la búsqueda
 #El actor hace clic en Observar extravío.
 #La página muestra los datos de ese extravío.
-|-
+ |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
@@ -965,7 +966,7 @@ Este módulo se encarga de solventar los extravíos de equipaje.
 #La página muestra un mensaje de confirmación.
 #El actor cliquea en Aceptar.
 #La página elimina el extravío y muestra mensaje de éxito de eliminación.
-|-
+ |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
@@ -1008,7 +1009,7 @@ Este módulo se encarga de solventar los extravíos de equipaje.
 #La página muestra un mensaje de confirmación.
 #El actor cliquea en Aceptar.
 #La página modifica el status con éxito.
-|-
+ |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
@@ -3062,4 +3063,219 @@ Este es un módulo  que se basa en comentarios, calificaciones, opiniones, fotos
 4.1 El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique error y lo envíe nuevamente.
 4.2 El actor corrige errores y reenvía el formulario.
 |-
+|}
+
+
+{|
+!Caso de Uso
+|RES_CU_FO_10_2  (Crear revisión de Restaurant)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber accedido al sistema como usuario.
+# Haber creado una reserva en el Restaurante que se desea reseñar.
+# Haber confirmado una reserva en el Restaurante que se desea reseñar.
+|-
+!Condición Final del Éxito
+|La revisión se creó con éxito.
+|-
+!Condición Final de Fallo
+|La revisión no se pudo crear.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|El actor le da clic al botón de "Agregar Revisión".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor cliquea en el perfil del Restaurante, agregar una revisión.
+# El sistema muestra el formulario de crear una revisión.
+# El actor llena los datos del formulario, puntea al Restaurante, ingresa el comentario, le da clic al botón agregar revisión. 
+# El sistema verifica la información del formulario, crea la revisión y envía un mensaje de éxito al actor. 
+# El actor termina, y continúa navegando la página web.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+3.1 El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+4.1 El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique error y lo envíe nuevamente.
+4.2 El actor corrige errores y reenvía el formulario.
+|-
+|}
+
+
+
+
+{|
+!Caso de Uso
+|RES_CU_FO_10_3  (Eliminar revisión de Hotel)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber accedido al sistema como usuario.
+# Haber creado una revisión de un Hotel.
+|-
+!Condición Final del Éxito
+|Eliminar la revisión de un Hotel con éxito
+|-
+!Condición Final de Fallo
+|No se pudo eliminar la revisión.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|El actor le da clic al botón de "Eliminar Revisión".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor ingresa en el perfil del hotel.
+# El actor ingresa en la revisión realizada por el que desea eliminar.
+# La página muestra una ventana emergente con las características de la revisión.
+# El actor da clic en un botón de Eliminar Reserva.
+# La página muestra un mensaje de confirmación.
+# El actor hace clic en Aceptar.
+# La página elimina la revisión y muestra mensaje de “realizado con éxito”.
+# El actor termina y puede continuar navegando o salir de la página web.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+4.1 El actor le da clic al botón de atrás y regresa a la vista anterior. 
+5.1 El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+7.1 La página no puede eliminar la revisión y muestra de un mensaje de error de confirmación “la revisión no se pudo eliminar”.
+|}
+
+
+
+
+{|
+!Caso de Uso
+|RES_CU_FO_10_4  (Eliminar revisión de Restaurante)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber accedido al sistema como usuario.
+# Haber creado una revisión de un Restaurante.
+|-
+!Condición Final del Éxito
+|Eliminar la revisión de un Restaurante con éxito
+|-
+!Condición Final de Fallo
+|No se pudo eliminar la revisión.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|El actor le da clic al botón de "Eliminar Revisión".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor ingresa en el perfil del restaurant.
+# El actor da clic en el enlace de la revisión realizada por el mismo que desea eliminar.
+# La página muestra una ventana emergente con las características de la revisión.
+# El actor da clic en un botón de Eliminar Reserva.
+# La página muestra un mensaje de confirmación.
+# El actor hace clic en Aceptar.
+# La página elimina la revisión y muestra mensaje de “realizado con éxito”.
+# El actor termina y puede continuar navegando o salir de la página web.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+4.1 El actor le da clic al botón de atrás y regresa a la vista anterior. 
+5.1 El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+7.1 La página no puede eliminar la revisión y muestra de un mensaje de error de confirmación “la revisión no se pudo eliminar”.
+
+|}
+
+
+
+
+{|
+!Caso de Uso
+|RES_CU_FO_10_5  (Consultar revisión de Hotel)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber accedido al sistema como usuario.
+# Haber creado una revisión de un Hotel.
+|-
+!Condición Final del Éxito
+|Mostrar la revisión de un Hotel con éxito.
+|-
+!Condición Final de Fallo
+|No se pudo mostrar la revisión.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|El actor le da clic al enlace de la revisión.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor ingresa en el perfil del hotel.
+# El actor da clic en el enlace de la revisión a consultar.
+# La página muestra una ventana emergente con las características de la revisión seleccionada.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+3.1. El actor puede regresar a la vista anterior. 
+|}
+
+
+
+{|
+!Caso de Uso
+|RES_CU_FO_10_6  (Consultar revisión de Restaurant)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber accedido al sistema como usuario.
+# Haber creado una revisión de un Restaurant.
+
+|-
+!Condición Final del Éxito
+|Mostrar la revisión de un Restaurant con éxito.
+|-
+!Condición Final de Fallo
+|No se pudo mostrar la revisión.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|El actor le da clic al enlace de la revisión.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor ingresa en el perfil del Restaurant.
+# El actor da clic en el enlace de la revisión a consultar.
+# La página muestra una ventana emergente con las características de la revisión 
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+3.1. El actor puede regresar a la vista anterior. 
 |}

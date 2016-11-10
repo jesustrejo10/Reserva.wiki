@@ -116,7 +116,8 @@ Ese link es el que copiaran tal cual en donde va el URL q aparece al editar el w
 ### Módulo de 
 
 ##Modulo 8
-### Módulo de 
+### Módulo para la gestión de reserva de restaurantes
+[ ![Diagrama Caso de Uso M08] (http://i.imgur.com/7s2HUqA.png) ](http://i.imgur.com/7s2HUqA.png)
 
 ##Modulo 9
 ### Módulo para la gestión de reserva de cruceros.

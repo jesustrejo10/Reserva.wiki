@@ -85,11 +85,12 @@ Este módulo se encarga del registro, edición y consulta de aviones con sus car
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
- #1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+#1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
 #2. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique el error y lo envíe nuevamente.
 #3. El actor corrige errores y reenvía el formulario.
 |-
 |}
+
 {|
 !Caso de Uso
 |CU_B0_4_2 (Editar avión).

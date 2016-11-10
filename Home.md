@@ -52,9 +52,9 @@
 | 1 |Módulo de Registro, inicio de sesión y recuperación de clave| Mario Luque | 14 | 
 | 1 |Módulo de Registro, inicio de sesión y recuperación de clave| Franklin Morales | 14 |
 | 1 |Módulo de Registro, inicio de sesión y recuperación de clave| José Suárez | 14 |
-| 2 |Módulo de |  |   |
-| 2 |Módulo de |  |   |
-| 2 |Módulo de |  |   |
+| 2 |Módulo para la búsqueda y reserva de boletos | Benjamin Peñaloza | 15 |
+| 2 |Módulo para la búsqueda y reserva de boletos | Gustavo Matinez | 15 |
+| 2 |Módulo para la búsqueda y reserva de boletos | Rolando Urdaneta | 15 |
 | 3 |Módulo de |  |   |
 | 3 |Módulo de |  |   |
 | 3 |Módulo de |  |   |

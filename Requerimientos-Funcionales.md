@@ -143,10 +143,10 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_BO_09_01 | El sistema deberá permitir agregar hoteles.|Alta|
 | RES_RF_BO_09_02 | El sistema deberá permitir modificar hoteles.|Alta|
 | RES_RF_BO_09_03 | El sistema deberá permitir consultar hoteles.|Alta|
-| RES_RF_BO_09_03 | El sistema deberá permitir eliminar hoteles.|Alta|
-| RES_RF_BO_09_03 | El sistema deberá permitir asignar habitaciones.|Alta|
-| RES_RF_BO_09_03 | El sistema deberá permitir liberar habitaciones.|Alta|
-| RES_RF_BO_09_03 | El sistema deberá permitir generar facturas.|Alta|
+| RES_RF_BO_09_04 | El sistema deberá permitir eliminar hoteles.|Alta|
+| RES_RF_BO_09_05 | El sistema deberá permitir asignar habitaciones.|Alta|
+| RES_RF_BO_09_06 | El sistema deberá permitir liberar habitaciones.|Alta|
+| RES_RF_BO_09_07 | El sistema deberá permitir generar facturas.|Alta|
 
 ####Módulo 10 Modulo para la gestion de restaurantes por ciudad.
 

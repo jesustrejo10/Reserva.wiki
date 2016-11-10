@@ -149,8 +149,8 @@ Este módulo se encarga del registro de vuelos con sus respectivas escalas y con
 |-
 |colspan="2"|
 #5-A. El administrador envía el formulario de modificación de vuelo con algún campo vacío.
-            #5-A1. Se despliega un mensaje de error.
-            #5-A2. Vuelve al paso 2.
+#5-A1. Se despliega un mensaje de error.
+#5-A2. Vuelve al paso 2.
 
 
 |-

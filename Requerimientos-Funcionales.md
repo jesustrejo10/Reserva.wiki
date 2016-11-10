@@ -55,6 +55,12 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
+| RES_RF_BO_01_01 | El sistema deberá permitir el inicio de sesión, a traves de un nombre de usuario y una contraseña |Alta|
+| RES_RF_BO_01_02 | El sistema deberá permitir el cierre de la sesión de un usuario |Alta|
+| RES_RF_BO_01_03 | El sistema deberá encriptar las contraseñas de los usuarios |Alta|
+| RES_RF_BO_01_04 | El sistema debe permitir la recuperacion de la contraseña del usuario |Alta|
+| RES_RF_BO_01_05 | El sistema deberá permitir una sesion activa por usuario unicamente |Alta|
+| RES_RF_BO_01_06 | El sistema deberá redirigir al usuario tras el login a una pagina de inicio desde donde acceder a todos los modulos |Alta|
 | RES_RF_BO_07_01 | El sistema deberá permitir la creación de un extravío.|Alta|
 | RES_RF_BO_07_02 | El sistema deberá permitir la eliminación de un extravío.|Alta|
 | RES_RF_BO_07_03 | El sistema deberá permitir la consulta de un extravío.|Alta|

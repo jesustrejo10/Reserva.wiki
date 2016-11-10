@@ -561,7 +561,7 @@ Este módulo se encarga del registro de vehículos por ciudad.
 
 {|
 !Caso de Uso
-|RES_CU_BO_8_2 (Buscar Automóvil).
+|RES_CU_BO_8_3 (Buscar Automóvil).
 |-
 !colspan="2"|Precondiciones
 |-
@@ -597,9 +597,9 @@ Este módulo se encarga del registro de vehículos por ciudad.
 |-
 |colspan="2"|
 #4-1. El sistema verifica los datos y no encuentra coincidencias, envía un mensaje al
-         	Actor para notificarle que no se encontró ningún resultado
-#4-A1. El sistema verifica los datos y encuentra coincidencias, envía un mensaje al
-         	Actor para notificarle que se encontró el resultado y los muestra.
+actor para notificarle que no se encontró ningún resultado
+#4-2. El sistema verifica los datos y encuentra coincidencias, envía un mensaje al
+actor para notificarle que se encontró el resultado y los muestra.
 |-
 |}
 

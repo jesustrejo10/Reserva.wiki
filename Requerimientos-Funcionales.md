@@ -204,6 +204,20 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 
 ### FrontOffice
 
+####Módulo 2
+
+|  Identificador    |      Requerimiento      |     Prioridad     |
+|:-----------------:|:-----------------------:|:-----------------:|
+| RES_RF_FO_02_01 | El sistema deberá permitir al usuario agregar un itinerario a sus vacaciones | Alta | 
+| RES_RF_FO_02_02 | El sistema deberá permitir al usuario consultar el itinerario de sus vacaciones | Alta | 
+| RES_RF_FO_02_03 | El sistema deberá permitir al usuario modificar el itinerario de sus vacaciones | Alta | 
+| RES_RF_FO_02_04 | El sistema deberá permitir descargar el itinerario a su vacación | Alta | 
+| RES_RF_FO_02_05 | El sistema deberá permitir eliminar el itinerario de sus vacaciones | Alta | 
+| RES_RF_FO_02_05 | El sistema deberá permitir eliminar el itinerario de sus vacaciones | Alta | 
+| RES_RF_FO_02_05 | El sistema deberá permitir eliminar el itinerario de sus vacaciones | Alta | 
+| RES_RF_FO_02_05 | El sistema deberá permitir eliminar el itinerario de sus vacaciones | Alta | 
+
+
 ####Módulo 4
 
 |  Identificador    |      Requerimiento      |     Prioridad     |

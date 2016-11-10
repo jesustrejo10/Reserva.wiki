@@ -68,7 +68,7 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_BO_02_04 | El sistema deberá permitir calificar las revisiones de otras personas |Alta|
 
 
-####Módulo 3 Modulo para la gestion de rutas comerciales.
+####Módulo 3 Módulo para la gestión de rutas comerciales.
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
@@ -78,7 +78,7 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_BO_03_04 | El sistema deberá permitir al usuario la inactivación de rutas comerciales. |Alta|
 | RES_RF_BO_03_05 | El sistema deberá permitir la visualización de rutas comerciales. |Alta|
 
-####Módulo 4 Modulo para la gestion de vuelos y sus caractersticas.
+####Módulo 4 Módulo para la gestión de vuelos y sus características.
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
@@ -99,7 +99,7 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_BO_05_04 | El sistema será capaz de aprobar la modificación de los datos de un boleto. |Media|
 | RES_RF_BO_05_05 | El sistema deberá procesar el check-in de los pasajeros y validar el equipaje.  |Alta|
 
-####Módulo 6 Modulo para la gestion de comida y bebida del vuelo. 
+####Módulo 6 Módulo para la gestión de comida y bebida del vuelo. 
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
@@ -114,7 +114,7 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_BO_06_09 | El sistema deberá consultar las comidas asignadas por vuelo. | Media |
 | RES_RF_BO_06_10 | El sistema deberá consultar los vuelos que no tienen asignada ninguna comida. | Media |
 
-####Módulo 7 Modulo para la gestion de extravo de equipaje. 
+####Módulo 7 Módulo para la gestión de extravío de equipaje. 
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
@@ -123,7 +123,7 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_BO_07_03 | El sistema deberá permitir la consulta de un extravío.|Alta|
 | RES_RF_BO_07_04 | El sistema deberá permitir la modificación de un extravío.|Alta|
 
-####Módulo 8 Modulo para la gestion de automoviles por ciudad.
+####Módulo 8 Módulo para la gestión de automóviles por ciudad.
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
@@ -136,7 +136,7 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_BO_08_07 |El sistema deberá permitir la modificación de la disponibilidad de vehículo(desactivar).|Alta|
 
 
-####Módulo 9 Modulo para la gestion de hoteles por ciudad.
+####Módulo 9 Módulo para la gestión de hoteles por ciudad.
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
@@ -148,12 +148,12 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_BO_09_06 | El sistema deberá permitir liberar habitaciones.|Alta|
 | RES_RF_BO_09_07 | El sistema deberá permitir generar facturas.|Alta|
 
-####Módulo 10 Modulo para la gestion de restaurantes por ciudad.
+####Módulo 10 Módulo para la gestión de restaurantes por ciudad.
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
 
-####Módulo 11  Modulo para la gestion de ofertas y paquetes. 
+####Módulo 11  Módulo para la gestión de ofertas y paquetes. 
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
@@ -167,7 +167,7 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_BO_11_08 | El sistema deberá permitir activar y desactivar las ofertas|Alta|
 
 
-####Módulo 12  Modulo para la gestion de usuarios.
+####Módulo 12  Módulo para la gestión de usuarios.
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|

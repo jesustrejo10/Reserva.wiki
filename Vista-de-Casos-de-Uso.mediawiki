@@ -5260,9 +5260,50 @@ Este módulo se encarga de realizar la reserva de una habitación de hotel. Sus 
 
 
 ==Módulo 8==
-=== Módulo para la ===
-Este módulo se encarga del 
+=== Módulo para la gestión de reserva de restaurantes ===
+Este módulo se encarga de crear, consultar, modificar y eliminar las reservas de los restaurantes.
+{|
+!Caso de Uso
+| RES_CU_FO_21_1 ( Crear reserva de restaurante )
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#Haber iniciado sesión con un usuario del sistema
+#Haber seleccionado un restaurante para la reservación
+#Haber completado los datos obligatorios para la reserva (cantidad de personas, nombre de la reserva, hora y fecha)
 
+|-
+!Condición Final del Éxito
+| La reserva se crea con éxito.
+|-
+!Condición Final de Fallo
+| La reserva no puede ser creada
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+| El actor presiona la opción restaurante -> reservar.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor realiza una búsqueda por ciudad o por restaurante.
+# El actor selecciona el restaurante.
+# El actor llena los datos del formulario para la reserva
+# El sistema verifica los datos y consulta la disponibilidad del restaurante.
+# Se realiza la reserva y se notifica al actor con un mensaje de éxito.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# El sistema consigue un error en la verificación de los datos (por ejemplo: no hay disponibilidad)
+# El actor corrige los datos y re envía el formulario. 
+|-
+|}
 
 ==Modulo 9==
 === Módulo para la gestión de reserva de cruceros ===

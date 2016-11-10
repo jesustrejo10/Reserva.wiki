@@ -19,9 +19,9 @@
 | 5 |Módulo venta de boletos y ejecución del check-in. | Luis García | 5 |
 | 5 |Módulo venta de boletos y ejecución del check-in. | Daniel Rendón | 5 |
 | 5 |Módulo venta de boletos y ejecución del check-in. | Andrea Soto | 5 |
-| 6 |Módulo de |  |   |
-| 6 |Módulo de |  |   |
-| 6 |Módulo de |  |   |
+| 6 |Módulo de gestion de comidas y bebidas por vuelo | Manuel Gonzalez | 6  |
+| 6 |Módulo de gestion de comidas y bebidas por vuelo | Willian Lopez | 6  |
+| 6 |Módulo de gestion de comidas y bebidas por vuelo | Maria Perez | 6  |
 | 7 |Módulo para la gestión de extravío de equipaje. | Michelle Serrano  | 7 |
 | 7 |Módulo para la gestión de extravío de equipaje. | Enrique Vilagut | 7 |
 | 8 |Módulo de gestión de vehículos por ciudad. | Daniel Rivetti | 8 |

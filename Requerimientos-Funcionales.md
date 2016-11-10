@@ -237,7 +237,7 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_FO_02_10 | El sistema asociará la reserva al autor que se encuentre realizándola. | Alta | 
 | RES_RF_FO_02_11 | El sistema podrá mostrar un resumen de todos los boletos a reservarse mostrando cada boleto individualmente. | Media | 
 
-####Módulo 3
+####Módulo 3 Módulo para la Gestión de Reclamos
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|

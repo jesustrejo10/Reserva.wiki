@@ -95,6 +95,8 @@ Este modulo posee 2 puntos de vista:
 
 •	Gestión de reserva de restaurante.
 
+ Se encarga de realizar la gestion de todo lo relacionado a la creación de una reserva en un restaurante de su preferencia buscandolo por ciudad o por el nombre del mismo, esta reserva se realiza para un numero de personas, en un dia y hora especificada. Adicionalmente se manejan multiples reserva por lo que el usuario podra consultar sus reservas realizadas junto el estatus de la misma, Dandole adicionamente la opcion de modificar la misma o eliminarla si asi lo desea.
+
 •	Gestión de reserva de cruceros.
 
 •	Gestión de revisión de restaurante u hotel.

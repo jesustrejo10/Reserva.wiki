@@ -30,9 +30,7 @@ Para identificar los requerimientos no funcionales es el siguiente: **RES_RNF_NR
 
 ## Casos de Uso:
 
-El formato para identificar los casos de usos  es el siguiente: **RES_CU_(FO-BO)_NM_NCU**
-
-**RES:** Sistema Reserva
+El formato para identificar los casos de usos  es el siguiente: **CU_(FO-BO)_NM_NCU**
 
 **CU:** Caso de uso
 
@@ -53,12 +51,76 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
 | RES_RF_(FO-BO)_NM_NR | **BASE**........ | Alta - Media - Baja | 
-| RES_RF_BO_100_00 | **EJEMPLO** El sistema deberá permitir el inicio de Sesión | Alta | 
+| RES_RF_BO_100_00 | **EJEMPLO** El sistema deberá permitir el inicio de Sesión | Alta |
 
+|  Identificador    |      Requerimiento      |     Prioridad     |
+|:-----------------:|:-----------------------:|:-----------------:|
+| RES_RF_BO_01_01 | El sistema deberá permitir el inicio de sesión, a traves de un nombre de usuario y una contraseña |Alta|
+| RES_RF_BO_01_02 | El sistema deberá permitir el cierre de la sesión de un usuario |Alta|
+| RES_RF_BO_01_03 | El sistema deberá encriptar las contraseñas de los usuarios |Alta|
+| RES_RF_BO_01_04 | El sistema debe permitir la recuperacion de la contraseña del usuario |Alta|
+| RES_RF_BO_01_05 | El sistema deberá permitir una sesion activa por usuario unicamente |Alta|
+| RES_RF_BO_01_06 | El sistema deberá redirigir al usuario tras el login a una pagina de inicio desde donde acceder a todos los modulos |Alta|
+| RES_RF_BO_04_01 | El sistema deberá El sistema deberá crear un vuelo. |Alta|
+| RES_RF_BO_04_02 | El sistema deberá eliminar un vuelo. |Alta|
+| RES_RF_BO_04_03 | El sistema deberá consultar un vuelo. |Alta|
+| RES_RF_BO_04_04 | El sistema deberá modificar un vuelo. |Alta|
+| RES_RF_BO_04_05 | El sistema deberá validar que un avión pueda recorrer la distancia de una ruta especificada. |Alta|
+| RES_RF_BO_04_06 | El sistema deberá calcular la fecha de llegada en dd/mm/aaaa hh:mm de un vuelo a su destino |Alta|
+| RES_RF_BO_07_01 | El sistema deberá permitir la creación de un extravío.|Alta|
+| RES_RF_BO_07_02 | El sistema deberá permitir la eliminación de un extravío.|Alta|
+| RES_RF_BO_07_03 | El sistema deberá permitir la consulta de un extravío.|Alta|
+| RES_RF_BO_07_04 | El sistema deberá permitir la modificación de un extravío.|Alta|
+| RES_RF_BO_11_01 | El sistema deberá permitir la creación de nuevos paquetes|Alta|
+| RES_RF_BO_11_02 | El sistema deberá permitir la creación de nuevas ofertas|Alta|
+| RES_RF_BO_11_03 | El sistema deberá permitir la consulta de los paquetes|Alta|
+| RES_RF_BO_11_04 | El sistema deberá permitir la consulta de las ofertas|Alta|
+| RES_RF_BO_11_05 | El sistema deberá permitir la modificación de los paquetes|Alta|
+| RES_RF_BO_11_06 | El sistema deberá permitir la modificación de las ofertas|Alta|
+| RES_RF_BO_11_07 | El sistema deberá permitir la activar y desactivar los paquetes|Alta|
+| RES_RF_BO_11_08 | El sistema deberá permitir activar y desactivar las ofertas|Alta|
+
+
+|  Identificador    |      Requerimiento      |     Prioridad     |
+|:-----------------:|:-----------------------:|:-----------------:|
+| RES_RF_BO_24_01 | El sistema deberá permitir agregar cruceros | Alta | 
+| RES_RF_BO_24_02 | El sistema deberá permitir actualizar cruceros | Alta | 
+| RES_RF_BO_24_03 | El sistema deberá permitir eliminar cruceros | Alta | 
+| RES_RF_BO_24_04 | El sistema deberá permitir consultar cruceros | Alta | 
+| RES_RF_BO_24_05 | El sistema deberá permitir agregar cabinas| Alta | 
+| RES_RF_BO_24_06 | El sistema deberá permitir actualizar cabinas| Alta | 
+| RES_RF_BO_24_07 | El sistema deberá permitir eliminar cabinas| Alta | 
+| RES_RF_BO_24_08 | El sistema deberá permitir consultar cabinas| Alta | 
+| RES_RF_BO_24_09 | El sistema deberá permitir agregar camarotes| Media| 
+| RES_RF_BO_24_10 | El sistema deberá permitir actualizar camarotes| Media| 
+| RES_RF_BO_24_11 | El sistema deberá permitir eliminar camarotes| Media | 
+| RES_RF_BO_24_12 | El sistema deberá permitir consultar camarotes| Media | 
+| RES_RF_BO_24_09 | El sistema deberá permitir agregar itinerarios| Alta | 
+| RES_RF_BO_24_10 | El sistema deberá permitir actualizar itinerarios| Alta | 
+| RES_RF_BO_24_11 | El sistema deberá permitir eliminar itinerarios| Alta | 
+| RES_RF_BO_24_12 | El sistema deberá permitir consultar itinerarios| Alta | 
 
 ### FrontOffice
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
 | RES_RF_(FO-BO)_NM_NR | **BASE**........ | Alta - Media - Baja | 
-| RES_RF_FO_100_00 | **EJEMPLO** El sistema deberá permitir el inicio de Sesión | Alta | 
+| RES_RF_FO_100_00 | **EJEMPLO** El sistema deberá permitir el inicio de Sesión | Alta |
+
+|  Identificador    |      Requerimiento      |     Prioridad     |
+|:-----------------:|:-----------------------:|:-----------------:|
+| RES_RF_FO_04_01 | El sistema deberá permitir al usuario agregar un itinerario a sus vacaciones | Alta | 
+| RES_RF_FO_04_02 | El sistema deberá permitir al usuario consultar el itinerario de sus vacaciones | Alta | 
+| RES_RF_FO_04_03 | El sistema deberá permitir al usuario modificar el itinerario de sus vacaciones | Alta | 
+| RES_RF_FO_04_04 | El sistema deberá permitir descargar el itinerario a su vacación | Alta | 
+| RES_RF_FO_04_05 | El sistema deberá permitir eliminar el itinerario de sus vacaciones | Alta | 
+| RES_RF_FO_06_01 | El sistema deberá permitir la reserva de un automóvil | Alta | 
+| RES_RF_FO_06_02 | El sistema deberá permitir cancelar la reserva de automóvil del cliente | Alta | 
+| RES_RF_FO_06_03 | El sistema deberá permitir modificar la reserva de automóvil del cliente | Alta | 
+| RES_RF_FO_06_04 | El sistema deberá permitir la consulta de las reservas de automóviles del cliente | Alta | 
+| RES_RF_FO_06_05 | El sistema deberá permitir la consulta de disponibilidad de automóviles | Alta |
+| RES_RF_FO_09_01 | El sistema deberá crear una reserva de cruceros | Alta |
+| RES_RF_FO_09_02 | El sistema deberá consultar una reserva de cruceros | Alta |
+| RES_RF_FO_09_03 | El sistema deberá modificar una reserva de cruceros | Alta |
+| RES_RF_FO_09_04 | El sistema deberá eliminar una reserva de cruceros | Alta |
+| RES_RF_FO_09_05 | El sistema deberá permitir consultar la disponibilidad actual existente de cruceros e itinerarios para el servicio de reservas | Alta |

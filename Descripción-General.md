@@ -1,7 +1,7 @@
 ###Perspectiva del Producto
 ====
 
-RESERVA es un sistema que optimizará la gestión de reservas de vuelos y cruceros por medio de dos aplicaciones: El BackOffice, que se encargará de las funcionalidades administrativas de la parte de Línea Aérea, gestión de Cruceros y algunos rubros necesarios para los viajes como gestión de pérdida de equipaje, hoteles, automóviles, restaurantes y  paquetes turísticos; Y el FrontOffice que facilitara, a través de una página web, todo lo relacionado con reservas de vuelos y cruceros, un apartado para diarios de viajes, y las reservas pertinentes a hoteles, automóviles, restaurantes.
+RESERVA es un sistema que optimizará la gestión de reservas de vuelos y cruceros por medio de dos aplicaciones: El BackOffice, que se encargará de las funcionalidades administrativas de la parte de Línea Aérea, gestión de Cruceros y algunos rubros necesarios para los viajes como gestión de pérdida de equipaje, hoteles, automóviles, restaurantes y  paquetes turísticos; Y el FrontOffice que facilitará, a través de una página web, todo lo relacionado con reservas de vuelos y cruceros, un apartado para diarios de viajes, y las reservas pertinentes a hoteles, automóviles, restaurantes.
 
 
 ###Funciones del Producto
@@ -13,11 +13,16 @@ RESERVA es un sistema que optimizará la gestión de reservas de vuelos y crucer
 
 •	Módulo de ingreso, seguridad y landing page.
 
+Este módulo se encargará del ingreso al BackOffice del sistema, así como de su
+seguridad mediante técnicas de encriptamiento y un servicio de login.
+
 •	Gestión de aviones y sus características.
+
+En este módulo se podrán manejar acciones como agregar, editar y consultar aviones con sus respectivas características; aunque no se eliminarán en la opción editar se puede deshabilitar y posteriormente habilitar un avión. También se pueden guardar los fallos que ha presentado el avión y consultar su estadísticas. Para este módulo se tiene como actor principal el administrador y el operador del sistema. 
 
 •	Gestión de rutas comerciales.
 
- Consiste en crear, modificar, activar e inactivar las rutas comerciales que cubriran tanto los aviones como los cruceros, actúan dos roles, Administrador (Crea, modifica, activa e inactiva) y Colocador (Crea y modifica).
+ Consiste en crear, modificar, activar e inactivar las rutas comerciales que cubrirán tanto los aviones como los cruceros, actúan dos roles, administrador (Crea, modifica, activa e inactiva) y colocador (Crea y modifica).
 
 •	Gestión de vuelos y sus características.
 
@@ -35,7 +40,11 @@ RESERVA es un sistema que optimizará la gestión de reservas de vuelos y crucer
 
 •	Gestión de restaurantes por ciudad.
 
+Este módulo permite agregar, editar, consultar y eliminar la información básica de los restaurantes asociados por cada ciudad, y consiste en un submódulo de administración y de un submódulo para el webservice que ofrece esta información a los demás módulos. Los actores involucrados en este módulo son el Administrador, el Cargador y el Operador.
+
 •	Gestión de ofertas y paquetes.
+
+Este módulo se encarga de gestionar las ofertas y paquetes que serán ofrecidos. Es decir, permitirá la consulta, modificación, activación y desactivación de los mismos.
 
 •	Gestión de usuarios.
 
@@ -43,24 +52,38 @@ RESERVA es un sistema que optimizará la gestión de reservas de vuelos y crucer
 
 •	Gestión de cruceros.
 
+Este módulo se encarga de crear, actualizar, eliminar y consultar (CRUD), tanto los cruceros como sus cabinas y camarotes. Además también se encarga de gestionar un itinerario de viaje que tendrá un crucero determinado, que incluye las rutas que ejecutará entre unas fechas determinadas. Los actores involucrados son el Administrador y el Cargador.
+
 **FrontOffice:** Aplicación Web por medio de la cual los clientes interactuarán con los servicios ofrecidos por la empresa
 
-•	Registro de usuario, autenticación y recuperación de clave.
+•	Registro de usuario, autentificación y recuperación de clave.
+
+Este módulo se encargará de controlar el registro de los usuarios, así como de permitirles ingresar al portal con una sesión propia. Además podrá recuperar su contraseña, introduciendo su correo electrónico o respondiendo a su pregunta secreta. 
 
 •	Modulo para la búsqueda y compra de boletos.
 
 •	Modulo de gestión de reclamos.
 
+Este módulo está conformado por dos áreas, la primera la del usuario que requiere realizar  diversas operaciones relacionadas con algún  reclamo o queja por cualquier  eventualidad anómala que se pudiese presentar con respecto   a los servicios que presta  el portal.
+
+La otra área que abarca el módulo de  reclamos es la relacionada con la administración de los reclamos generados  por los usuarios y la respuesta que se le da a los mismos por parte de los administradores del sistema
+
 •	Gestión de planificación de vacaciones.
 
 Se encarga de realizar la planificación de las actividades a realizar por el viajero en sus vacaciones, mediante sus reservas realizadas seleccionando el destino de su vuelo o crucero. Entre sus funcionalidades se encuentran: agregar un itinerario por día de vacación, así como también modificar un itinerario ya existente, eliminarlo y descargarlo.
-
 
 •	Módulo para la gestión del diario del viaje.
 
 •	Gestión de reserva de automóviles.
 
+Se encarga de realizar la reserva de automóviles durante la visita a la ciudad destino del cliente. Entre sus funcionalidades se encuentra: consultar la disponibilidad de automóviles,cancelar reserva, modificar algún dato de la reserva y consultar la(s) reserva(s) que tenga el cliente.
+
 •	Gestión de reserva de habitación de hotel.
+
+Este modulo posee 2 puntos de vista:
+
+1. Permite a los clientes (usuarios) del sistema poder visualizar, crear, modificar o eliminar las reservas que esten asociadas a el.
+2. Permite a los administradores gestionar tipos de habitacion (Penthouse - Regular) y las habitaciones por hotel.
 
 •	Gestión de reserva de restaurante.
 

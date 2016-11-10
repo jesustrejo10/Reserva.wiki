@@ -1,0 +1,1 @@
+A continuación se muestra el Diagrama ER de Reserva

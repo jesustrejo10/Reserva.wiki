@@ -624,8 +624,194 @@ Este módulo se encarga del registro, edición y consulta de aviones con sus car
 
 
 ==Módulo 3==
-=== Módulo para la ===
+=== Módulo para la gestión de rutas comerciales===
 Este módulo se encarga de la gestión de rutas, agregar, consultar, modificar, activar y desactivar rutas comerciales, tanto marítimas como aéreas.
+
+{|
+!Caso de Uso
+|CU_BO_3_1 (Crear Ruta Comercial)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Conexión de Red.
+#2. El usuario debe iniciar sesión como administrador o cargador.
+
+|-
+!Condición Final del Éxito
+|Registro de la ruta comercial en la base de datos.
+|-
+!Condición Final de Fallo
+|No se registra la ruta comercial.
+|-
+!Actor Primario
+|
+*Administrador.
+*Cargador
+|-
+!Disparador 
+|Seleccionar la opción “Gestión de Rutas Comerciales” → ”Agregar Ruta Comercial”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El usuario selecciona la opción “Gestión de Rutas Comerciales”→”Agregar Ruta Comercial”.
+#2. El sistema despliega un formulario para el ingreso de datos de la ruta comercial.
+#3. El usuario ingresa datos válidos de la ruta comercial a crear.
+#4. El sistema registra exitosamente la ruta comercial.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#3.1. El usuario ingresa campos con formatos no adecuados.
+#3.1.1. El sistema no registra la ruta comercial.
+#3.1.2. El sistema notifica al usuario de los errores.
+#3.1.3. Vuelve al paso 2.
+#3.2. El usuario no ingresa campos que son obligatorios.
+#3.2.1. El sistema no registra la ruta comercial.
+#3.2.2. El sistema notifica al usuario de los errores.
+#3.3.3. Vuelve al paso 2.
+
+
+
+|-
+|}
+
+
+{|
+!Caso de Uso
+|CU_BO_3_2 (Modificar Ruta Comercial)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Conexión de Red.
+#2. El usuario debe iniciar sesión como administrador o cargador.
+3#. La ruta comercial a modificar debe estar previamente cargada.
+
+|-
+!Condición Final del Éxito
+|Registro de los nuevos datos de la ruta comercial en la base de datos.
+|-
+!Condición Final de Fallo
+|No se modifican los datos de la ruta comercial.
+|-
+!Actor Primario
+|
+*Administrador.
+*Cargador
+|-
+!Disparador 
+|Seleccionar la opción “Gestión de Rutas Comerciales”→”Modificar Ruta Comercial”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El usuario Selecciona la opción “Gestión de Rutas Comerciales”→”Modificar Ruta Comercial”
+#2. El sistema despliega un formulario con los datos de la ruta comercial.
+#3. El usuario ingresa datos válidos de la ruta comercial a crear.
+#4. El sistema modifica exitosamente la ruta comercial.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#3.1. El usuario ingresa campos con formatos no adecuados.
+#3.1.1. El sistema no modifica la ruta comercial.
+#3.1.2. El sistema notifica al usuario de los errores.
+#3.1.3. Vuelve al paso 2.
+#3.2. El usuario no ingresa campos que son obligatorios.
+#3.2.1. El sistema no modifica la ruta comercial a modificar.
+#3.2.2. El sistema notifica al usuario de los errores.
+#3.3.3. Vuelve al paso 2.
+
+
+
+|-
+|}
+
+
+{|
+!Caso de Uso
+|CU_BO_3_3 (Consultar ruta comercial)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Conexión de Red.
+#2. El usuario debe iniciar sesión como administrador, operador o cargador.
+#3. La ruta comercial a consultar debe estar previamente cargada.
+
+|-
+!Condición Final del Éxito
+|Visualización de la/las ruta/s comercial/es y/o su información detallada.
+|-
+!Condición Final de Fallo
+|No se muestran los datos de la ruta comercial ó no se observan las rutas comerciales.
+|-
+!Actor Primario
+|
+*Operador.
+*Administrador.
+*Cargador
+|-
+!Disparador 
+|Seleccionar la opción “Gestión de Ruta Comerciales”→”Consultar Ruta Comerciales”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El usuario selecciona la opción “Gestión de Ruta Comerciales”→”Consultar ruta Comerciales”.
+#2. El sistema despliega una tabla con los datos de las rutas comerciales.
+#3. El usuario ingresa datos válidos de la ruta comercial a crear.
+#4. El sistema modifica exitosamente la ruta comercial.
+
+|-
+!colspan="2"|Extensiones
+
+|-
+|}
+
+
+
+{|
+!Caso de Uso
+|CU_BO_3_4 (Activar/Inactivar Ruta comercial)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Conexión de Red.
+#2. El usuario debe iniciar sesión como administrador.
+#3. La ruta comercial que se desea activar/inactivar debe estar previamente cargada.
+#4. La ruta que se desea activar/inactivar debe estár inactiva/activa.
+
+|-
+!Condición Final del Éxito
+|Cambio de estado de la ruta seleccionada.
+|-
+!Condición Final de Fallo
+|No se modifica el estado de la ruta.
+|-
+!Actor Primario
+|
+*Administrador.
+|-
+!Disparador 
+|Seleccionar la opción “Gestión de Rutas Comerciales”→”Modificar Rutas Comerciales”→”Activar/Inactivar”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El usuario selecciona la opción “Gestión de Rutas Comerciales”→”Modificar Rutas Comerciales”→”Activar/Inactivar”.
+#2. El sistema realiza la Activación/Inactivación exitosa.
+
+|-
+!colspan="2"|Extensiones
+
+|-
+|}
 
 {|
 !Caso de Uso

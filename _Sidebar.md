@@ -44,3 +44,236 @@
 
 
 [requerimientosnofuncionales]:https://github.com/jesustrejo10/Reserva/wiki/Requerimientos-No-Funcionales
+
+## Documento DAS
+* [Representación Arquitectónica][representacionarquitectonica]
+* [Metas de la Arquitectura y Restricciones][metasarquitectura]
+* [Vista Lógica][vistalogicadas]
+* [Vista de Casos de Uso][vistacasosdeusodas]
+* [Casos de Uso][vistacasosdeusodas]
+* [BackOffice][backCU]
+   + [MODULO 1][casosusodasmodulo1]
+   + [MODULO 2][casosusodasmodulo2]
+   + [MODULO 3][casosusodasmodulo3]
+   + [MODULO 4][casosusodasmodulo4]
+   + [MODULO 5][casosusodasmodulo5]
+   + [MODULO 6][casosusodasmodulo6]
+   + [MODULO 7][casosusodasmodulo7]
+   + [MODULO 8][casosusodasmodulo8]
+   + [MODULO 9][casosusodasmodulo9]
+   + [MODULO 10][casosusodasmodulo10]
+   + [MODULO 11][casosusodasmodulo11]
+   + [MODULO 12][casosusodasmodulo12]
+   + [MODULO 13][casosusodasmodulo13]
+   + [MODULO 11][casosusodasmodulo14]
+* [FrontOffice][frontCU]
+   + [MODULO 1][casosusodasmodulo1F]
+   + [MODULO 2][casosusodasmodulo2F]
+   + [MODULO 3][casosusodasmodulo3F]
+   + [MODULO 4][casosusodasmodulo4F]
+   + [MODULO 5][casosusodasmodulo5F]
+   + [MODULO 6][casosusodasmodulo6F]
+   + [MODULO 7][casosusodasmodulo7F]
+   + [MODULO 8][casosusodasmodulo8F]
+   + [MODULO 9][casosusodasmodulo9F]
+   + [MODULO 10][casosusodasmodulo10F]
+* [Diagramas de Casos de Uso][diagramasuso]
+* [BackOffice][backDCU]
+   + [MODULO 1][diagramasusodasmodulo1]
+   + [MODULO 2][diagramasusodasmodulo2]
+   + [MODULO 3][diagramasusodasmodulo3]
+   + [MODULO 4][diagramasusodasmodulo4]
+   + [MODULO 5][diagramasusodasmodulo5]
+   + [MODULO 6][diagramasusodasmodulo6]
+   + [MODULO 7][diagramasusodasmodulo7]
+   + [MODULO 8][diagramasusodasmodulo8]
+   + [MODULO 9][diagramasusodasmodulo9]
+   + [MODULO 10][diagramasusodasmodulo10]
+   + [MODULO 11][diagramasusodasmodulo11]
+   + [MODULO 12][diagramasusodasmodulo12]
+   + [MODULO 13][diagramasusodasmodulo13]
+   + [MODULO 14][diagramasusodasmodulo14]
+* [FrontOffice][frontDCU]
+   + [MODULO 1][diagramasusodasmodulo1F]
+   + [MODULO 2][diagramasusodasmodulo2F]
+   + [MODULO 3][diagramasusodasmodulo3F]
+   + [MODULO 4][diagramasusodasmodulo4F]
+   + [MODULO 5][diagramasusodasmodulo5F]
+   + [MODULO 6][diagramasusodasmodulo6F]
+   + [MODULO 7][diagramasusodasmodulo7F]
+   + [MODULO 8][diagramasusodasmodulo8F]
+   + [MODULO 9][diagramasusodasmodulo9F]
+   + [MODULO 10][diagramasusodasmodulo10F]
+* [Vista de Implementación][vistaimplementaciondas]
+* [Vista de de Seguridad][vistaseguridaddas]
+* [Calidad][calidad]
+   + [Desempeño][desempeño]
+   + [Seguridad][robustez]
+   + [Robustez][robustez]
+   + [Estándares][estandares]
+* [Diagrama-ER][diagramaerdas]
+* [Diagrama de Clases][diagramaclasedas]
+* [BackOffice][backCL]
+   + [MODULO 1][diagramaclasemodulo1]
+   + [MODULO 2][diagramaclasemodulo2]
+   + [MODULO 3][diagramaclasemodulo3]
+   + [MODULO 4][diagramaclasemodulo4]
+   + [MODULO 5][diagramaclasemodulo5]
+   + [MODULO 6][diagramaclasemodulo6]
+   + [MODULO 7][diagramaclasemodulo7]
+   + [MODULO 8][diagramaclasemodulo8]
+   + [MODULO 9][diagramaclasemodulo9]
+   + [MODULO 10][diagramaclasemodulo10]
+   + [MODULO 11][diagramaclasemodulo10]
+   + [MODULO 12][diagramaclasemodulo10]
+   + [MODULO 13][diagramaclasemodulo10]
+   + [MODULO 14][diagramaclasemodulo10]
+* [FrontOffice][frontCL]
+   + [MODULO 1][diagramaclasemodulo1F]
+   + [MODULO 2][diagramaclasemodulo2F]
+   + [MODULO 3][diagramaclasemodulo3F]
+   + [MODULO 4][diagramaclasemodulo4F]
+   + [MODULO 5][diagramaclasemodulo5F]
+   + [MODULO 6][diagramaclasemodulo6F]
+   + [MODULO 7][diagramaclasemodulo7F]
+   + [MODULO 8][diagramaclasemodulo8F]
+   + [MODULO 9][diagramaclasemodulo9F]
+   + [MODULO 10][diagramaclasemodulo10F]
+* [Diagrama de Secuencia][diagramasecuenciadas]
+   + [MODULO 1][diagramasecuenciamodulo1]
+   + [MODULO 2][diagramasecuenciamodulo2]
+   + [MODULO 3][diagramasecuenciamodulo3]
+   + [MODULO 4][diagramasecuenciamodulo4]
+   + [MODULO 5][diagramasecuenciamodulo5]
+   + [MODULO 6][diagramasecuenciamodulo6]
+   + [MODULO 7][diagramasecuenciamodulo7]
+   + [MODULO 8][diagramasecuenciamodulo8]
+   + [MODULO 9][diagramasecuenciamodulo9]
+   + [MODULO 10][diagramasecuenciamodulo10]
+
+[representacionarquitectonica]:https://github.com/jesustrejo10/Reserva/wiki/Reserva-DAS#representaci%C3%B3n-arquitect%C3%B3nica
+[metasarquitectura]:https://github.com/jesustrejo10/Reserva/wiki/Reserva-DAS#metas-de-la-arquitectura-y-restricciones
+[vistalogicadas]:https://github.com/jesustrejo10/Reserva/wiki/Vista-L%C3%B3gica
+[vistacasosdeusodas]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso
+
+[backCU]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#BackOffice
+
+[casosusodasmodulo1]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-1
+[casosusodasmodulo2]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-2
+[casosusodasmodulo3]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-3
+[casosusodasmodulo4]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-4
+[casosusodasmodulo5]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-5
+[casosusodasmodulo6]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-6
+[casosusodasmodulo7]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-7
+[casosusodasmodulo8]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-8
+[casosusodasmodulo9]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-9
+[casosusodasmodulo10]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-10
+[casosusodasmodulo11]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-11
+[casosusodasmodulo12]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-12
+[casosusodasmodulo13]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-13
+[casosusodasmodulo14]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-14
+
+
+[frontCU]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#frontoffice
+
+[casosusodasmodulo1]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-1-1
+[casosusodasmodulo2]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-2-1
+[casosusodasmodulo3]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-3-1
+[casosusodasmodulo4]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-4-1
+[casosusodasmodulo5]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-5-1
+[casosusodasmodulo6]:hhttps://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-6-1
+[casosusodasmodulo7]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-7-1
+[casosusodasmodulo8]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-8-1
+[casosusodasmodulo9]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-9-1
+[casosusodasmodulo10]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-10-1
+
+
+[diagramasuso]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Casos-de-Uso
+
+[backDCU]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Casos-de-Uso#backoffice
+
+[diagramasusodasmodulo1]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Casos-de-Uso#modulo-1
+[diagramasusodasmodulo2]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Casos-de-Uso#modulo-2
+[diagramasusodasmodulo3]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Casos-de-Uso#modulo-3
+[diagramasusodasmodulo4]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Casos-de-Uso#modulo-4
+[diagramasusodasmodulo5]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Casos-de-Uso#modulo-5
+[diagramasusodasmodulo6]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Casos-de-Uso#modulo-6
+[diagramasusodasmodulo7]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Casos-de-Uso#modulo-7
+[diagramasusodasmodulo8]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Casos-de-Uso#modulo-8
+[diagramasusodasmodulo9]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Casos-de-Uso#modulo-9
+[diagramasusodasmodulo10]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Casos-de-Uso#modulo-10
+[diagramasusodasmodulo11]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Casos-de-Uso#modulo-11
+[diagramasusodasmodulo12]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Casos-de-Uso#modulo-12
+[diagramasusodasmodulo13]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Casos-de-Uso#modulo-13
+[diagramasusodasmodulo14]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Casos-de-Uso#modulo-14
+
+[frontDCU]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Casos-de-Uso#frontoffice
+
+[diagramasusodasmodulo1F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Casos-de-Uso#modulo-1-1
+[diagramasusodasmodulo2F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Casos-de-Uso#modulo-2-1
+[diagramasusodasmodulo3F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Casos-de-Uso#modulo-3-1
+[diagramasusodasmodulo4F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Casos-de-Uso#modulo-4-1
+[diagramasusodasmodulo5F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Casos-de-Uso#modulo-5-1
+[diagramasusodasmodulo6F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Casos-de-Uso#modulo-6-1
+[diagramasusodasmodulo7F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Casos-de-Uso#modulo-7-1
+[diagramasusodasmodulo8F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Casos-de-Uso#modulo-8-1
+[diagramasusodasmodulo9F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Casos-de-Uso#modulo-9-1
+[diagramasusodasmodulo10F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Casos-de-Uso#modulo-10-1
+
+
+
+[vistaimplementaciondas]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Implementaci%C3%B3n
+[vistaseguridaddas]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Seguridad
+[calidad]:https://github.com/jesustrejo10/Reserva/wiki/Calidad
+[desempeño]:https://github.com/jesustrejo10/Reserva/wiki/Calidad#desempe%C3%B1o
+[seguridad]:https://github.com/jesustrejo10/Reserva/wiki/Calidad#seguridad
+[robustez]:https://github.com/jesustrejo10/Reserva/wiki/Calidad#robustez
+[estandares]:https://github.com/jesustrejo10/Reserva/wiki/Calidad#est%C3%A1ndares
+[diagramaerdas]:https://github.com/jesustrejo10/Reserva/wiki/Diagrama-ER
+[diagramaclasedas]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases
+
+[backCL]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#backoffice
+
+[diagramaclasemodulo1]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-1
+[diagramaclasemodulo2]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-2
+[diagramaclasemodulo3]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-3
+[diagramaclasemodulo4]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-4
+[diagramaclasemodulo5]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-5
+[diagramaclasemodulo6]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-6
+[diagramaclasemodulo7]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-7
+[diagramaclasemodulo8]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-8
+[diagramaclasemodulo9]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-9
+[diagramaclasemodulo10]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-10
+[diagramaclasemodulo11]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-11
+[diagramaclasemodulo12]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-12
+[diagramaclasemodulo13]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-13
+[diagramaclasemodulo14]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-14
+
+[frontCL]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#frontoffice
+
+[diagramaclasemodulo1]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-1-1
+[diagramaclasemodulo2]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-2-1
+[diagramaclasemodulo3]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-3-1
+[diagramaclasemodulo4]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-4-1
+[diagramaclasemodulo5]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-5-1
+[diagramaclasemodulo6]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-6-1
+[diagramaclasemodulo7]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-7-1
+[diagramaclasemodulo8]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-8-1
+[diagramaclasemodulo9]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-9-1
+[diagramaclasemodulo10]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-10-1
+
+
+
+[diagramasecuenciadas]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia
+
+
+[diagramasecuenciamodulo1]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia#modulo-1
+[diagramasecuenciamodulo2]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia#modulo-2
+[diagramasecuenciamodulo3]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia#modulo-3
+[diagramasecuenciamodulo4]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia#modulo-4
+[diagramasecuenciamodulo5]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia#modulo-5
+[diagramasecuenciamodulo6]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia#modulo-6
+[diagramasecuenciamodulo7]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia#modulo-7
+[diagramasecuenciamodulo8]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia#modulo-8
+[diagramasecuenciamodulo9]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia#modulo-9
+[diagramasecuenciamodulo10]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia#modulo-10

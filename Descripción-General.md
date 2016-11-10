@@ -41,7 +41,9 @@ El presente módulo se encarga del manejo de la venta de boletos aéreos. Su fun
 En dicho módulo se podrán manejar distintas acciones tales como: crear, modificar, consultar y eliminar. Para la creación de un extravío, se usará un método para extraer los datos, llenados por el cliente previamente, a continuación, los datos serán insertados en una tabla. En relación a la consulta, bastará con seleccionar el reclamo deseado desde la tabla, para observarlo. En cuanto a la modificación de un extravío, los mismos se podrán seleccionar desde la tabla antes mencionada, y ser modificados, campo a campo como por ejemplo el estatus del extravío. Y para la eliminación, únicamente habrá que seleccionar el reclamo, y presionar en el botón indicado, para eliminar. El actor involucrado en ésta tarea será el Operador.
 
 •	Gestión de automóviles por ciudad.
+
 Este módulo se encargará de gestionar todas las operaciones referentes a los vehículos dentro del sistema por cada ciudad,permite agregar,editar,consultar,listar, toda la información principal de un vehículo.Los actores involucrados en este modulo son el Administrador y operador. 
+
 •	Gestión de hoteles por ciudad.
 
 •	Gestión de restaurantes por ciudad.

@@ -32,6 +32,8 @@ Consiste en el manejo de la información referida a los vuelos, tales como: fech
 
 •	Módulo para la venta de boletos y ejecución de check-in, incluye el equipaje.
 
+El presente módulo se encarga del manejo de la venta de boletos aéreos. Su función principal es permitir la venta de boleto por medio de una búsqueda didáctica de los distintos vuelos disponibles según los parámetros solicitados, como por ejemplo, lugar de partida y destino, fechas, tipo de boleto, escalas, etc. Adicionalmente presenta la posibilidad de modificar alguna de las características del boleto ya comprado, así como su consulta. También se dispone de la función eliminar boleto, bajo el cual se revisa si hay posibilidad de reembolso al cliente. Por otro lado el módulo gestiona el check-in, por lo que crea el boarding pass del pasajero y lo asocia a cada una de las maletas que lleve, siempre y cuando no tenga sobrepeso; si éste es el caso deberá el cliente realizar el pago de la tarifa extra.
+
 •	Gestión de comida y bebida del vuelo.
 
 •	Gestión de extravío de equipaje.

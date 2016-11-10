@@ -85,7 +85,7 @@ Este módulo se encarga del registro, edición y consulta de aviones con sus car
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
- #1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+#1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
 #2. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique el error y lo envíe nuevamente.
 #3. El actor corrige errores y reenvía el formulario.
 |-
@@ -3120,3 +3120,44 @@ Este es un módulo  que se basa en comentarios, calificaciones, opiniones, fotos
 
 
 
+{|
+!Caso de Uso
+|RES_CU_FO_10_6  (Consultar revisión de Restaurant)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+
+#	Haber accedido al sistema como usuario.
+
+#	Haber creado una revisión de un Restaurant.
+
+|-
+!Condición Final del Éxito
+|Mostrar la revisión de un Restaurant con éxito.
+|-
+!Condición Final de Fallo
+|No se pudo mostrar la revisión.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|El actor le da clic al enlace de la revisión.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#	El actor ingresa en el perfil del Restaurant.
+
+#	El actor da clic en el enlace de la revisión a consultar.
+
+#	La página muestra una ventana emergente con las características de la revisión 
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+3.1. El actor puede regresar a la vista anterior. 
+|}

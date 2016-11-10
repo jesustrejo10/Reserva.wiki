@@ -281,6 +281,19 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_FO_04_04 | El sistema deberá permitir descargar el itinerario a su vacación | Alta | 
 | RES_RF_FO_04_05 | El sistema deberá permitir eliminar el itinerario de sus vacaciones | Alta | 
 
+####Módulo 5
+
+|  Identificador    |      Requerimiento      |     Prioridad     |
+|:-----------------:|:-----------------------:|:-----------------:|
+| RES_RF_FO_18_01 | El sistema deberá permitir la visualización del Diario de Viaje |Alta|
+| RES_RF_FO_18_02 | El sistema deberá permitir la búsqueda de Diarios de Viaje por Rating |Alta|
+| RES_RF_FO_18_03 | El sistema deberá permitir la búsqueda de Diarios de Viaje por Fecha |Alta|
+| RES_RF_FO_18_04 | El sistema deberá permitir la búsqueda de Diarios de Viaje por Ubicación |Alta|
+| RES_RF_FO_18_05 | El sistema deberá permitir la creación de Diarios de Viaje |Alta|
+| RES_RF_FO_18_06 | El sistema deberá permitir la calificación de los Diarios de viaje |Alta|
+| RES_RF_FO_18_07 | El sistema deberá permitir el feedback de otros usuarios por medio de “like” y “Dislike” |Alta|
+
+
 ####Módulo 6
 
 |  Identificador    |      Requerimiento      |     Prioridad     |

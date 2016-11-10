@@ -42,7 +42,11 @@ Ese link es el que copiaran tal cual en donde va el URL q aparece al editar el w
 [ ![Diagrama Caso de Uso M04] (http://i.imgur.com/2edXI38.png) ](http://i.imgur.com/2edXI38.png)
 
 ##Modulo 5
-### Módulo de 
+### Módulo de venta de boletos y ejecución del check-in
+[ ![Diagrama Caso de Uso M05_1] (http://i.imgur.com/nlO5vRD.png) ](http://i.imgur.com/nlO5vRD.png)
+
+[ ![Diagrama Caso de Uso M05_2] (http://i.imgur.com/wxRpy1i.png) ](http://i.imgur.com/wxRpy1i.png)
+
 
 ##Modulo 6
 ### Módulo de 

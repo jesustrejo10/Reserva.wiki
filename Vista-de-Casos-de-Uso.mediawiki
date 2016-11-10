@@ -4042,10 +4042,10 @@ Este es un módulo  que se basa en la reserva de automóvil durante la visita a 
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-1.1) El usuario no  presiona el botón “Buscar Auto”. Se termina el caso de uso.
-3.1) Omisión de un parámetro obligatorio, se despliega un mensaje de error. Se regresa al paso 3.
-3.2) El usuario introduce un valor incorrecto, se despliega un mensaje de error. Se regresa al paso 3.
-4.1) No existe disponibilidad de automóviles según los datos ingresados. Se regresa al paso 3.
+# 1.1) El usuario no  presiona el botón “Buscar Auto”. Se termina el caso de uso.
+# 3.1) Omisión de un parámetro obligatorio, se despliega un mensaje de error. Se regresa al paso 3.
+# 3.2) El usuario introduce un valor incorrecto, se despliega un mensaje de error. Se regresa al paso 3.
+# 4.1) No existe disponibilidad de automóviles según los datos ingresados. Se regresa al paso 3.
 
 
 
@@ -4097,14 +4097,14 @@ Este es un módulo  que se basa en la reserva de automóvil durante la visita a 
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-1.1) El usuario no  presiona el botón “Buscar Auto”. Se termina el caso de uso.
-3.1) Omisión de un parámetro obligatorio, se despliega un mensaje de error. Se regresa al paso 3.
-3.2) El usuario introduce un valor incorrecto, se despliega un mensaje de error. Se regresa al paso 3.
-4.1) No existe disponibilidad de automóviles según los datos ingresados. Se regresa al paso 3.
-6.1) El usuario no selecciona ningún accesorio.
-8.1) El usuario decide no realizar la reserva. Se termina el caso de uso.
-9.1) Omisión de un parámetro obligatorio, se despliega un mensaje de error.Se regresa al paso 9.
-9.2) El usuario introduce un valor incorrecto, se despliega un mensaje de error. Se regresa al paso 9.
+# 1.1) El usuario no  presiona el botón “Buscar Auto”. Se termina el caso de uso.
+# 3.1) Omisión de un parámetro obligatorio, se despliega un mensaje de error. Se regresa al paso 3.
+# 3.2) El usuario introduce un valor incorrecto, se despliega un mensaje de error. Se regresa al paso 3.
+# 4.1) No existe disponibilidad de automóviles según los datos ingresados. Se regresa al paso 3.
+# 6.1) El usuario no selecciona ningún accesorio.
+# 8.1) El usuario decide no realizar la reserva. Se termina el caso de uso.
+# 9.1) Omisión de un parámetro obligatorio, se despliega un mensaje de error.Se regresa al paso 9.
+# 9.2) El usuario introduce un valor incorrecto, se despliega un mensaje de error. Se regresa al paso 9.
 |-
 |}
 
@@ -4147,10 +4147,10 @@ Este es un módulo  que se basa en la reserva de automóvil durante la visita a 
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-1.1) El usuario no  presiona el botón “Reservas”. Se termina el caso de uso.
-2.1) Omisión de un parámetro obligatorio, se despliega un mensaje de error. Se regresa al paso 2.
-2.2) El usuario introduce un valor incorrecto, se despliega un mensaje de error. Se regresa al paso 2.
-3.1) El usuario no tiene reservas por lo tanto no se visualiza ningún dato. Se termina el caso de uso.
+# 1.1) El usuario no  presiona el botón “Reservas”. Se termina el caso de uso.
+# 2.1) Omisión de un parámetro obligatorio, se despliega un mensaje de error. Se regresa al paso 2.
+# 2.2) El usuario introduce un valor incorrecto, se despliega un mensaje de error. Se regresa al paso 2.
+# 3.1) El usuario no tiene reservas por lo tanto no se visualiza ningún dato. Se termina el caso de uso.
 |}
 
 
@@ -4195,12 +4195,12 @@ Este es un módulo  que se basa en la reserva de automóvil durante la visita a 
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-1.1) El usuario no  presiona el botón “Reservas”. Se termina el caso de uso.
-2.1) Omisión de un parámetro obligatorio, se despliega un mensaje de error. Se regresa al paso 2.
-2.2) El usuario introduce un valor incorrecto, se despliega un mensaje de error. Se regresa al paso 2.
-3.1) El usuario no tiene reservas por lo tanto no se visualiza ningún dato. Se termina el caso de uso.
-5.1) Omisión de un parámetro obligatorio, se despliega un mensaje de error. Se regresa al paso 4
-5.2). El usuario introduce un valor incorrecto, se despliega un mensaje de error. Se regresa al paso 4.
+# 1.1) El usuario no  presiona el botón “Reservas”. Se termina el caso de uso.
+# 2.1) Omisión de un parámetro obligatorio, se despliega un mensaje de error. Se regresa al paso 2.
+# 2.2) El usuario introduce un valor incorrecto, se despliega un mensaje de error. Se regresa al paso 2.
+# 3.1) El usuario no tiene reservas por lo tanto no se visualiza ningún dato. Se termina el caso de uso.
+# 5.1) Omisión de un parámetro obligatorio, se despliega un mensaje de error. Se regresa al paso 4
+# 5.2). El usuario introduce un valor incorrecto, se despliega un mensaje de error. Se regresa al paso 4.
 |}
 
 
@@ -4246,11 +4246,11 @@ Este es un módulo  que se basa en la reserva de automóvil durante la visita a 
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-1.1) El usuario no  presiona el botón “Reservas”. Se termina el caso de uso.
-2.1) Omisión de un parámetro obligatorio, se despliega un mensaje de error. Se regresa al paso 2.
-2.2) El usuario introduce un valor incorrecto, se despliega un mensaje de error. Se regresa al paso 2.
-3.1) El usuario no tiene reservas por lo tanto no se visualiza ningún dato. Se termina el caso de uso.
-5) El sistema no lograr eliminar la reserva. Se muestra un mensaje de error. Se regresa al paso 4.
+# 1.1) El usuario no  presiona el botón “Reservas”. Se termina el caso de uso.
+# 2.1) Omisión de un parámetro obligatorio, se despliega un mensaje de error. Se regresa al paso 2.
+# 2.2) El usuario introduce un valor incorrecto, se despliega un mensaje de error. Se regresa al paso 2.
+# 3.1) El usuario no tiene reservas por lo tanto no se visualiza ningún dato. Se termina el caso de uso.
+# 5.1) El sistema no lograr eliminar la reserva. Se muestra un mensaje de error. Se regresa al paso 4.
 |}
 
 

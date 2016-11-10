@@ -126,11 +126,7 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_FO_09_04 | El sistema deberá eliminar una reserva de cruceros | Alta |
 | RES_RF_FO_09_05 | El sistema deberá permitir consultar la disponibilidad actual existente de cruceros e itinerarios para el servicio de reservas | Alta |
 | RES_RF_FO_16_01 | El sistema deberá permitir la creación de un reclamo | Alta |
-| RES_RF_FO_16_02 | El sistema deberá permitir el registro de todos los datos del usuario en el reclamo
-•	Datos Personales
-•	Tipo de reclamo
-•	Descripción de la situación
- | Alta |
+| RES_RF_FO_16_02 | El sistema deberá permitir el registro de todos los datos del usuario en el reclamo tales como : Datos Personales, Tipo de reclamo y Descripción de la situación | Alta |
 | RES_RF_FO_16_03 | El sistema deberá generar un numero identificador del reclamo | Alta |
 | RES_RF_FO_16_04 | El sistema deberá permitir al usuario la consulta del estado actual de su reclamo| Alta |
 | RES_RF_FO_16_05 | El sistema deberá permitir al usuario ver un listado de sus reclamos| Alta |

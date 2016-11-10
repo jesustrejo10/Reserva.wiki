@@ -335,8 +335,8 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_FO_08_01 | El sistema deberá crear una reserva de restaurantes | Alta |
 | RES_RF_FO_08_02 | El sistema deberá permitir la busqueda de restaurantes por ciudad y por nombre| Alta |
 | RES_RF_FO_08_03 | El sistema deberá permitir la consulta de sus reservas pasadas y futuras | Alta |
-| RES_RF_FO_08_04 | El sistema deberá permitir la modificación de los siguientes datos de su reserva: Fecha, Hora, cantidad de personas y a nombre de quién se hace la reserva | Alta |
-| RES_RF_FO_08_02 | El sistema deberá permitir la cancelación de una reserva | Alta |
+| RES_RF_FO_08_04 | El sistema deberá permitir la modificación de los siguientes datos de su reserva: Fecha, Hora, cantidad de personas y a nombre de quién se hace la reserva | Media |
+| RES_RF_FO_08_05 | El sistema deberá permitir la cancelación de una reserva | Media |
 
 ####Módulo 9
 

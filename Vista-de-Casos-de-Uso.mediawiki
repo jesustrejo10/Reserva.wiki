@@ -5044,9 +5044,49 @@ Este es un módulo  que se basa en la reserva de automóvil durante la visita a 
 
 
 
-==Módulo 7==
-=== Módulo para la ===
-Este módulo se encarga del 
+==Modulo 7==
+=== Módulo para la Gestión de reserva de habitación de hotel===
+Este módulo se encarga de realizar la reserva de una habitación de hotel. Sus funcionalidades son, consultar disponibilidad de habitación para el hotel escogido, consultar características de cada habitación, modificar una reserva, activar y desactivar una reserva y eliminar la misma.
+{|
+!Caso de Uso
+|RES_CU_FO_20_1 (Agregar reserva)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Haber accedido al sistema como usuario.
+|-
+!Condición Final del Éxito
+|Se agregó la reserva con éxito.
+|-
+!Condición Final de Fallo
+|No se pudo agregar la reserva.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|El actor le da clic a la opción de agregar la reserva de habitación.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor ingresa al sistema.
+#2. El actor cliquea en la opción Reserva de habitación.
+#3. El sistema muestra la opción agregar reserva.
+#4. El actor llena los datos del formulario y le da clic al botón agregar reserva.
+#5. El sistema verifica la información del formulario, crea la reserva y envía un mensaje de éxito al actor.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1.1. El actor le da clic al botón de cancelar y regresa a la vista anterior.
+1.2. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique el error y lo envíe nuevamente.
+1.3. El actor corrige errores y reenvía el formulario.
+|-
+|}
+
 
 
 ==Módulo 8==

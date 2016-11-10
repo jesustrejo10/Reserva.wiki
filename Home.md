@@ -70,9 +70,9 @@
 | 7 |Módulo para la gestión de reserva de habitación de hotel.| Anderson Bracho | 20 |
 | 7 |Módulo para la gestión de reserva de habitación de hotel.| Maria Gabriela Caceres| 20 |
 | 7 |Módulo para la gestión de reserva de habitación de hotel.| Roysbert Salinas | 20 |
-| 8 |Módulo de |  |   |
-| 8 |Módulo de |  |   |
-| 8 |Módulo de |  |   |
+| 8 |Módulo para la gestión de reserva en un restaurante. | Carlos Herrera | 21 |
+| 8 |Módulo para la gestión de reserva en un restaurante. | Andrea Camacho | 21 |
+| 8 |Módulo para la gestión de reserva en un restaurante. | Alexander Perez | 21 |
 | 9 |Módulo para la gestión de reserva de cruceros | Juan Pablo Méndez | 22 |
 | 9 |Módulo para la gestión de reserva de cruceros | Mario Salazar | 22 |
 | 10 |Módulo para la gestión de revisión (review) de restaurante u hotel | Juan Pablo Ariza | 23 | 

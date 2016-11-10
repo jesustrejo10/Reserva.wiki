@@ -55,6 +55,14 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
+| RES_RF_BO_11_01 | El sistema deberá permitir la creación de nuevos paquetes|Alta|
+| RES_RF_BO_11_02 | El sistema deberá permitir la creación de nuevas ofertas|Alta|
+| RES_RF_BO_11_03 | El sistema deberá permitir la consulta de los paquetes|Alta|
+| RES_RF_BO_11_04 | El sistema deberá permitir la consulta de las ofertas|Alta|
+| RES_RF_BO_11_05 | El sistema deberá permitir la modificación de los paquetes|Alta|
+| RES_RF_BO_11_06 | El sistema deberá permitir la modificación de las ofertas|Alta|
+| RES_RF_BO_11_07 | El sistema deberá permitir la activar y desactivar los paquetes|Alta|
+| RES_RF_BO_11_08 | El sistema deberá permitir activar y desactivar las ofertas|Alta|
 | CRU_RF_BO_24_01 | El sistema deberá permitir agregar cruceros | Alta | 
 | CRU_RF_BO_24_02 | El sistema deberá permitir actualizar cruceros | Alta | 
 | CRU_RF_BO_24_03 | El sistema deberá permitir eliminar cruceros | Alta | 

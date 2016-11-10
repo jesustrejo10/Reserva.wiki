@@ -26,16 +26,22 @@ En este módulo se podrán manejar acciones como agregar, editar y consultar avi
 
 •	Gestión de vuelos y sus características.
 
+Consiste en el manejo de la información referida a los vuelos, tales como: fecha y hora de despegue, fecha y hora de aterrizaje, código de vuelo y código de avión. Participaran 3 tipos diferentes de usuario que serán: administrador (agrega, modifica, consulta y elimina), operador (consulta) y cargador (crea, modifica y consulta). Para gestionar un vuelo correctamente, se deberá validar que el avión tenga capacidad de cubrir los km de distancia de una ruta en específica. 
+
 •	Gestión de caja del restaurante.
 
 •	Módulo para la venta de boletos y ejecución de check-in, incluye el equipaje.
+
+El presente módulo se encarga del manejo de la venta de boletos aéreos. Su función principal es permitir la venta de boleto por medio de una búsqueda didáctica de los distintos vuelos disponibles según los parámetros solicitados, como por ejemplo, lugar de partida y destino, fechas, tipo de boleto, escalas, etc. Adicionalmente presenta la posibilidad de modificar alguna de las características del boleto ya comprado, así como su consulta. También se dispone de la función eliminar boleto, bajo el cual se revisa si hay posibilidad de reembolso al cliente. Por otro lado el módulo gestiona el check-in, por lo que crea el boarding pass del pasajero y lo asocia a cada una de las maletas que lleve, siempre y cuando no tenga sobrepeso; si éste es el caso deberá el cliente realizar el pago de la tarifa extra.
 
 •	Gestión de comida y bebida del vuelo.
 
 •	Gestión de extravío de equipaje.
 
-•	Gestión de automóviles por ciudad.
+En dicho módulo se podrán manejar distintas acciones tales como: crear, modificar, consultar y eliminar. Para la creación de un extravío, se usará un método para extraer los datos, llenados por el cliente previamente, a continuación, los datos serán insertados en una tabla. En relación a la consulta, bastará con seleccionar el reclamo deseado desde la tabla, para observarlo. En cuanto a la modificación de un extravío, los mismos se podrán seleccionar desde la tabla antes mencionada, y ser modificados, campo a campo como por ejemplo el estatus del extravío. Y para la eliminación, únicamente habrá que seleccionar el reclamo, y presionar en el botón indicado, para eliminar. El actor involucrado en ésta tarea será el Operador.
 
+•	Gestión de automóviles por ciudad.
+Este módulo se encargará de gestionar todas las operaciones referentes a los vehículos dentro del sistema por cada ciudad,permite agregar,editar,consultar,listar, toda la información principal de un vehículo.Los actores involucrados en este modulo son el Administrador y operador. 
 •	Gestión de hoteles por ciudad.
 
 •	Gestión de restaurantes por ciudad.

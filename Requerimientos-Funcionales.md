@@ -71,6 +71,11 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_BO_04_04 | El sistema deberá modificar un vuelo. |Alta|
 | RES_RF_BO_04_05 | El sistema deberá validar que un avión pueda recorrer la distancia de una ruta especificada. |Alta|
 | RES_RF_BO_04_06 | El sistema deberá calcular la fecha de llegada en dd/mm/aaaa hh:mm de un vuelo a su destino |Alta|
+| RES_RF_BO_05_01 | El sistema deberá permitir al administrador la emisión de boletos aéreos. |Alta|
+| RES_RF_BO_05_02 | El sistema deberá permitir la consulta del detalle de los boletos aéreos previamente emitidos. |Media|
+| RES_RF_BO_05_03 | El sistema proporcionará la opción de eliminación de boletos aéreos previamente generados. |Alta|
+| RES_RF_BO_05_04 | El sistema será capaz de aprobar la modificación de los datos de un boleto. |Media|
+| RES_RF_BO_05_05 | El sistema deberá procesar el check-in de los pasajeros y validar el equipaje.  |Alta|
 | RES_RF_BO_07_01 | El sistema deberá permitir la creación de un extravío.|Alta|
 | RES_RF_BO_07_02 | El sistema deberá permitir la eliminación de un extravío.|Alta|
 | RES_RF_BO_07_03 | El sistema deberá permitir la consulta de un extravío.|Alta|
@@ -83,6 +88,12 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_BO_11_06 | El sistema deberá permitir la modificación de las ofertas|Alta|
 | RES_RF_BO_11_07 | El sistema deberá permitir la activar y desactivar los paquetes|Alta|
 | RES_RF_BO_11_08 | El sistema deberá permitir activar y desactivar las ofertas|Alta|
+| RES_RF_BO_16_01 | El sistema deberá permitir el acceso a los reclamos generados| Alta |
+| RES_RF_BO_16_02 | El sistema deberá permitir a los administradores acceder a los datos del usuario| Alta |
+| RES_RF_BO_16_03 | El sistema deberá permitir a los administradores enviar respuesta a los reclamos realizados| Alta |
+| RES_RF_BO_16_04 | El sistema deberá permitir cargar un listado con los reclamos pendientes| Alta |
+| RES_RF_BO_16_05 | El sistema cambiara de forma automática el estado de un reclamo al ser gestionado | Alta |
+
 
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
@@ -103,6 +114,7 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_BO_24_10 | El sistema deberá permitir actualizar itinerarios| Alta | 
 | RES_RF_BO_24_11 | El sistema deberá permitir eliminar itinerarios| Alta | 
 | RES_RF_BO_24_12 | El sistema deberá permitir consultar itinerarios| Alta | 
+
 
 ### FrontOffice
 
@@ -128,3 +140,14 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_FO_09_03 | El sistema deberá modificar una reserva de cruceros | Alta |
 | RES_RF_FO_09_04 | El sistema deberá eliminar una reserva de cruceros | Alta |
 | RES_RF_FO_09_05 | El sistema deberá permitir consultar la disponibilidad actual existente de cruceros e itinerarios para el servicio de reservas | Alta |
+| RES_RF_FO_16_01 | El sistema deberá permitir la creación de un reclamo | Alta |
+| RES_RF_FO_16_02 | El sistema deberá permitir el registro de todos los datos del usuario en el reclamo tales como : Datos Personales, Tipo de reclamo y Descripción de la situación | Alta |
+| RES_RF_FO_16_03 | El sistema deberá generar un numero identificador del reclamo | Alta |
+| RES_RF_FO_16_04 | El sistema deberá permitir al usuario la consulta del estado actual de su reclamo| Alta |
+| RES_RF_FO_16_05 | El sistema deberá permitir al usuario ver un listado de sus reclamos| Alta |
+| RES_RF_FO_16_06 | El sistema deberá permitir al usuario ver la respuesta de su reclamo| Alta |
+| RES_RF_FO_16_07 | El sistema deberá permitir al usuario eliminar un reclamo que haya sido creado| Alta |
+| RES_RF_FO_16_08 | El sistema deberá permitir al usuario modificar un reclamo que haya sido creado| Alta |
+
+
+

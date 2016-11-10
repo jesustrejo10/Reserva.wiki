@@ -5714,7 +5714,7 @@ Este módulo se encarga de crear, consultar, modificar y eliminar las reservas d
 Este módulo se encarga de crear, consultar, modificar y eliminar las reservas de los cruceros.
 {|
 !Caso de Uso
-| RES_CU_FO_22_1 (Crear Reserva de Crucero)
+| RES_CU_FO_9_1 (Crear Reserva de Crucero)
 |-
 !colspan="2"|Precondiciones
 |-
@@ -5755,7 +5755,7 @@ Este módulo se encarga de crear, consultar, modificar y eliminar las reservas d
 
 {|
 !Caso de Uso
-| RES_CU_FO_22_2 (Consultar reserva de Cruceros)
+| RES_CU_FO_9_2 (Consultar reserva de Cruceros)
 |-
 !colspan="2"|Precondiciones
 |-
@@ -5791,7 +5791,7 @@ Este módulo se encarga de crear, consultar, modificar y eliminar las reservas d
 
 {|
 !Caso de Uso
-| RES_CU_FO_22_3 (Modificar reserva de crucero)
+| RES_CU_FO_9_3 (Modificar reserva de crucero)
 |-
 !colspan="2"|Precondiciones
 |-
@@ -5830,7 +5830,7 @@ Este módulo se encarga de crear, consultar, modificar y eliminar las reservas d
 
 {|
 !Caso de Uso
-| RES_CU_FO_22_4 (Eliminar reserva de Crucero)
+| RES_CU_FO_9_4 (Eliminar reserva de Crucero)
 |-
 !colspan="2"|Precondiciones
 |-

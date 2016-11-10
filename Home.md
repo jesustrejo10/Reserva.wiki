@@ -10,9 +10,9 @@
 | 2 |Módulo de |  |   |
 | 2 |Módulo de |  |   |
 | 2 |Módulo de |  |   |
-| 3 |Módulo para la gestión de rutas comerciales |  |   |
-| 3 |Módulo de |  |   |
-| 3 |Módulo de |  |   |
+| 3 |Módulo para la gestión de rutas comerciales. | Giovanni Falco | 3 |
+| 3 |Módulo para la gestión de rutas comerciales. | Daniel Moncada | 3 |
+| 3 |Módulo para la gestión de rutas comerciales. | Manuel Pimentel | 3 |
 | 4 |Módulo de gestión de vuelos. | Bryan Teixeira | 4  |
 | 4 |Módulo de gestión de vuelos. | Jeffrey Soares | 4  |
 | 4 |Módulo de gestión de vuelos. | Luis Rojas | 4  |

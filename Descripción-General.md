@@ -56,6 +56,8 @@ Este módulo se encarga de gestionar las ofertas y paquetes que serán ofrecidos
 
 •	Gestión de usuarios.
 
+Este módulo se encarga de crear, modificar, eliminar y consultar los usuarios del sistema. Adicionalmente permite activar e inactivar a un usuario, así como especificar su rol.
+
 •	Gestión de roles.
 
 •	Gestión de cruceros.

@@ -2291,6 +2291,105 @@ El actor ingresa al sistema
 |-
 |}
 
+
+{|
+!Caso de Uso
+|RES_CU_BO_13_9   (Asignar Privilegio)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber accedido al sistema como administrador.
+# Haber ingresado previamente el privilegio.
+# Haber ingresado el rol previamente
+
+
+
+|-
+!Condición Final del Éxito
+|Se asignó el Privilegio con éxito.
+|-
+!Condición Final de Fallo
+|No se pudo asignar el Privilegio.
+|-
+!Actor Primario
+|
+*Administrador.
+
+|-
+!Disparador 
+|El actor le da clic a la opción de asignar el Privilegio.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#	El actor ingresa al sistema
+#	El actor cliquea en la opción de Privilegios.
+#	El sistema muestra la opción asignar Privilegio.
+#	El actor selecciona el Rol y Privilegio y le da clic al botón asignar Privilegio. 
+#	El sistema asigna el Privilegio y envía un mensaje de éxito al actor. 
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+
+
+
+
+
+|-
+|}
+
+
+{|
+!Caso de Uso
+|RES_CU_BO_13_10   (Consultar Privilegio)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber ingresado previamente el privilegio.
+# Haber ingresado el rol previamente
+# Haber consultado el rol previamente
+# Haber ingresado el usuario previamente
+
+
+|-
+!Condición Final del Éxito
+|Se retornó los Privilegios del rol con éxito
+|-
+!Condición Final de Fallo
+|No se pudo retornar los Privilegios.
+|-
+!Actor Primario
+|
+*Cliente.
+
+|-
+!Disparador 
+|El actor le da clic a la opción de login.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+El actor ingresa al sistema
+#	El actor llena sus datos y da clic en login 
+#	El sistema consultara el rol y devolverá los privilegios que pertenecen a ese rol.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique el error y lo envíe nuevamente.
+# El actor corrige errores y reenvía los datos.
+# El sistema no consigue privilegios asociados a ese rol , sistema mandara un mensaje indicando que el rol no posee privilegios
+
+
+|-
+|}
+
 ==Modulo 14==
 === Módulo para la Gestión de Crucero ===
 Este módulo se encarga de crear, actualizar, eliminar y consultar (CRUD),tanto los cruceros como sus cabinas y camarotes. Además de gestionar un itinerario de viaje que tendrá un crucero determinado. 

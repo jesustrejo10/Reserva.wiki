@@ -2853,9 +2853,9 @@ Este es un módulo  que se basa en comentarios, calificaciones, opiniones, fotos
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
-1. Haber accedido al sistema como usuario.
-2. Haber creado una reserva en el Hotel que se desea reseñar.
-3. Haber confirmado una reserva en el Hotel que se desea reseñar.
+#1 Haber accedido al sistema como usuario.
+#2 Haber creado una reserva en el Hotel que se desea reseñar.
+#3 Haber confirmado una reserva en el Hotel que se desea reseñar.
 
 |-
 !Condición Final del Éxito
@@ -2874,19 +2874,19 @@ Este es un módulo  que se basa en comentarios, calificaciones, opiniones, fotos
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-1. El actor cliquea en el perfil del Hotel, agregar una revisión.
-2. El sistema muestra el formulario de crear una revisión.
-3. El actor llena los datos del formulario, puntea al Hotel, ingresa el comentario, le da clic al botón agregar revisión. 
-4. El sistema verifica la información del formulario, crea la revisión y envía un mensaje de éxito al actor. 
-5. El actor termina, y continúa navegando la página web.
+#1 El actor cliquea en el perfil del Hotel, agregar una revisión.
+#2 El sistema muestra el formulario de crear una revisión.
+#3 El actor llena los datos del formulario, puntea al Hotel, ingresa el comentario, le da clic al botón agregar revisión. 
+#4 El sistema verifica la información del formulario, crea la revisión y envía un mensaje de éxito al actor. 
+#5 El actor termina, y continúa navegando la página web.
 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-3.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
-4.1. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique error y lo envíe nuevamente.
-4.2. El actor corrige errores y reenvía el formulario.
+A-3.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+A-4.1. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique error y lo envíe nuevamente.
+A-4.2. El actor corrige errores y reenvía el formulario.
 
 |-
 |}

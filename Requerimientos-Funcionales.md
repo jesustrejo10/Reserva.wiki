@@ -104,6 +104,16 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
+| RES_RF_BO_06_01 | El sistema deberá agregar platos por vuelo asignado. | Alta |
+| RES_RF_BO_06_02 | El sistema deberá agregar bebidas por vuelo asignado. | Alta |
+| RES_RF_BO_06_03 | El sistema deberá agregar un plato nuevo a la lista de platos. | Media |
+| RES_RF_BO_06_04 | El sistema deberá agregar una bebida nueva a la lista de bebidas. | Media |
+| RES_RF_BO_06_05 | El sistema deberá modificar el estatus de los platos. | Alta |
+| RES_RF_BO_06_06 | El sistema deberá modificar el estatus de las bebidas. | Alta |
+| RES_RF_BO_06_07 | El sistema deberá consultar los platos. | Media |
+| RES_RF_BO_06_08 | El sistema deberá consultar las bebidas. | Media |
+| RES_RF_BO_06_09 | El sistema deberá consultar las comidas asignadas por vuelo. | Media |
+| RES_RF_BO_06_10 | El sistema deberá consultar los vuelos que no tienen asignada ninguna comida. | Media |
 
 ####Módulo 7 Modulo para la gestion de extravo de equipaje. 
 
@@ -237,6 +247,5 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_FO_16_06 | El sistema deberá permitir al usuario ver la respuesta de su reclamo| Alta |
 | RES_RF_FO_16_07 | El sistema deberá permitir al usuario eliminar un reclamo que haya sido creado| Alta |
 | RES_RF_FO_16_08 | El sistema deberá permitir al usuario modificar un reclamo que haya sido creado| Alta |
-
 
 

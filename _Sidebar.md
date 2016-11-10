@@ -113,32 +113,6 @@
    + [Estándares][estandares]
 * [Diagrama-ER][diagramaerdas]
 * [Diagrama de Clases][diagramaclasedas]
-* [BackOffice][backCL]
-   + [MODULO 1][diagramaclasemodulo1]
-   + [MODULO 2][diagramaclasemodulo2]
-   + [MODULO 3][diagramaclasemodulo3]
-   + [MODULO 4][diagramaclasemodulo4]
-   + [MODULO 5][diagramaclasemodulo5]
-   + [MODULO 6][diagramaclasemodulo6]
-   + [MODULO 7][diagramaclasemodulo7]
-   + [MODULO 8][diagramaclasemodulo8]
-   + [MODULO 9][diagramaclasemodulo9]
-   + [MODULO 10][diagramaclasemodulo10]
-   + [MODULO 11][diagramaclasemodulo11]
-   + [MODULO 12][diagramaclasemodulo12]
-   + [MODULO 13][diagramaclasemodulo13]
-   + [MODULO 14][diagramaclasemodulo14]
-* [FrontOffice][frontCL]
-   + [MODULO 1][diagramaclasemodulo1F]
-   + [MODULO 2][diagramaclasemodulo2F]
-   + [MODULO 3][diagramaclasemodulo3F]
-   + [MODULO 4][diagramaclasemodulo4F]
-   + [MODULO 5][diagramaclasemodulo5F]
-   + [MODULO 6][diagramaclasemodulo6F]
-   + [MODULO 7][diagramaclasemodulo7F]
-   + [MODULO 8][diagramaclasemodulo8F]
-   + [MODULO 9][diagramaclasemodulo9F]
-   + [MODULO 10][diagramaclasemodulo10F]
 * [Diagrama de Secuencia][diagramasecuenciadas]
 * [BackOffice][backS]
    + [MODULO 1][diagramasecuenciamodulo1]
@@ -274,37 +248,6 @@
 [estandares]:https://github.com/jesustrejo10/Reserva/wiki/Calidad#est%C3%A1ndares
 [diagramaerdas]:https://github.com/jesustrejo10/Reserva/wiki/Diagrama-ER
 [diagramaclasedas]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases
-
-[backCL]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#backoffice
-
-[diagramaclasemodulo1]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-1
-[diagramaclasemodulo2]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-2
-[diagramaclasemodulo3]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-3
-[diagramaclasemodulo4]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-4
-[diagramaclasemodulo5]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-5
-[diagramaclasemodulo6]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-6
-[diagramaclasemodulo7]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-7
-[diagramaclasemodulo8]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-8
-[diagramaclasemodulo9]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-9
-[diagramaclasemodulo10]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-10
-[diagramaclasemodulo11]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-11
-[diagramaclasemodulo12]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-12
-[diagramaclasemodulo13]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-13
-[diagramaclasemodulo14]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-14
-
-[frontCL]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#frontoffice
-
-[diagramaclasemodulo1F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-1-1
-[diagramaclasemodulo2F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-2-1
-[diagramaclasemodulo3F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-3-1
-[diagramaclasemodulo4F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-4-1
-[diagramaclasemodulo5F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-5-1
-[diagramaclasemodulo6F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-6-1
-[diagramaclasemodulo7F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-7-1
-[diagramaclasemodulo8F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-8-1
-[diagramaclasemodulo9F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-9-1
-[diagramaclasemodulo10F]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Clases#modulo-10-1
-
 
 
 

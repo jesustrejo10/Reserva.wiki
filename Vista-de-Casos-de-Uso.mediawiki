@@ -2065,7 +2065,7 @@ Este módulo se encarga de la creación, modificación, eliminación y visualiza
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#1. El actor llena los campos solicitados para el registro
+1. El actor llena los campos solicitados para el registro
 #2. El actor hace click en el botón “Crear Usuario” para enviar los datos
 #3. El sistema valida los campos y verifica que el usuario no exista en BD
 #4. El sistema realiza la inserción de los datos en la DB

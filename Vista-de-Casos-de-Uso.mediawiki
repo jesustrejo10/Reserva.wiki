@@ -295,8 +295,212 @@ Este módulo se encarga del
 
 
 ==Módulo 7==
-=== Módulo para la ===
-Este módulo se encarga del 
+=== Módulo para la gestión de extravío de equipaje.===
+Este módulo se encarga de solventar los extravíos de equipaje.
+
+{|
+!Caso de Uso
+|RES_CU_BO_07_1 (Agregar extravío de equipaje)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber accedido al sistema como operador.
+# Haber recibido un reclamo de tipo extravío de equipaje.
+|-
+!Condición Final del Éxito
+| El extravío se creó con éxito.
+|-
+!Condición Final de Fallo
+| El extravío no se pudo crear.
+|-
+!Actor Primario
+|
+*Operador.
+|-
+!Disparador 
+| El actor le da clic al botón de agregar extravío.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor cliquea en el perfil de extravío de equipaje, el botón agregar un extravío.
+#El actor usa un método, para extraer los datos del formulario de los reclamos de tipo equipaje, y cargarlos en una tabla, cliqueando en cargar extravío.
+#El sistema verifica la información del formulario, crea el extravío de equipaje y envía un mensaje de éxito al actor.
+ |-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+3.1. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique error y lo envíe nuevamente.
+|-
+|}
+
+{|
+!Caso de Uso
+|RES_CU_BO_07_2 (Modificar extravío de equipaje)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber accedido al sistema como operador.
+# Haber creado un extravío de equipaje.
+|-
+!Condición Final del Éxito
+| El extravío se modificó con éxito.
+|-
+!Condición Final de Fallo
+| El extravío no se pudo modificar.
+|-
+!Actor Primario
+|
+*Operador.
+|-
+!Disparador 
+| El actor le da clic al botón de modificar extravío de equipaje.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor cliquea en el perfil de extravío de equipaje, el botón editar un extravío.
+#El sistema muestra el formulario de editar un extravío.
+ #El actor modifica los datos del formulario, da clic al botón editar extravío.
+ |-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+3.1. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique error y lo envíe nuevamente.
+|-
+|}
+
+{|
+!Caso de Uso
+|RES_CU_BO_07_3 (Consultar extravío de equipaje)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber accedido al sistema como operador.
+# Haber creado un extravío de equipaje.
+|-
+!Condición Final del Éxito
+| Consultar un extravío de equipaje con éxito.
+|-
+!Condición Final de Fallo
+| No se pudo consultar el extravío de equipaje.
+|-
+!Actor Primario
+|
+*Operador.
+|-
+!Disparador 
+| El actor le da clic al botón de Consultar extravío de equipaje.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor ingresa en el perfil de extravío de equipaje.
+#El actor ingresa en la tabla que contiene todos los extravíos.
+#El actor realiza una búsqueda en el campo Buscar.
+#El actor da clic en el botón de Consultar extravío.
+#La página muestra el resultado de la búsqueda
+#El actor hace clic en Observar extravío.
+#La página muestra los datos de ese extravío.
+ |-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2.1. El actor le da clic al botón de atrás y regresa a la vista anterior. 
+4.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+7.1. La página no puede mostrar el extravío y muestra de un mensaje de error.
+|-
+|}
+
+{|
+!Caso de Uso
+|RES_CU_BO_07_4 (Eliminar extravío de equipaje)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber accedido al sistema como operador.
+# Haber creado un extravío de equipaje.
+|-
+!Condición Final del Éxito
+| Eliminar un extravío de equipaje con éxito.
+|-
+!Condición Final de Fallo
+| No se pudo eliminar el extravío de equipaje.
+|-
+!Actor Primario
+|
+*Operador.
+|-
+!Disparador 
+| El actor le da clic al botón de Eliminar extravío de equipaje.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El actor ingresa en el perfil del extravío de equipaje.
+#El actor ingresa en la tabla que contiene todos los extravíos.
+#El actor realiza una búsqueda en el campo buscar.
+#El actor da clic en un botón de Eliminar extravío.
+#La página muestra un mensaje de confirmación.
+#El actor cliquea en Aceptar.
+#La página elimina el extravío y muestra mensaje de éxito de eliminación.
+ |-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2.1. El actor le da clic al botón de atrás y regresa a la vista anterior. 
+4.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+7.1.  La página no puede eliminar el extravío y muestra de un mensaje de error.
+|-
+|}
+
+{|
+!Caso de Uso
+|RES_CU_BO_07_5 (Cambiar Status de equipaje)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber accedido al sistema como operador.
+#Haber creado un extravío de equipaje.
+#Haber accedido al perfil de modificar un extravío de equipaje.
+|-
+!Condición Final del Éxito
+| Status de equipaje cambiado con éxito.
+|-
+!Condición Final de Fallo
+| No se pudo modificar el status del equipaje.
+|-
+!Actor Primario
+|
+*Operador.
+|-
+!Disparador 
+| El actor le da clic al botón de modificar status.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor ingresa en el perfil de extravío de equipaje.
+#El actor ingresa en la tabla que contiene todos los extravíos.
+#El actor cliquea en el icono del status, para modificar el valor del mismo.
+#La página muestra un mensaje de confirmación.
+#El actor cliquea en Aceptar.
+#La página modifica el status con éxito.
+ |-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2.1. El actor puede regresar a la vista anterior. 
+|-
+|}
+
 
 
 ==Módulo 8==

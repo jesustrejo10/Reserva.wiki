@@ -300,6 +300,48 @@ Este módulo se encarga de la gestión de boletos en su totalidad.
 |-
 |}
 
+{|
+!Caso de Uso
+|RES_CU_BO_5_2 (Consultar Boleto)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. El actor debe haber accedido al sistema como usuario.
+#2. El boleto en cuestión debe existir en el sistema previamente.
+|-
+!Condición Final del Éxito
+|Se visualizan los detalles del boleto
+|-
+!Condición Final de Fallo
+|La visualización de los detalles del boleto no pudo proceder.
+|-
+!Actor Primario
+|
+*Administrador.
+*Operador.
+|-
+!Disparador 
+|Seleccionar el botón de consulta de boleto
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor selecciona consulta de boleto dentro de la pestaña de vuelos.
+#2. El sistema indica los parámetros necesarios para la búsqueda del boleto (tanto el nombre y apellido del pasajero, como el código de boleto/reserva.
+#3. El actor procede a ingresar los datos solicitados.
+#4. El sistema procede a la verificación de los datos, y muestra el detalle del boleto incluyendo fechas de partida y de llegada, origen y destino, hora de vuelo, vuelo, entre otros. 
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#1.1 El usuario presiona el botón cancelar, por ende el caso de uso termina.
+#3.1 Omisión de un parámetro obligatorio, se despliega un mensaje de error, regresar al paso 3.
+#3.2 El usuario introduce un valor incorrecto, se despliega un mensaje de error, volver al paso 3.
+#4.1 No coinciden los parámetros de búsqueda con algún boleto en la base de datos, se despliega un mensaje de error, el caso de uso termina.
+|-
+|}
+
 
 ==Módulo 6==
 === Módulo para la ===
@@ -343,8 +385,8 @@ Este módulo se encarga del
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-2.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
-3.1. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique error y lo envíe nuevamente.
+#2.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+#3.1. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique error y lo envíe nuevamente.
 |-
 |}
 

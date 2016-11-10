@@ -11,7 +11,6 @@
    + [Funciones del Producto][funciones]
    + [Características del Usuario][caracteristicas]
    + [Restricciones][restricciones]
-   + [Suposiciones y Dependencias][asunciones]
 * [Requerimientos Funcionales][requerimientos]
    + [Especificación de Estándar][estandar]
    + [BackOffice][back]

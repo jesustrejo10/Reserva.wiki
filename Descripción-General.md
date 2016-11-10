@@ -1,15 +1,15 @@
 ###Perspectiva del Producto
 ====
 
-**RESERVA** es un sistema que optimizará la gestión de reservas de vuelos, cruceros, habitaciones, y restaurant por medio de dos aplicaciones: El BackOffice, que se encargará de las funcionalidades administrativas de la parte de Línea Aérea, gestión de Cruceros y algunos rubros necesarios para los viajes como gestión de pérdida de equipaje, hoteles, automóviles, restaurantes y  paquetes turísticos; Y el FrontOffice que facilitará, a través de una página web, todo lo relacionado con reservas de vuelos y cruceros, un apartado para diarios de viajes, y las reservas pertinentes a hoteles, automóviles, restaurantes.
+**RESERVA** es un sistema que optimizará la gestión de reservas de vuelos, cruceros, habitaciones, y restaurante por medio de dos aplicaciones: El BackOffice, que se encargará de las funcionalidades administrativas de la parte de Línea Aérea, gestión de Cruceros y algunos rubros necesarios para los viajes como gestión de pérdida de equipaje, hoteles, automóviles, restaurantes y  paquetes turísticos; Y el FrontOffice que facilitará, a través de una página web, todo lo relacionado con reservas de vuelos y cruceros, un apartado para diarios de viajes, y las reservas pertinentes a hoteles, automóviles, restaurantes.
 
 
 ###Funciones del Producto
 ====
 
-**CADA EQUIPO DEBE AGREGAR UNA PEQUEÑA REFERENCIA QUE DEFINA Y CARACTERICE  SU MÓDULO.**
 
-**BackOffice**: sistema encargado de proporcionar apoyo a la gestión administrativa de una agencia de viajes.
+
+**BackOffice: sistema encargado de proporcionar apoyo a la gestión administrativa de una agencia de viajes.**
 
 •	Módulo de ingreso, seguridad y landing page.
 
@@ -65,7 +65,7 @@ Este modulo se encarga de la gestión de roles. Crear, modificar, eliminar, cons
 
 Este módulo se encarga de crear, actualizar, eliminar y consultar (CRUD), tanto los cruceros como sus cabinas y camarotes. Además también se encarga de gestionar un itinerario de viaje que tendrá un crucero determinado, que incluye las rutas que ejecutará entre unas fechas determinadas. Los actores involucrados son el Administrador y el Cargador.
 
-**FrontOffice:** Aplicación Web por medio de la cual los clientes interactúan con los servicios ofrecidos por la empresa
+**FrontOffice: Aplicación Web por medio de la cual los clientes interactúan con los servicios ofrecidos por la empresa**
 
 •	Registro de usuario, autentificación y recuperación de clave.
 

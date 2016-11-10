@@ -71,7 +71,9 @@ Este módulo se encarga de crear, actualizar, eliminar y consultar (CRUD), tanto
 
 Este módulo se encargará de controlar el registro de los usuarios, así como de permitirles ingresar al portal con una sesión propia. Además podrá recuperar su contraseña, introduciendo su correo electrónico o respondiendo a su pregunta secreta. 
 
-•	Modulo para la búsqueda y compra de boletos.
+•	Modulo para la búsqueda y reserva de boletos.
+
+Se encarga de realizar la búsqueda y reserva de boletos aéreos del cliente. Entre sus funcionalidades se encuentra: consultar la disponibilidad de boletos disponibles según la modalidad de viaje que el cliente prefiera, la recolección de datos de los boletos y seguimiento de los boletos reservados.
 
 •	Modulo de gestión de reclamos.
 

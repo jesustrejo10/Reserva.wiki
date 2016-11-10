@@ -2536,7 +2536,7 @@ Este módulo se encarga de la planificación de vacaciones..........
 
 {|
 !Caso de Uso
-|RES_CU_17_2 Consultar Itinerario
+|RES_CU_17_2 (Consultar Itinerario)
 |-
 !colspan="2"|Precondiciones
 |-
@@ -2552,7 +2552,7 @@ Este módulo se encarga de la planificación de vacaciones..........
 |-
 !Actor Primario
 |
-*Cliente.
+Cliente.
 |-
 !Disparador 
 |El Usuario selecciona Destino y luego Fecha
@@ -2570,7 +2570,7 @@ Este módulo se encarga de la planificación de vacaciones..........
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-#1 El Usuario no posee ninguna reserva el sisma le indicara que no posee ninguna reserva por lo tanto no podrá realizar un itinerario.
+#1 El Usuario no posee ninguna reserva el sistema le indicara que no posee ninguna reserva por lo tanto no podrá realizar un itinerario.
 
 |-
 |}

@@ -276,31 +276,6 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_FO_06_04 | El sistema deberá permitir la consulta de las reservas de automóviles del cliente | Alta | 
 | RES_RF_FO_06_05 | El sistema deberá permitir la consulta de disponibilidad de automóviles | Alta |
 
-####Módulo 7
-
-|  Identificador    |      Requerimiento      |     Prioridad     |
-|:-----------------:|:-----------------------:|:-----------------:|
-
-| RES_RF_FO_07_01 | El sistema deberá permitir ver la lista de habitaciones por hotel | Alta |
-| RES_RF_FO_07_02 | El sistema deberá permitir ver una clasificación o tipo de habitación para ver su detalle | Alta |
-| RES_RF_FO_07_03 | El sistema deberá permitir realizar una reserva de habitación. | Alta |
-| RES_RF_FO_07_04 | El sistema deberá permitir ver su historial de reservas. | Alta |
-| RES_RF_FO_07_05 | El sistema deberá permitir modificar alguna reserva realizada. | Alta |
-| RES_RF_FO_07_06 | El sistema deberá permitir desactivar alguna reserva realizada. | Alta |
-| RES_RF_FO_07_07 | El sistema deberá permitir calificar alguna reserva realizada. | Alta |
-| RES_RF_FO_07_08 | El sistema deberá permitir hacer alguna observación de alguna reserva realizada. | Alta |
-| RES_RF_FO_07_09 | El sistema deberá permitir eliminar alguna reserva realizada. | Alta |
-| RES_RF_FO_07_10 | El sistema deberá permitir ver los tipos de habitaciones. | Alta |
-| RES_RF_FO_07_11 | El sistema deberá permitir crear tipos de habitaciones. | Alta |
-| RES_RF_FO_07_12 | El sistema deberá permitir modificar tipos de habitaciones. | Alta |
-| RES_RF_FO_07_13 | El sistema deberá permitir desactivar tipos de habitaciones. | Alta |
-| RES_RF_FO_07_14 | El sistema deberá permitir eliminar tipos de habitaciones. | Alta |
-| RES_RF_FO_07_15 | El sistema deberá permitir ver las habitaciones a un hotel. | Alta |
-| RES_RF_FO_07_16 | El sistema deberá permitir crear habitaciones a un hotel. | Alta |
-| RES_RF_FO_07_17 | El sistema deberá permitir modificar habitaciones a un hotel. | Alta |
-| RES_RF_FO_07_18 | El sistema deberá permitir desactivar habitaciones a un hotel. | Alta |
-| RES_RF_FO_07_19 | El sistema deberá permitir eliminar habitaciones a un hotel. | Alta |
-
 ####Módulo 9
 
 |  Identificador    |      Requerimiento      |     Prioridad     |

@@ -34,7 +34,7 @@
 
 ##Modulo 8
 ### Módulo de gestión de vehículos por ciudad 
-(http://i.imgur.com/uzlrvsS.png) ](http://i.imgur.com/uzlrvsS.png)
+[ ![Diagrama Secuencia M08] (http://i.imgur.com/uzlrvsS.png) ](http://i.imgur.com/uzlrvsS.png)
 
 ##Modulo 9
 ### Módulo de 

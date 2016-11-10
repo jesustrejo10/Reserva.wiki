@@ -4069,10 +4069,11 @@ Este módulo se encarga de los reclamos que se presenten en el portal
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-# 1.El Cliente selecciona la opción Gestión de Reclamos -> Crear Reclamo
-# 2.El sistema despliega la interfaz de Generación de Reclamo.
-# 3.El Cliente ingresa los datos para crear el reclamo (Numero de reserva, datos de reserva, descripción del reclamo).
-# 4.El usuario presiona la opción enviar, el sistema valida que todos los campos del formulario están llenos, se genera el código identificador del reclamo y  se registra el reclamo El caso de uso termina.|-
+#1 El Cliente selecciona la opción Gestión de Reclamos -> Crear Reclamo
+#2 El sistema despliega la interfaz de Generación de Reclamo.
+#3 El Cliente ingresa los datos para crear el reclamo (Numero de reserva, datos de reserva, descripción del reclamo).
+#4 El usuario presiona la opción enviar, el sistema valida que todos los campos del formulario están llenos, se genera el código identificador del reclamo y  se registra el reclamo El caso de uso termina.
+|-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|

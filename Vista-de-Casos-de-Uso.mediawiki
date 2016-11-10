@@ -290,8 +290,306 @@ Este módulo se encarga del
 
 
 ==Módulo 6==
-=== Módulo para la ===
-Este módulo se encarga del 
+=== Módulo para la gestión de comidas y bebidas por vuelo ===
+Este módulo se encarga de asignar comidas y bebidas a los distintos vuelos en base al tiempo del mismo.
+
+{|
+!Caso de Uso
+|RES_CU_BO_06_1 (Agregar plato al vuelo)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#  El actor debe haber accedido al sistema como usuario.
+#  Debe existir algún vuelo.
+
+|-
+!Condición Final del Éxito
+|Se agregan platos al vuelo.
+|-
+!Condición Final de Fallo
+|No se agregan platos al vuelo.
+|-
+!Actor Primario
+|
+*Administrador.
+*Cargador.
+|-
+!Disparador 
+|Seleccionar la opción “Gestión de comidas” →”Agregar por vuelo”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#	El actor selecciona un vuelo dentro de la pestaña de Gestión de Comida/Agregar por vuelo.
+#	El sistema indica las características especificas del vuelo (hora de salida, hora de llegada, cuantas comidas se tienen que asignar para ese vuelo, cantidad de platos por vuelo por clase).
+#	El actor procede a seleccionar cuales son las comidas a asignar.
+#	El sistema procede a la verificación total de platos seleccionados y esta concuerde con la cantidad de platos por vuelo por clase.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# 1-A El usuario presiona el botón cancelar, por ende el caso de uso termina.
+# 4-A No coinciden la cantidad de platos seleccionados con la cantidad de platos por vuelos por clase.
+
+
+|-
+|}
+
+
+{|
+!Caso de Uso
+|RES_CU_BO_06_2 (Agregar bebida al vuelo)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#  El actor debe haber accedido al sistema como usuario.
+#  Debe existir algún vuelo.
+
+|-
+!Condición Final del Éxito
+|Se agregan bebidas al vuelo.
+|-
+!Condición Final de Fallo
+|No se agregan bebidas al vuelo.
+|-
+!Actor Primario
+|
+*Administrador.
+*Cargador.
+|-
+!Disparador 
+|Seleccionar la opción “Gestión de comidas” →”Agregar por vuelo”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#	El actor selecciona un vuelo dentro de la pestaña de Gestión de Comida/Agregar por vuelo.
+#	El sistema indica las características especificas del vuelo (hora de salida, hora de llegada, cuantas comidas se tienen que asignar para ese vuelo, cantidad de platos por vuelo por clase).
+#	El actor procede a seleccionar cuales son las bebidas a asignar.
+#	El sistema procede a la verificación total de las bebidas seleccionadas.
+
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# 1-A El usuario presiona el botón cancelar, por ende el caso de uso termina.
+# 4-A No coinciden la cantidad de bebidas seleccionadas con la cantidad de bebidas por vuelos por clase.
+
+
+|-
+|}
+
+
+{|
+!Caso de Uso
+|RES_CU_BO_06_3 (Agregar plato nuevo)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#  El actor debe haber accedido al sistema como usuario.
+
+|-
+!Condición Final del Éxito
+|Se agrega un plato nuevo a la lista de comidas.
+|-
+!Condición Final de Fallo
+|Agregar un plato nuevo no se pudo proceder.
+|-
+!Actor Primario
+|
+*Administrador.
+
+|-
+!Disparador 
+|Seleccionar la opción de “Gestión de comidas” →”Administrar”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#	El actor selecciona la pestaña de Gestión de Comida/Administrar.
+#	El sistema muestra los formularios a llenar.
+#	El sistema inserta el nuevo plato en la base de datos.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# 1-A El usuario presiona el botón cancelar, por ende el caso de uso termina.
+# 2-A Omisión de un parámetro obligatorio, se despliega un mensaje de error, regresar al paso 2.
+
+|-
+|}
+
+{|
+!Caso de Uso
+|RES_CU_BO_06_4 (Agregar bebida nueva)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#  El actor debe haber accedido al sistema como usuario.
+
+|-
+!Condición Final del Éxito
+| Se agrega una nueva bebida a la lista de bebidas.
+|-
+!Condición Final de Fallo
+| Agregar una bebida nueva no se pudo proceder.
+|-
+!Actor Primario
+|
+*Administrador.
+
+|-
+!Disparador 
+|Seleccionar la opción de “Gestión de comidas” →”Administrar”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#	El actor selecciona la pestaña de Gestión de Comida/Administrar.
+#	El sistema muestra los formularios a llenar.
+#	El sistema inserta la nueva bebida en la base de datos.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# 1-A El usuario presiona el botón cancelar, por ende el caso de uso termina.
+# 2-A Omisión de un parámetro obligatorio, se despliega un mensaje de error, regresar al paso 2.
+
+|-
+|}
+
+
+
+
+
+
+
+{|
+!Caso de Uso
+|RES_CU_BO_06_5 (Modificar plato)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#  El actor debe haber accedido al sistema como usuario.
+#  El plato en cuestión debe existir en el sistema previamente.
+|-
+!Condición Final del Éxito
+| Se modifica el estatus del plato.
+|-
+!Condición Final de Fallo
+| Modificar el plato no pudo proceder.
+|-
+!Actor Primario
+|
+*Administrador.
+
+|-
+!Disparador 
+|Seleccionar la opción de “Gestión de comidas” →”Administrar”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#	El actor selecciona la pestaña de Gestión de Comida/Administrar.
+#	El actor selecciona el plato a modificar y cambia el estatus.
+#          El sistema actualiza el estatus del plato en la base de datos.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# 1-A El usuario presiona el botón cancelar, por ende el caso de uso termina.
+
+|-
+|}
+
+
+{|
+!Caso de Uso
+|RES_CU_BO_06_6 (Modificar bebida)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#  El actor debe haber accedido al sistema como usuario.
+#  La bebida en cuestión debe existir en el sistema previamente.
+|-
+!Condición Final del Éxito
+| Se modifica el estatus de la bebida.
+|-
+!Condición Final de Fallo
+| Modificar la bebida no pudo proceder.
+|-
+!Actor Primario
+|
+*Administrador.
+
+|-
+!Disparador 
+|Seleccionar la opción de “Gestión de comidas” →”Administrar”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#	El actor selecciona la pestaña de Gestión de Comida/Administrar.
+#	El actor selecciona la bebida a modificar y cambia el estatus.
+#          El sistema actualiza el estatus de la bebida en la base de datos.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# 1-A El usuario presiona el botón cancelar, por ende el caso de uso termina.
+
+|-
+|}
+
+
+{|
+!Caso de Uso
+|RES_CU_BO_06_7 (Consultar comidas de vuelo)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#  El actor debe haber accedido al sistema como usuario.
+
+|-
+!Condición Final del Éxito
+| Se consulta la base de datos.
+|-
+!Condición Final de Fallo
+| La consulta no pudo proceder.
+|-
+!Actor Primario
+|
+*Administrador.
+
+|-
+!Disparador 
+|Seleccionar la opción de “Gestión de comidas” →”Consultar”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#	El actor selecciona la pestaña de Gestión de Comida/Consultar.
+#	El sistema muestra los vuelos con sus comidas disponibles.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# 1-A El usuario presiona el botón cancelar, por ende el caso de uso termina.
+
+|-
+|}
+
 
 
 ==Módulo 7==

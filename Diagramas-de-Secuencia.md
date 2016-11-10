@@ -27,7 +27,7 @@
 ##Modulo 6
 ### Módulo de gestion de comidas y bebidas por vuelo
 
-[ ![Diagrama Caso de Uso M06] (http://i.imgur.com/2UcGZ2p.png) ](http://i.imgur.com/2UcGZ2p.png)
+[ ![Diagrama Caso de Uso M06] (http://i.imgur.com/fWKkVzd.png) ](http://i.imgur.com/fWKkVzd.png)
 
 ##Modulo 7
 ### Módulo de gestión de extravío de equipaje.

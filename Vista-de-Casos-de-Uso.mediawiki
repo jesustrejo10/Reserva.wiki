@@ -5424,7 +5424,7 @@ Este módulo se encarga de realizar la reserva de una habitación de hotel. Sus 
 *Usuario.
 |-
 !Disparador 
-|El actor le da clic al botón de consultar estadíesticas.
+|El actor le da clic al botón de consultar estadísticas.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-

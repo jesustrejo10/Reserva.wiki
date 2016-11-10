@@ -102,7 +102,9 @@
 ### Módulo de 
 
 ##Modulo 2
-### Módulo de 
+### Módulo para la busqueda y reserva de boletos
+[ ![Diagrama Secuencia M2] (http://i.imgur.com/tWs4mzg.png)
+
 
 ##Modulo 3
 ### Módulo de 

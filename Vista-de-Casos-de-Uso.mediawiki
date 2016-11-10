@@ -63,7 +63,7 @@ Este módulo se encarga del registro de vuelos con sus respectivas escalas y con
 
 {|
 !Caso de Uso
-|CU_B0_4_1 (Agregar Vuelo)
+|RES_CU_B0_4_1 (Agregar Vuelo)
 |-
 !colspan="2"|Precondiciones
 |-
@@ -110,7 +110,7 @@ Este módulo se encarga del registro de vuelos con sus respectivas escalas y con
 
 {|
 !Caso de Uso
-|CU_B0_4_2 (Modificar Vuelo).
+|RES_CU_B0_4_2 (Modificar Vuelo).
 |-
 !colspan="2"|Precondiciones
 |-
@@ -158,7 +158,7 @@ Este módulo se encarga del registro de vuelos con sus respectivas escalas y con
 
 {|
 !Caso de Uso
-|CU_B0_4_3 (Eliminar Vuelo).
+|RES_CU_B0_4_3 (Eliminar Vuelo).
 |-
 !colspan="2"|Precondiciones
 |-
@@ -202,7 +202,7 @@ Este módulo se encarga del registro de vuelos con sus respectivas escalas y con
 
 {|
 !Caso de Uso
-|CU_B0_4_4 (Consultar Vuelo).
+|RES_CU_B0_4_4 (Consultar Vuelo).
 |-
 !colspan="2"|Precondiciones
 |-

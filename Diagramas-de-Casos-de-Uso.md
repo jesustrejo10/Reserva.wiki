@@ -113,7 +113,7 @@ Ese link es el que copiaran tal cual en donde va el URL q aparece al editar el w
 ### Módulo de 
 
 ##Modulo 8
-### Módulo de 
+### Módulo para la gestión de reserva de un restaurante.
 
 ##Modulo 9
 ### Módulo para la gestión de reserva de cruceros.

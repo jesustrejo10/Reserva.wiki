@@ -80,6 +80,14 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_BO_07_02 | El sistema deberá permitir la eliminación de un extravío.|Alta|
 | RES_RF_BO_07_03 | El sistema deberá permitir la consulta de un extravío.|Alta|
 | RES_RF_BO_07_04 | El sistema deberá permitir la modificación de un extravío.|Alta|
+| RES_RF_BO_08_01 | El sistema deberá permitir la creación de un Automóvil.|Alta|
+| RES_RF_BO_08_02 | El sistema deberá permitir la modificación de un Automóvil.|Alta|
+| RES_RF_BO_08_03 | El sistema deberá permitir la consulta de un Automóvil.|Alta|
+| RES_RF_BO_08_04 | El sistema deberá permitir insertar reservas de automóviles por fecha.|Alta|
+| RES_RF_BO_08_05 | El sistema deberá listar vehículos.|Media|
+| RES_RF_BO_08_06 | El sistema deberá permitir la modificación de la disponibilidad del vehículo(activar).
+|Alta|
+| RES_RF_BO_08_07 |El sistema deberá permitir la modificación de la disponibilidad de vehículo(desactivar).|Alta|
 | RES_RF_BO_11_01 | El sistema deberá permitir la creación de nuevos paquetes|Alta|
 | RES_RF_BO_11_02 | El sistema deberá permitir la creación de nuevas ofertas|Alta|
 | RES_RF_BO_11_03 | El sistema deberá permitir la consulta de los paquetes|Alta|

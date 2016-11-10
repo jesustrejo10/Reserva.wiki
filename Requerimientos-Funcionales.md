@@ -77,6 +77,7 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_BO_03_02 | El sistema deberá permitir al usuario la modificación de rutas comerciales. |Alta|
 | RES_RF_BO_03_03 | El sistema deberá permitir al usuario la activación de rutas comerciales. |Alta|
 | RES_RF_BO_03_04 | El sistema deberá permitir al usuario la inactivación de rutas comerciales. |Alta|
+| RES_RF_BO_03_05 | El sistema deberá permitir la visualización de rutas comerciales. |Alta|
 
 ####Módulo 4
 

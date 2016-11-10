@@ -63,7 +63,7 @@ Este módulo se encarga del registro de vuelos con sus respectivas escalas y con
 
 {|
 !Caso de Uso
-|RES_CU_B0_4_1 (Agregar Vuelo)
+|CU_B0_4_1 (Agregar Vuelo)
 |-
 !colspan="2"|Precondiciones
 |-
@@ -110,7 +110,7 @@ Este módulo se encarga del registro de vuelos con sus respectivas escalas y con
 
 {|
 !Caso de Uso
-|RES_CU_B0_4_2 (Modificar Vuelo).
+|CU_B0_4_2 (Modificar Vuelo).
 |-
 !colspan="2"|Precondiciones
 |-
@@ -158,7 +158,7 @@ Este módulo se encarga del registro de vuelos con sus respectivas escalas y con
 
 {|
 !Caso de Uso
-|RES_CU_B0_4_3 (Eliminar Vuelo).
+|CU_B0_4_3 (Eliminar Vuelo).
 |-
 !colspan="2"|Precondiciones
 |-
@@ -202,7 +202,7 @@ Este módulo se encarga del registro de vuelos con sus respectivas escalas y con
 
 {|
 !Caso de Uso
-|RES_CU_B0_4_4 (Consultar Vuelo).
+|CU_B0_4_4 (Consultar Vuelo).
 |-
 !colspan="2"|Precondiciones
 |-
@@ -255,9 +255,46 @@ Este módulo se encarga del
 
 
 ==Módulo 7==
-=== Módulo para la ===
+=== Módulo para la gestión de extravío de equipaje.  ===
 Este módulo se encarga del 
 
+{|
+!Caso de Uso
+|RES_CU_BO_07_1 (Agregar extravío de equipaje)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Haber accedido al sistema como operador.
+#2. Haber recibido un reclamo de tipo extravío de equipaje.
+|-
+!Condición Final del Éxito
+|El extravío se creó con éxito.
+|-
+!Condición Final de Fallo
+|El extravío no se pudo crear.
+|-
+!Actor Primario
+|
+*Operador.
+|-
+!Disparador 
+|El actor le da clic al botón de agregar extravío.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor cliquea en el perfil de extravío de equipaje, el botón agregar un extravío.
+#2. El actor usa un método, para extraer los datos del formulario de los reclamos de tipo equipaje, y cargarlos en una tabla, cliqueando en cargar extravío.
+#3. El sistema verifica la información del formulario, crea el extravío de equipaje y envía un mensaje de éxito al actor. 
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#2.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+#3.1. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique error y lo envíe nuevamente.
+|-
+|}
 
 ==Módulo 8==
 === Módulo para la ===
@@ -275,264 +312,8 @@ Este módulo se encarga del
 
 
 ==Módulo 11==
-=== Módulo para la gestión de ofertas y paquetes ===
-Este módulo se encarga de la consulta, modificación, activación y desactivación de las ofertas y paquetes
-{|
-!Caso de Uso
-| RES_CU_BO_11_1 (Crear Paquete)
-|-
-!colspan="2"|Precondiciones
-|-
-|colspan="2"|
-#1. El usuario ingreso al sistema e inicio sesión.
-#2. El usuario selecciona la opción para crear un paquete.
-|-
-!Condición Final del Éxito
-| Se ha creado un paquete.
-|-
-!Condición Final de Fallo
-|No se crea el paquete.
-|-
-!Actor Primario
-|
-*Administrador.
-*Cargador
-|-
-!Disparador 
-|Seleccionar la opción “Gestión de Ofertas y Paquetes” → “Crear Paquete”.
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-#1. El actor selecciona “crear paquete” dentro de la pestaña de Gestión de Paquetes y Ofertas.
-#2. El sistema indica los parámetros necesarios para la creación del paquete.
-#3. El actor procede a ingresar los datos solicitados.
-#4. El actor selecciona guardar paquete.
-#5. El sistema muestra un mensaje de éxito.
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-#4.1 El actor selecciona cancelar y regresa a la vista anterior.
-#4.2 El sistema verifica los datos y encuentra errores, envía un mensaje al actor para modificar el error y enviarlo nuevamente.
-|-
-|}
-
-
-{|
-!Caso de Uso
-| RES_CU_BO_11_2 (Crear Oferta)
-|-
-!colspan="2"|Precondiciones
-|-
-|colspan="2"|
-#1. El usuario ingreso al sistema e inicio sesión.
-#2. El usuario selecciona la opción para crear una oferta.
-|-
-!Condición Final del Éxito
-| Se ha creado una oferta.
-|-
-!Condición Final de Fallo
-|No se crea la oferta.
-|-
-!Actor Primario
-|
-*Administrador.
-|-
-!Disparador 
-|Seleccionar la opción “Gestión de Ofertas y Paquetes” → “Crear Oferta”.
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-#1.El actor selecciona “crear oferta” dentro de la pestaña de Gestión de Paquetes y Ofertas.
-#2.El sistema indica los parámetros necesarios para la creación de la oferta.
-#3.El actor procede a ingresar los datos solicitados.
-#4.El actor selecciona guardar oferta.
-#5.El sistema muestra un mensaje de éxito.
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-#4.1 El actor selecciona cancelar y regresa a la vista anterior.
-#4.2 El sistema verifica los datos y encuentra errores, envía un mensaje al actor para modificar el error y enviarlo nuevamente.
-|-
-|}
-
-
-
-{|
-!Caso de Uso
-| RES_CU_BO_11_3 (Modificar Paquete)
-|-
-!colspan="2"|Precondiciones
-|-
-|colspan="2"|
-#1. El usuario ingreso al sistema e inicio sesión.
-#2. El usuario selecciona la opción para modificar un paquete.
-|-
-!Condición Final del Éxito
-| Se ha modificado un paquete.
-|-
-!Condición Final de Fallo
-|No se modifica el paquete.
-|-
-!Actor Primario
-|
-*Administrador.
-*Cargador.
-|-
-!Disparador 
-|Seleccionar la opción “Gestión de Ofertas y Paquetes” → “Modificar Paquete”.
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-#1.El actor selecciona “modificar paquete” dentro de la pestaña de Gestión de Paquetes y Ofertas.
-#2.El sistema muestra los diferentes paquetes.
-#3.El actor selecciona uno de los diferentes paquetes.
-#4.El sistema indica los parámetros que existen del paquete.
-#5.El actor procede a modificar los datos deseado.
-#6.El actor selección Activar/Desactivar Paquete.
-#7.El actor selecciona guardar paquete.
-#8.El sistema muestra un mensaje de éxito
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-#3.1.El actor selecciona cancelar y regresa a la vista anterior.
-#7.1.El actor selecciona cancelar y regresa a la vista anterior.
-#7.2.El sistema verifica los datos y encuentra errores, envía un mensaje al actor para modificar el error y enviarlo nuevamente.
-|-
-|}
-
-
-
-{|
-!Caso de Uso
-| RES_CU_BO_11_4  (Modificar Oferta)
-|-
-!colspan="2"|Precondiciones
-|-
-|colspan="2"|
-#1. El usuario ingreso al sistema e inicio sesión.
-#2. El usuario selecciona la opción para modificar una oferta.
-|-
-!Condición Final del Éxito
-| Se ha modificado una oferta.
-|-
-!Condición Final de Fallo
-|No se modifica la oferta.
-|-
-!Actor Primario
-|
-*Administrador.
-|-
-!Disparador 
-|Seleccionar la opción “Gestión de Ofertas y Paquetes” → “Modificar Oferta”.
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-#1.El actor selecciona “modificar oferta” dentro de la pestaña de Gestión de Paquetes y Ofertas.
-#2.El sistema muestra las diferentes ofertas.
-#3.El actor selecciona una de las diferentes ofertas.
-#4.El sistema indica los parámetros que existen de la oferta.
-#5.El actor procede a modificar los datos deseado.
-#6.El actor selección Activar/Desactiva Paquete.
-#7.El actor selecciona guardar oferta.
-#8.El sistema muestra un mensaje de éxito.
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-#3.1 El actor selecciona cancelar y regresa a la vista anterior.
-#7.1 El actor selecciona cancelar y regresa a la vista anterior.
-#7.2 El sistema verifica los datos y encuentra errores, envía un mensaje al actor para modificar el error y enviarlo nuevamente.
-|-
-|}
-
-{|
-!Caso de Uso
-| RES_CU_BO_11_5 (Consultar Paquete)
-|-
-!colspan="2"|Precondiciones
-|-
-|colspan="2"|
-#1. El usuario ingreso al sistema e inicio sesión.
-#2. El usuario selecciona la opción para consultar un paquete.
-|-
-!Condición Final del Éxito
-| Se ha consultado un paquete.
-|-
-!Condición Final de Fallo
-|No se consulta el paquete.
-|-
-!Actor Primario
-|
-*Administrador.
-*Cargador
-|-
-!Disparador 
-|Seleccionar la opción “Gestión de Ofertas y Paquetes” → “Consultar Paquete”.
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-#1.El actor selecciona “consultar paquete” dentro de la pestaña de Gestión de Paquetes y Ofertas.
-#2.El sistema muestra los diferentes paquetes.
-#3.El actor selecciona el paquete que desea consultar.
-#4.El sistema muestra todos los parámetros del paquete seleccionado.
-#5.El actor selecciona el botón regresar.
-#6.El sistema muestra la pantalla de Gestión de Paquetes y Ofertas.
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-#2.1.El actor selecciona cancelar y regresa a la vista anterior.
-|-
-|}
-
-
-{|
-!Caso de Uso
-| RES_CU_BO_11_6 (Consulta Oferta)
-|-
-!colspan="2"|Precondiciones
-|-
-|colspan="2"|
-#1. El usuario ingreso al sistema e inicio sesión.
-#2. El usuario selecciona la opción para consultar una oferta.
-|-
-!Condición Final del Éxito
-| Se ha consultado una oferta.
-|-
-!Condición Final de Fallo
-|No se consulta la oferta.
-|-
-!Actor Primario
-|
-*Administrador.
-|-
-!Disparador 
-|Seleccionar la opción “Gestión de Ofertas y Paquetes” → “Consultar Oferta”.
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-#1.El actor selecciona “consultar oferta” dentro de la pestaña de Gestión de Paquetes y Ofertas.
-#2.El sistema muestra las diferentes ofertas.
-#3.El actor selecciona la oferta que desea consultar.
-#4.El sistema muestra todos los parámetros de la oferta seleccionada.
-#5.El actor selecciona el botón regresar.
-#6.El sistema muestra la pantalla de Gestión de Paquetes y Ofertas.
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-#2.1 El actor selecciona cancelar y regresa a la vista anterior..
-|-
-|}
+=== Módulo para la ===
+Este módulo se encarga del 
 
 
 ==Módulo 12==

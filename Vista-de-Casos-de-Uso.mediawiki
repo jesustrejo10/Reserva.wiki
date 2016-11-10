@@ -5452,6 +5452,43 @@ Este módulo se encarga de crear, consultar, modificar y eliminar las reservas d
 |-
 |}
 
+{|
+!Caso de Uso
+| RES_CU_FO_21_2 ( Eliminar reserva de restaurante )
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber iniciado sesión con un usuario del sistema
+# Haber consultado las reservas activas por el usuario.
+|-
+!Condición Final del Éxito
+| La reserva se elimina satisfactoriamente
+|-
+!Condición Final de Fallo
+| La reserva no se pudo eliminar
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+| El actor presiona la opción eliminar reserva.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor revisa sus reservas.
+# El actor selecciona una reserva.
+# El actor realiza la eliminación de la reserva seleccionada.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# El actor no selecciono ninguna reserva a eliminar
+|-
+|}
+
 ==Modulo 9==
 === Módulo para la gestión de reserva de cruceros ===
 Este módulo se encarga de crear, consultar, modificar y eliminar las reservas de los cruceros.

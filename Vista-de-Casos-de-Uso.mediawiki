@@ -2523,6 +2523,52 @@ El actor ingresa al sistema
 
 |-
 |}
+
+{|
+!Caso de Uso
+|RES_CU_BO_13_8   (Quitar Privilegio)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber accedido al sistema como administrador.
+# Haber ingresado previamente el privilegio.
+
+
+|-
+!Condición Final del Éxito
+|Se le ha quitado el Privilegio al Rol con éxito.
+|-
+!Condición Final de Fallo
+|No se pudo quitar el Privilegio.
+|-
+!Actor Primario
+|
+*Administrador.
+
+|-
+!Disparador 
+|El actor le da clic a la opción de quitar Privilegio.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+El actor ingresa al sistema
+#	El actor ingresa al sistema
+#	El actor cliquea en la opción de Privilegios.
+#	El sistema muestra la opción quitar Privilegio.
+#	El actor selecciona el Rol y Privilegio y le da clic al botón quitar Privilegio. 
+#	El sistema quita el Privilegio al rol y envía un mensaje de éxito al actor. 
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+
+
+|-
+|}
 {|
 !Caso de Uso
 |RES_CU_BO_13_9   (Asignar Privilegio)

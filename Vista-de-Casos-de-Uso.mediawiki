@@ -68,9 +68,10 @@ Este módulo se encarga del registro de vuelos con sus respectivas escalas y con
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
-#1. El usuario debe registrarse como administrador
-#2. Registro previo de aviones y sus características.
-#3. El usuario seleccionó la opción de registrar vuelo.
+#1. Conexión de Red.
+#2. El usuario debe registrarse como administrador
+#3. Registro previo de aviones y sus características.
+#4. El usuario seleccionó la opción de registrar vuelo.
 
 |-
 !Condición Final del Éxito
@@ -81,8 +82,8 @@ Este módulo se encarga del registro de vuelos con sus respectivas escalas y con
 |-
 !Actor Primario
 |
-#1. Administrador.
-#2. Cargador
+*Administrador.
+*Cargador
 |-
 !Disparador 
 |eleccionar la opción “Gestión de Vuelos” → “Agregar Vuelo”.
@@ -109,37 +110,48 @@ Este módulo se encarga del registro de vuelos con sus respectivas escalas y con
 
 {|
 !Caso de Uso
-|RES_CU_BO_100_1 (Inicio de sesión)
+|CU_B0_4_2 (Modificar Vuelo).
 |-
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
 #1. Conexión de Red.
+#2. Debe existir un vuelo.
+#3. El usuario tiene que estar registrado en el sistema como administrador o cargador.
+
 |-
 !Condición Final del Éxito
-|Ingreso del Usuario al Sistema.
+|Información del vuelo modificada y guardada en la base de datos correctamente.
 |-
 !Condición Final de Fallo
-|Que el usuario no logre ingresar al sistema.
+|Que no se modifique el cliente y muestre los datos. 
 |-
 !Actor Primario
 |
-*Usuario.
+*Administrador
+*Cargador
 |-
 !Disparador 
-|Introduce su “Usuario” y “Contraseña” y luego selecciona la opción “Aceptar”.
+|Seleccionar la opción “Gestión de Vuelos” →”Modificar Vuelo”.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#1. El usuario introduce su Usuario y Contraseña y luego selecciona la opción Aceptar.
-#2. El sistema despliega el Dashboard inicial desde donde se accede a los distintos módulos. El CU termina.
+#1. El Administrador selecciona la opción Gestión de Vuelos → Modificar Vuelos
+#2. El sistema despliega la interfaz donde se muestra el vuelo seleccionado.
+#3. El Administrador selecciona la opción de Modificar.
+#4. El administrador modifica toda la información que se necesite cambiar sobre el vuelo.
+#5. El administrador selecciona el botón Modificar.
+#6. El administrador guarda las modificaciones de la propuesta y actualiza la información en la base de datos. El caso de uso termina. 
+
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-1-A. El Usuario o el Password introducido es incorrecto.
-1-A. El sistema muestra un mensaje informativo “Usuario o Contraseña Incorrecta”. El CU termina.
+#5-A. El administrador envía el formulario de modificación de vuelo con algún campo vacío.
+            #5-A1. Se despliega un mensaje de error.
+            #5-A2. Vuelve al paso 2.
+
 
 |-
 |}

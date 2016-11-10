@@ -5170,6 +5170,49 @@ Este módulo se encarga de realizar la reserva de una habitación de hotel. Sus 
 |-
 |}
 
+{|
+!Caso de Uso
+|RES_CU_FO_07_4 (Eliminar  reserva)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Haber accedido al sistema como usuario.
+#2. Haber creado la reserva que se desea eliminar.
+|-
+!Condición Final del Éxito
+|La eliminación se realizó con éxito.
+|-
+!Condición Final de Fallo
+|La eliminación no se pudo realizar.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|El actor le da clic al botón de eliminar reserva de habitación.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor ingresa al sistema.
+#2. El actor cliquea en la opción Reserva de habitación.
+#3. El actor selecciona eliminar reserva.
+#4. El sistema muestra los campos de identificación de la reserva.
+#5. El sistema verifica la información, muestra los datos del avión y envía un mensaje de éxito al actor.
+#6. El sistema verifica la información, elimina la reserva y envía un mensaje de éxito al actor.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#1.1. El actor le da clic al botón de cancelar y regresa a la vista anterior.
+#1.2. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique el error y lo envíe nuevamente.
+#1.3. El actor corrige errores y reenvía el formulario.
+|-
+|}
+
+
 
 ==Módulo 8==
 === Módulo para la ===

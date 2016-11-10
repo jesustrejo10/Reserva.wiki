@@ -49,9 +49,9 @@
 
 | N° Módulo   |       Módulo      |      Integrante        |     N° de Grupo    |
 | :---------: |:-----------------:|:-----------------------:|:------------------:|
-| 1 |Módulo de |  |   | 
-| 1 |Módulo de |  |   | 
-| 1 |Módulo de |  |   | 
+| 1 |Módulo de Registro, inicio de sesión y recuperación de clave| Mario Luque | 14 | 
+| 1 |Módulo de Registro, inicio de sesión y recuperación de clave| Franklin Morales | 14 |
+| 1 |Módulo de Registro, inicio de sesión y recuperación de clave| José Suárez | 14 |
 | 2 |Módulo de |  |   |
 | 2 |Módulo de |  |   |
 | 2 |Módulo de |  |   |

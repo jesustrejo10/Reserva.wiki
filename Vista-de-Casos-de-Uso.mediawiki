@@ -1465,8 +1465,147 @@ Este módulo se encarga de la consulta, modificación, activación y desactivaci
 |}
 
 ==Módulo 12==
-=== Módulo para la ===
-Este módulo se encarga del 
+=== Módulo para la Gestión de Usuarios===
+Este módulo se encarga de la creación, modificación, eliminación y visualización de usuarios del sistema BO
+{|
+!Caso de Uso
+| RES_CU_FO_12_1 (Agregar Usuario)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Poseer una cuenta con el rol administrador. 
+#2. Haber ingresado al Sistema de Gestión de Usuarios.
+|-
+!Condición Final del Éxito
+| El actor agrega un usuario con éxito. 
+|-
+!Condición Final de Fallo
+|El actor no logra agregar usuario. 
+|-
+!Actor Primario
+|
+*Administrador.
+
+|-
+!Disparador 
+|El actor hace click en el botón “Crear usuario”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor llena los campos solicitados para el registro
+#2. El actor hace click en el botón “Crear Usuario” para enviar los datos
+#3. El sistema valida los campos y verifica que el usuario no exista en BD
+#4. El sistema realiza la inserción de los datos en la DB
+#5. El sistema envía al usuario un mensaje de registro exitoso
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#3.1 El sistema detecta campos inválidos y lo notifica al actor
+#3.2 El sistema encuentra que el usuario ya está registrado y notifica al actor
+#1.1 El usuario presiona el botón “cancelar” lo que finaliza el proceso. 
+|-
+|}
+{|
+!Caso de Uso
+| RES_CU_FO_12_2 (Modificar Usuario)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Haber ingresado al Sistema de Gestión de Usuarios 
+#2. Poseer una cuenta con el rol administrador. 
+|-
+!Condición Final del Éxito
+| El actor modifica con éxito los datos de algún usuario. 
+|-
+!Condición Final de Fallo
+|El actor no logra modificar datos de un usuario seleccionado.  
+|-
+!Actor Primario
+|
+*Administrador.
+|-
+!Disparador 
+|El actor hace click en el icono de “edición” de la sección de acciones
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor llena los campos solicitados para modificar datos. 
+#2. El actor hace click en el botón “Guardar Cambios” para enviar los datos
+#3. El sistema valida los campos.
+#4. El sistema realiza los cambios en la BD.
+#5. El sistema envía mensaje al actor de modificación exitosa. 
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#3.1 El sistema detecta campos inválidos y lo notifica al actor
+#1.1 El usuario presiona el botón “cancelar” lo que finaliza el proceso.
+|-
+|}
+{|
+!Caso de Uso
+| RES_CU_FO_12_3 (Eliminar Usuario)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Haber ingresado al Sistema de Gestión de Usuarios 
+#2. Poseer una cuenta con el rol administrador.  
+|-
+!Condición Final del Éxito
+| El actor elimina algún usuario.  
+|-
+!Condición Final de Fallo
+|El actor no logra eliminar un usuario.   
+|-
+!Actor Primario
+|
+*Administrador.
+|-
+!Disparador 
+|El actor hace click en el icono de “eliminar” de la sección de acciones
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El sistema elimina información del usuario de la BD.  
+#2. El sistema envía mensaje al actor sobre eliminación exitosa. 
+|-
+|}
+{|
+!Caso de Uso
+| RES_CU_FO_12_4 (Consultar Usuario)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. Haber ingresado al Sistema de Gestión de Usuarios
+#2. Poseer una cuenta con el rol administrador.  
+|-
+!Condición Final del Éxito
+| El actor puede visualizar la información de todos los usuarios. 
+|-
+!Condición Final de Fallo
+|El actor no visualiza información de los usuarios.    
+|-
+!Actor Primario
+|
+*Administrador.
+|-
+!Disparador 
+|Seleccionar “Gestión de Usuarios” en el menú de la aplicación. 
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor Visualiza una lista de todos los usuarios registrados en el sistema junto con su información. 
+|-
+|}
 
 
 ==Módulo 13==

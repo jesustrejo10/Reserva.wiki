@@ -208,14 +208,18 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
-| RES_RF_FO_02_01 | El sistema deberá permitir al usuario agregar un itinerario a sus vacaciones | Alta | 
-| RES_RF_FO_02_02 | El sistema deberá permitir al usuario consultar el itinerario de sus vacaciones | Alta | 
-| RES_RF_FO_02_03 | El sistema deberá permitir al usuario modificar el itinerario de sus vacaciones | Alta | 
-| RES_RF_FO_02_04 | El sistema deberá permitir descargar el itinerario a su vacación | Alta | 
-| RES_RF_FO_02_05 | El sistema deberá permitir eliminar el itinerario de sus vacaciones | Alta | 
-| RES_RF_FO_02_05 | El sistema deberá permitir eliminar el itinerario de sus vacaciones | Alta | 
-| RES_RF_FO_02_05 | El sistema deberá permitir eliminar el itinerario de sus vacaciones | Alta | 
-| RES_RF_FO_02_05 | El sistema deberá permitir eliminar el itinerario de sus vacaciones | Alta | 
+| RES_RF_FO_02_01 | El sistema deberá permitir la búsqueda de boletos de avión. | Alta | 
+| RES_RF_FO_02_02 | El sistema podrá permitir el uso de parámetros de búsqueda (origen, destino, fecha de salida, fecha de llegada, escalas). | Alta | 
+| RES_RF_FO_02_03 | El sistema podrá mostrar los boletos disponibles según los criterios de búsqueda. | Alta | 
+| RES_RF_FO_02_04 | El sistema podrá permitir seleccionar cuántas unidades de boletos se desee. | Alta | 
+| RES_RF_FO_02_05 | El sistema podrá mostrar una totalización de todos los boletos seleccionados. | Alta | 
+| RES_RF_FO_02_06 | El sistema ajustará los precios según el tipo de pasajero (adulto, niño) asignado al boleto. | Media | 
+| RES_RF_FO_02_07 | El sistema podrá mostrar toda la información del vuelo seleccionado antes de reservarse. | Alta | 
+| RES_RF_FO_02_08 | El sistema podrá mostrar las escalas que tendrá el vuelo seleccionado antes de reservarse. | Media |
+| RES_RF_FO_02_09 | El sistema permitirá reservar uno o más boletos seleccionados. | Media |
+| RES_RF_FO_02_10 | El sistema asociará la reserva al autor que se encuentre realizándola. | Alta | 
+| RES_RF_FO_02_11 | El sistema podrá mostrar un resumen de todos los boletos a reservarse mostrando cada boleto individualmente. | Media | 
+
 
 
 ####Módulo 4

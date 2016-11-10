@@ -73,13 +73,14 @@ Ese link es el que copiaran tal cual en donde va el URL q aparece al editar el w
 
 ##Modulo 11
 ### Módulo para la gestión de ofertas y paquetes.
-[ ![Diagrama de Caso de Uso M11] (http://i.imgur.com/58W99dQ.png) ](http://i.imgur.com/58W99dQ.png)
+[ ![Diagrama de Caso de Uso M11] (http://i.imgur.com/X7TSv4j.png) ](http://i.imgur.com/X7TSv4j.png)
 
 ##Modulo 12
 ### Módulo de 
 
 ##Modulo 13
-### Módulo de 
+### Módulo para la gestión de roles
+[ ![Diagrama de Caso de Uso M13] (http://i.imgur.com/X7TSv4j.png) ](http://i.imgur.com/58W99dQ.png)
 
 ##Modulo 14
 ### Módulo de 
@@ -101,7 +102,9 @@ Ese link es el que copiaran tal cual en donde va el URL q aparece al editar el w
 [ ![Diagrama Caso de Uso M3] (https://i.imgur.com/lYrlpQH.png) ](https://i.imgur.com/lYrlpQH.png)
 
 ##Modulo 4
-### Módulo de 
+### Módulo para la gestión de planificación de vacaciones (itinerario)
+[ ![Diagrama Caso de Uso M4] (http://i.imgur.com/zw2THlv.png) 
+
 
 ##Modulo 5
 ### Módulo de 

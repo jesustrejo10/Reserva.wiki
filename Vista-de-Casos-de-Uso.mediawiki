@@ -5044,7 +5044,7 @@ Este es un módulo  que se basa en la reserva de automóvil durante la visita a 
 
 
 
-==Modulo 7==
+==Módulo 7==
 === Módulo para la Gestión de reserva de habitación de hotel===
 Este módulo se encarga de realizar la reserva de una habitación de hotel. Sus funcionalidades son, consultar disponibilidad de habitación para el hotel escogido, consultar características de cada habitación, modificar una reserva, activar y desactivar una reserva y eliminar la misma.
 {|

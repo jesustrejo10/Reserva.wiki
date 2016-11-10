@@ -44,9 +44,13 @@ Ese link es el que copiaran tal cual en donde va el URL q aparece al editar el w
 
 ##Modulo 5
 ### Módulo de venta de boletos y ejecución del check-in
-[ ![Diagrama Caso de Uso M05_1] (http://i.imgur.com/nlO5vRD.png) ](http://i.imgur.com/nlO5vRD.png)
 
-[ ![Diagrama Caso de Uso M05_2] (http://i.imgur.com/wxRpy1i.png) ](http://i.imgur.com/wxRpy1i.png)
+### Venta de boletos 
+[ ![Diagrama Caso de Uso M05_1] (http://i.imgur.com/6UwmpUA.png) ](http://i.imgur.com/6UwmpUA.png)
+
+### Ejecución del check-in
+
+[ ![Diagrama Caso de Uso M05_2] (http://i.imgur.com/KQBGORN.png) ](http://i.imgur.com/KQBGORN.png)
 
 
 ##Modulo 6

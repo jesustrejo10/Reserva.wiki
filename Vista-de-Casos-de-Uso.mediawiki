@@ -4877,7 +4877,7 @@ Permite a los clientes cargar una historia de uno de sus viajes, con sus opinion
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
-# 1) Haber accedido a la web.
+# Haber accedido a la web.
 
 
 
@@ -5246,8 +5246,8 @@ Permite a los clientes cargar una historia de uno de sus viajes, con sus opinion
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-3.1 El actor le da clic al botón de cancelar y regresa a la opción anterior. 
-4.1. El sistema encuentra errores, envía un mensaje al actor para que modifique el error y lo envíe nuevamente.
+#3.1 El actor le da clic al botón de cancelar y regresa a la opción anterior. 
+#4.1 El sistema encuentra errores, envía un mensaje al actor para que modifique el error y lo envíe nuevamente.
 
 |}
 

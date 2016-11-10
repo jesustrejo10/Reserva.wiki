@@ -2180,7 +2180,7 @@ Este módulo se encarga de la creación, modificación, eliminación y visualiza
 
 
 ==Módulo 13==
-=== Módulo para la ===
+=== Módulo para la Gestión de Roles ===
 Este módulo para la Gestión de Roles
 
 {|

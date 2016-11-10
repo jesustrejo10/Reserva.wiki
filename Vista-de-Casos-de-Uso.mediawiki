@@ -332,6 +332,7 @@ Este módulo se encarga de solventar los extravíos de equipaje.
 |-
 |colspan="2"|
 2.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+
 3.1. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique error y lo envíe nuevamente.
 |-
 |}

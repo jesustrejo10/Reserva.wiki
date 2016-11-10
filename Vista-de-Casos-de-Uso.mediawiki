@@ -4229,6 +4229,48 @@ Este módulo se encarga de los reclamos que se presenten en el portal
 |-
 |}
 
+{|
+!Caso de Uso
+|RES_CU_BO_3_1 (Verificar Solicitud)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. El usuario tiene que haber iniciado sesión
+#2. El usuario debe estar autorizado para la gestión de reclamos 
+|-
+!Condición Final del Éxito
+| Se carga el listado de reclamos existentes
+|-
+!Condición Final de Fallo
+| No se pudo cargar el  listado de reclamos de la compañía
+|-
+!Actor Primario
+|
+*Administrador.
+|-
+!Disparador 
+| Seleccionar la opción “Gestión de Reclamos” -> Verificar Solicitudes
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El administrador selecciona la opción de Gestionar  Reclamos.
+#Se carga la interfaz con el listado de reclamos existentes.
+#El usuario selecciona un reclamo.
+#Se carga la interfaz con la descripción detallada del reclamo.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1-A. No hay reclamos existentes
+    A1. Se despliega una notificación.
+    A2. Vuelve a la página de inicio.
+5-A. El usuario requiere más datos para dar respuesta al reclamo
+    A1.Se toman los datos para contactar con el cliente.
+
+|-
+|}
 
 ==Módulo 4==
 === Modulo para la gestión de planificación de vacaciones (itinerario)===

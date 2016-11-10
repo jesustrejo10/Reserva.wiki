@@ -328,6 +328,16 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_FO_07_18 | El sistema deberá permitir desactivar habitaciones a un hotel. | Alta |
 | RES_RF_FO_07_19 | El sistema deberá permitir eliminar habitaciones a un hotel. | Alta |
 
+####Módulo 8 Módulo para la gestión de reserva de restaurante
+
+|  Identificador    |      Requerimiento      |     Prioridad     |
+|:-----------------:|:-----------------------:|:-----------------:|
+| RES_RF_FO_08_01 | El sistema deberá crear una reserva de restaurantes | Alta |
+| RES_RF_FO_08_02 | El sistema deberá permitir la busqueda de restaurantes por ciudad y por nombre| Alta |
+| RES_RF_FO_08_03 | El sistema deberá permitir la consulta de sus reservas pasadas y futuras | Alta |
+| RES_RF_FO_08_04 | El sistema deberá permitir la modificación de los siguientes datos de su reserva: Fecha, Hora, cantidad de personas y a nombre de quién se hace la reserva | Alta |
+| RES_RF_FO_08_02 | El sistema deberá permitir la cancelación de una reserva | Alta |
+
 ####Módulo 9
 
 |  Identificador    |      Requerimiento      |     Prioridad     |

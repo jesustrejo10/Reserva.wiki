@@ -42,7 +42,7 @@ En dicho módulo se podrán manejar distintas acciones tales como: crear, modifi
 
 •	Gestión de automóviles por ciudad.
 
-Este módulo se encargará de gestionar todas las operaciones referentes a los vehículos dentro del sistema por cada ciudad,permite agregar,editar,consultar,listar, toda la información principal de un vehículo.Los actores involucrados en este modulo son el Administrador y operador. 
+Este módulo se encargará de gestionar todas las operaciones referentes a los vehículos dentro del sistema por cada ciudad,permite agregar,editar,consultar,listar, toda la información principal de un vehículo.Los actores involucrados en este modulo son el Administrador. 
 
 •	Gestión de hoteles por ciudad.
 

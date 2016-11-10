@@ -130,7 +130,7 @@
 
 ##Modulo 7
 ### Módulo para la gestión de reserva de habitación de hotel.
-[ ![Diagrama Secuencia M7] (http://i.imgur.com/QpmG3k1.png)
+[ ![Diagrama Secuencia M7] (http://i.imgur.com/8I2eAqh.png)
 
 ##Modulo 8
 ### Módulo de 

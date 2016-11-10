@@ -176,16 +176,16 @@
 
 [frontCU]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#frontoffice
 
-[casosusodasmodulo1]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-1-1
-[casosusodasmodulo2]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-2-1
-[casosusodasmodulo3]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-3-1
-[casosusodasmodulo4]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-4-1
-[casosusodasmodulo5]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-5-1
-[casosusodasmodulo6]:hhttps://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-6-1
-[casosusodasmodulo7]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-7-1
-[casosusodasmodulo8]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-8-1
-[casosusodasmodulo9]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-9-1
-[casosusodasmodulo10]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-10-1
+[casosusodasmodulo1F]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-1-1
+[casosusodasmodulo2F]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-2-1
+[casosusodasmodulo3F]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-3-1
+[casosusodasmodulo4F]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-4-1
+[casosusodasmodulo5F]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-5-1
+[casosusodasmodulo6F]:hhttps://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-6-1
+[casosusodasmodulo7F]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-7-1
+[casosusodasmodulo8F]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-8-1
+[casosusodasmodulo9F]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-9-1
+[casosusodasmodulo10F]:https://github.com/jesustrejo10/Reserva/wiki/Vista-de-Casos-de-Uso#m%C3%B3dulo-10-1
 
 
 [diagramasuso]:https://github.com/jesustrejo10/Reserva/wiki/Diagramas-de-Casos-de-Uso

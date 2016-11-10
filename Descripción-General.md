@@ -40,6 +40,8 @@ En este módulo se podrán manejar acciones como agregar, editar y consultar avi
 
 •	Gestión de restaurantes por ciudad.
 
+Este módulo permite agregar, editar, consultar y eliminar la información básica de los restaurantes asociados por cada ciudad, y consiste en un submódulo de administración y de un submódulo para el webservice que ofrece esta información a los demás módulos. Los actores involucrados en este módulo son el Administrador, el Cargador y el Operador.
+
 •	Gestión de ofertas y paquetes.
 
 •	Gestión de usuarios.

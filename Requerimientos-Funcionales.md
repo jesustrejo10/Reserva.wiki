@@ -56,9 +56,9 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
 | RES_RF_BO_07_01 | El sistema deberá permitir la creación de un extravío.|Alta|
-| RES_RF_BO_07_02 | El sistema deberá permitir eliminar un extravío.|Alta|
-| RES_RF_BO_07_03 | El sistema deberá permitir consultar un extravío.|Alta|
-| RES_RF_BO_07_04 | El sistema deberá permitir modificar un extravío.|Alta|
+| RES_RF_BO_07_02 | El sistema deberá permitir la eliminación de un extravío.|Alta|
+| RES_RF_BO_07_03 | El sistema deberá permitir la consulta de un extravío.|Alta|
+| RES_RF_BO_07_04 | El sistema deberá permitir la modificación de un extravío.|Alta|
 | RES_RF_BO_11_01 | El sistema deberá permitir la creación de nuevos paquetes|Alta|
 | RES_RF_BO_11_02 | El sistema deberá permitir la creación de nuevas ofertas|Alta|
 | RES_RF_BO_11_03 | El sistema deberá permitir la consulta de los paquetes|Alta|

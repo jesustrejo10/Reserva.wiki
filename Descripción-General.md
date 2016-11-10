@@ -47,6 +47,7 @@ En este módulo se podrán manejar acciones como agregar, editar y consultar avi
 •	Gestión de roles.
 
 •	Gestión de cruceros.
+Este módulo se encarga de crear, actualizar, eliminar y consultar (CRUD), tanto los cruceros como sus cabinas y camarotes. Además también se encarga de gestionar un itinerario de viaje que tendrá un crucero determinado, que incluye las rutas que ejecutará entre unas fechas determinadas.
 
 **FrontOffice:** Aplicación Web por medio de la cual los clientes interactuarán con los servicios ofrecidos por la empresa
 

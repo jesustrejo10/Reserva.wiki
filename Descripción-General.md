@@ -34,6 +34,8 @@ En este módulo se podrán manejar acciones como agregar, editar y consultar avi
 
 •	Gestión de extravío de equipaje.
 
+En dicho módulo se podrán manejar distintas acciones tales como: crear, modificar, consultar y eliminar, todo esto con respecto al extravío de equipaje. Al momento de crear el extravío de equipaje se extraen los datos de un formulario llenado con anterioridad y se crea una tabla con los distintos extravíos. Luego si se desea modificar, entonces se habilitará un listado de los distintos estatus en los que puede estar dicho equipaje (perdido, en proceso, entregado). Si por otro lado se quiere realizar una consulta, entonces se podrá visualizar nuevamente la lista de los extravíos y realizar una búsqueda más precisa dependiendo de cómo se desee filtrar la información. El actor involucrado en ésta tarea será el Operador.
+
 •	Gestión de automóviles por ciudad.
 
 •	Gestión de hoteles por ciudad.

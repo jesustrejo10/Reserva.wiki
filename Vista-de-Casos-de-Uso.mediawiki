@@ -4115,8 +4115,8 @@ Este módulo se encarga de los reclamos que se presenten en el portal
 # El sistema despliega la interfaz de Consultar Reclamo.
 # El Cliente selecciona el reclamo a consultar.
 # El sistema despliega la interfaz de Status del reclamo que contiene datos del reclamo y estado actual del mismo.
-# El cliente revisa la respuesta dada a el reclamo seleccionado
- |-
+# El cliente revisa la respuesta dada a el reclamo seleccionado.
+|-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|

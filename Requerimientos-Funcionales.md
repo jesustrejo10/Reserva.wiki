@@ -62,7 +62,7 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_BO_01_03 | El sistema deberá encriptar las contraseñas de los usuarios |Alta|
 | RES_RF_BO_01_04 | El sistema debe permitir la recuperacion de la contraseña del usuario |Alta|
 | RES_RF_BO_01_05 | El sistema deberá permitir una sesion activa por usuario unicamente |Alta|
-| RES_RF_BO_01_06 | El sistema deberá redirigir al usuario tras el login a una pagina de inicio desde donde acceder a todos los modulos |Alta|
+| RES_RF_BO_01_06 | El sistema deberá redirigir al usuario tras el login a una pagina de inicio desde donde acceder a todos los módulos |Alta|
 
 ####Módulo 2
 
@@ -125,6 +125,18 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_BO_08_06 | El sistema deberá permitir la modificación de la disponibilidad del vehículo(activar).|Alta|
 | RES_RF_BO_08_07 |El sistema deberá permitir la modificación de la disponibilidad de vehículo(desactivar).|Alta|
 
+
+####Módulo 9
+
+|  Identificador    |      Requerimiento      |     Prioridad     |
+|:-----------------:|:-----------------------:|:-----------------:|
+
+
+####Módulo 10
+
+|  Identificador    |      Requerimiento      |     Prioridad     |
+|:-----------------:|:-----------------------:|:-----------------:|
+
 ####Módulo 11
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
@@ -137,6 +149,30 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_BO_11_06 | El sistema deberá permitir la modificación de las ofertas|Alta|
 | RES_RF_BO_11_07 | El sistema deberá permitir la activar y desactivar los paquetes|Alta|
 | RES_RF_BO_11_08 | El sistema deberá permitir activar y desactivar las ofertas|Alta|
+
+
+####Módulo 12
+
+|  Identificador    |      Requerimiento      |     Prioridad     |
+|:-----------------:|:-----------------------:|:-----------------:|
+
+
+####Módulo 13
+
+|  Identificador    |      Requerimiento      |     Prioridad     |
+|:-----------------:|:-----------------------:|:-----------------:|
+
+
+####Módulo 14
+
+|  Identificador    |      Requerimiento      |     Prioridad     |
+|:-----------------:|:-----------------------:|:-----------------:|
+
+
+####Módulo 15
+
+|  Identificador    |      Requerimiento      |     Prioridad     |
+|:-----------------:|:-----------------------:|:-----------------:|
 
 ####Módulo 16
 

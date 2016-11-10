@@ -4052,7 +4052,7 @@ Este módulo se encarga de los reclamos que se presenten en el portal
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
-#1. El usuario tiene que haber iniciado sesión
+1. El usuario tiene que haber iniciado sesión
 |-
 !Condición Final del Éxito
 | Reclamo creado. Se guarda en la base de datos y en el listado de reclamos que el usuario haya creado 
@@ -4094,8 +4094,8 @@ Este módulo se encarga de los reclamos que se presenten en el portal
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
-#1. El usuario tiene que haber iniciado sesión
-#2. El usuario debe haber realizado al menos  un reclamo en el sistema
+1. El usuario tiene que haber iniciado sesión
+2. El usuario debe haber realizado al menos  un reclamo en el sistema
 |-
 !Condición Final del Éxito
 | Consulta Realizada
@@ -4137,9 +4137,9 @@ Este módulo se encarga de los reclamos que se presenten en el portal
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
-#1. El usuario tiene que haber iniciado sesión
-#2. El usuario debe haber realizado al menos  un reclamo en el sistema
-#3. El reclamo aun no debe estar en estado=procesado
+1. El usuario tiene que haber iniciado sesión
+2. El usuario debe haber realizado al menos  un reclamo en el sistema
+3. El reclamo aun no debe estar en estado=procesado
 |-
 !Condición Final del Éxito
 | Reclamo Modificado exitosamente. Se registra la modificación en la BD

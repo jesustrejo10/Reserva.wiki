@@ -1053,10 +1053,194 @@ Este módulo se encarga del registro de vuelos con sus respectivas escalas y con
 |}
 
 ==Módulo 5==
-=== Módulo para la ===
-Este módulo se encarga del 
-
-
+=== Módulo para la venta de boletos y ejecución de check-in, incluyendo el equipaje ===
+Este módulo se encarga de la gestión de boletos en su totalidad.
+{|
+!Caso de Uso
+|RES_CU_BO_5_1 (Crear Boleto)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. El actor debe haber accedido al sistema como usuario.
+|-
+!Condición Final del Éxito
+|Se emite un boleto aéreo.
+|-
+!Condición Final de Fallo
+|No se emite el boleto aéreo.
+|-
+!Actor Primario
+|
+*Administrador. 
+*Operador.
+|-
+!Disparador 
+|Seleccionar el botón de emisión/creación de boleto
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor selecciona “crear boleto” dentro de la pestaña de vuelos.
+#2. El sistema indica los parámetros necesarios para la búsqueda de vuelos (origen/destino, fecha partida/regreso, tipo de boleto, escalas, hora de vuelo, tipo de pasajero y si el boleto es “ida” o “ida y vuelta”).
+#3. El actor procede a ingresar los datos solicitados.
+#4. El sistema procede a la verificación de los datos, y muestra el detalle de los posibles vuelos. Adicionalmente se #incluye el monto a pagar en cada uno de ellos.
+#5. El actor selecciona el vuelo deseado.
+#6. El sistema retorna un mensaje con el detalle del vuelo y el costo incluyendo (tarifa aeroportuarias, comisiones, entre otros).
+#7. El actor selecciona reservar.
+#8. El sistema provee la plataforma de pago del boleto.
+#9. El actor ingresa los datos necesarios para formalizar el pago.
+#10. El sistema verifica el pago, y emite mensaje de resultados. Además emite el boleto con opción de envío por correo electrónico, guardar archivo o impresión. 
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#1.1 El usuario presiona el botón cancelar, por ende el caso de uso termina.
+#3.1 Omisión de un parámetro obligatorio, se despliega un mensaje de error, regresar al paso 3.
+#3.2 El usuario introduce un valor incorrecto, se despliega un mensaje de error, volver al paso 3.
+#4.1 No coinciden los parámetros de búsqueda con algún boleto en la base de datos, se despliega un mensaje de error, el caso de uso termina.
+#9.1 Omisión de un parámetro obligatorio, se despliega un mensaje de error, regresar al paso 9.
+#9.2 El usuario introduce un valor incorrecto, se despliega un mensaje de error, volver al paso 9.
+#10.1 El pago no pudo ser procesado, emitir mensaje de error y regresar al paso 8.
+|-
+|}
+{|
+!Caso de Uso
+|RES_CU_BO_5_2 (Consultar Boleto)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. El actor debe haber accedido al sistema como usuario.
+#2. El boleto en cuestión debe existir en el sistema previamente.
+|-
+!Condición Final del Éxito
+|Se visualizan los detalles del boleto
+|-
+!Condición Final de Fallo
+|La visualización de los detalles del boleto no pudo proceder.
+|-
+!Actor Primario
+|
+*Administrador.
+*Operador.
+|-
+!Disparador 
+|Seleccionar el botón de consulta de boleto
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor selecciona consulta de boleto dentro de la pestaña de vuelos.
+#2. El sistema indica los parámetros necesarios para la búsqueda del boleto (tanto el nombre y apellido del pasajero, como el código de boleto/reserva.
+#3. El actor procede a ingresar los datos solicitados.
+#4. El sistema procede a la verificación de los datos, y muestra el detalle del boleto incluyendo fechas de partida y de llegada, origen y destino, hora de vuelo, vuelo, entre otros. 
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#1.1 El usuario presiona el botón cancelar, por ende el caso de uso termina.
+#3.1 Omisión de un parámetro obligatorio, se despliega un mensaje de error, regresar al paso 3.
+#3.2 El usuario introduce un valor incorrecto, se despliega un mensaje de error, volver al paso 3.
+#4.1 No coinciden los parámetros de búsqueda con algún boleto en la base de datos, se despliega un mensaje de error, el caso de uso termina.
+|-
+|}
+{|
+!Caso de Uso
+|RES_CU_BO_5_3 (Eliminar Boleto)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. El actor debe haber accedido al sistema como usuario.
+#2. El boleto en cuestión debe existir en el sistema previamente.
+|-
+!Condición Final del Éxito
+|Se elimina el boleto del sistema, y se actualiza la disponibilidad de asientos del vuelo(s) involucrado.
+|-
+!Condición Final de Fallo
+|La eliminación del boleto no pudo proceder.
+|-
+!Actor Primario
+|
+*Administrador.
+|-
+!Disparador 
+|Seleccionar el botón de eliminación boleto.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor selecciona “eliminar boleto” dentro de la pestaña de vuelos.
+#2. El sistema indica los parámetros necesarios para la búsqueda del boleto (tanto el nombre y apellido del pasajero, como el código de boleto/reserva.
+#3. El actor procede a ingresar los datos solicitados.
+#4. El sistema procede a la verificación de los datos, y muestra el detalle del boleto incluyendo fechas de partida y de llegada, origen y destino, hora de vuelo, vuelo, entre otros. 
+#5. El actor selecciona que si está seguro de eliminar.
+#6. El sistema verifica posibilidad de un reembolso según las políticas de la aerolínea involucrada, se emite un mensaje con los resultados. 
+#7. El actor visualiza las políticas de reembolso de la aerolínea y el procedimiento a seguir.
+#8. El sistema actualiza la disponibilidad de asientos del vuelo involucrado. 
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#1.1. El usuario presiona el botón cancelar, por ende el caso de uso termina.
+#3.1. Omisión de un parámetro obligatorio, se despliega un mensaje de error, regresar al paso 3.
+#3.2. El usuario introduce un valor incorrecto, se despliega un mensaje de error, volver al paso 3.
+#4.1. No coinciden los parámetros de búsqueda con algún boleto en la base de datos, se despliega un mensaje de error, el caso de uso termina.
+#5.1. El usuario presiona que no desea eliminar, por ende se culmina el caso de uso.
+#6.1. No se cumplen las políticas de reembolso, por ende solo se actualiza la disponibilidad de asientos dentro del vuelo, y se emite un mensaje.
+|-
+|}
+{|
+!Caso de Uso
+|RES_CU_BO_5_4 (Modificar Boleto)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. El actor debe haber accedido al sistema como usuario.
+#2. El boleto en cuestión debe existir en el sistema previamente.
+|-
+!Condición Final del Éxito
+|Se modifican los detalles del boleto.
+|-
+!Condición Final de Fallo
+|La modificación de los detalles del boleto no pudo proceder.
+|-
+!Actor Primario
+|
+*Administrador.
+|-
+!Disparador 
+|Seleccionar el botón de modificación de boleto
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El actor selecciona “modificar boleto” dentro de la pestaña de vuelos.
+#2. El sistema indica los parámetros necesarios para la búsqueda del boleto (tanto el nombre y apellido del pasajero, como el código de boleto/reserva.
+#3. El actor procede a ingresar los datos solicitados.
+#4. El sistema procede a la verificación de los datos, y muestra el detalle del boleto incluyendo fechas de partida y de llegada, origen y destino, hora de vuelo, vuelo, entre otros, para su posterior modificación.
+#5. El usuario introduce las modificaciones que desea realizar.
+#6. El sistema verifica disponibilidad y las restricciones del boleto para cambio. Posteriormente se emite un mensaje con los resultados
+#7. El usuario procede a pagar la tarifa extra de penalidad por cambio.
+#8. El sistema procesa el pago, emite nuevo estado del boleto y libera/actualiza los datos del vuelo.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#1.1 El usuario presiona el botón cancelar, por ende el caso de uso termina.
+#3.1 Omisión de un parámetro obligatorio, se despliega un mensaje de error, regresar al paso 3.
+#3.2 El usuario introduce un valor incorrecto, se despliega un mensaje de error, volver al paso 3.
+#4.1 No coinciden los parámetros de búsqueda con algún boleto en la base de datos, se despliega un mensaje de error, el caso de uso termina.
+#6.1 No hay disponibilidad, el sistema emite mensaje de error, regresar al 5.
+#6.2 El boleto no puede ser modificado de acuerdo a las políticas de la aerolínea, por ende el caso de uso termina.
+#7.1 Omisión de un parámetro obligatorio, se despliega un mensaje de error, regresar al paso 7.
+#7.2 El usuario introduce un valor incorrecto, se despliega un mensaje de error, volver al paso 7.
+#8.1 El pago no pudo ser procesado, regresar al paso 7.
+|-
+|}
+ 
 ==Módulo 6==
 === Módulo para la gestión de comidas y bebidas por vuelo ===
 Este módulo se encarga de asignar comidas y bebidas a los distintos vuelos en base al tiempo del mismo.

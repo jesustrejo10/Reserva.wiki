@@ -1042,15 +1042,13 @@ Este módulo se encarga de la gestión de boletos en su totalidad.
 |-
 |colspan="2"|
 #1. El actor selecciona “crear boleto” dentro de la pestaña de vuelos.
-#2. El sistema indica los parámetros necesarios para la búsqueda de vuelos (origen/destino, fecha partida/regreso, tipo de boleto, escalas, hora de vuelo, tipo de pasajero y si el boleto es “ida” o “ida y vuelta”).
+#2. El sistema indica los parámetros necesarios para la búsqueda de vuelos (origen/destino, fecha partida/regreso, tipo de boleto, hora de vuelo, tipo de pasajero y si el boleto es “ida” o “ida y vuelta”).
 #3. El actor procede a ingresar los datos solicitados.
 #4. El sistema procede a la verificación de los datos, y muestra el detalle de los posibles vuelos. Adicionalmente se #incluye el monto a pagar en cada uno de ellos.
 #5. El actor selecciona el vuelo deseado.
 #6. El sistema retorna un mensaje con el detalle del vuelo y el costo incluyendo (tarifa aeroportuarias, comisiones, entre otros).
 #7. El actor selecciona reservar.
-#8. El sistema provee la plataforma de pago del boleto.
-#9. El actor ingresa los datos necesarios para formalizar el pago.
-#10. El sistema verifica el pago, y emite mensaje de resultados. Además emite el boleto con opción de envío por correo electrónico, guardar archivo o impresión. 
+#8. El sistema emite mensaje de resultados, y el boleto con opción de envío por correo electrónico, guardar archivo o impresión. 
 |-
 !colspan="2"|Extensiones
 |-
@@ -1059,9 +1057,6 @@ Este módulo se encarga de la gestión de boletos en su totalidad.
 #3.1 Omisión de un parámetro obligatorio, se despliega un mensaje de error, regresar al paso 3.
 #3.2 El usuario introduce un valor incorrecto, se despliega un mensaje de error, volver al paso 3.
 #4.1 No coinciden los parámetros de búsqueda con algún boleto en la base de datos, se despliega un mensaje de error, el caso de uso termina.
-#9.1 Omisión de un parámetro obligatorio, se despliega un mensaje de error, regresar al paso 9.
-#9.2 El usuario introduce un valor incorrecto, se despliega un mensaje de error, volver al paso 9.
-#10.1 El pago no pudo ser procesado, emitir mensaje de error y regresar al paso 8.
 |-
 |}
 {|

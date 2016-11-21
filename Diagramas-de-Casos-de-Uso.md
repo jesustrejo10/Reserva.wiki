@@ -21,11 +21,11 @@
 ### Módulo de venta de boletos y ejecución del check-in
 
 ### Venta de boletos 
-[ ![Diagrama Caso de Uso M05_1] (http://i.imgur.com/6UwmpUA.png) ](http://i.imgur.com/6UwmpUA.png)
+[ ![Diagrama Caso de Uso M05_1] (http://i.imgur.com/IjItnDY.png) ](http://i.imgur.com/IjItnDY.png)
 
 ### Ejecución del check-in
 
-[ ![Diagrama Caso de Uso M05_2] (http://i.imgur.com/KQBGORN.png) ](http://i.imgur.com/KQBGORN.png)
+[ ![Diagrama Caso de Uso M05_2] (http://i.imgur.com/5DrPEbd.png) ](http://i.imgur.com/5DrPEbd.png)
 
 
 ##Modulo 6

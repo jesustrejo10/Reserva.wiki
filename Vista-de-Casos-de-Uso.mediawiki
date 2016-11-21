@@ -1044,9 +1044,9 @@ Este módulo se encarga de la gestión de boletos en su totalidad.
 #1. El actor selecciona “crear boleto” dentro de la pestaña de vuelos.
 #2. El sistema indica los parámetros necesarios para la búsqueda de vuelos (origen/destino, fecha partida/regreso, tipo de boleto, hora de vuelo, tipo de pasajero y si el boleto es “ida” o “ida y vuelta”).
 #3. El actor procede a ingresar los datos solicitados.
-#4. El sistema procede a la verificación de los datos, y muestra el detalle de los posibles vuelos. Adicionalmente se #incluye el monto a pagar en cada uno de ellos.
+#4. El sistema procede a la verificación de los datos, y muestra el detalle de los posibles vuelos.
 #5. El actor selecciona el vuelo deseado.
-#6. El sistema retorna un mensaje con el detalle del vuelo y el costo incluyendo (tarifa aeroportuarias, comisiones, entre otros).
+#6. El sistema retorna un mensaje con el detalle del vuelo.
 #7. El actor selecciona reservar.
 #8. El sistema emite mensaje de resultados, y el boleto con opción de envío por correo electrónico, guardar archivo o impresión. 
 |-
@@ -1131,9 +1131,7 @@ Este módulo se encarga de la gestión de boletos en su totalidad.
 #3. El actor procede a ingresar los datos solicitados.
 #4. El sistema procede a la verificación de los datos, y muestra el detalle del boleto incluyendo fechas de partida y de llegada, origen y destino, hora de vuelo, vuelo, entre otros. 
 #5. El actor selecciona que si está seguro de eliminar.
-#6. El sistema verifica posibilidad de un reembolso según las políticas de la aerolínea involucrada, se emite un mensaje con los resultados. 
-#7. El actor visualiza las políticas de reembolso de la aerolínea y el procedimiento a seguir.
-#8. El sistema actualiza la disponibilidad de asientos del vuelo involucrado. 
+#6. El sistema actualiza la disponibilidad de asientos del vuelo involucrado. 
 |-
 !colspan="2"|Extensiones
 |-
@@ -1143,7 +1141,6 @@ Este módulo se encarga de la gestión de boletos en su totalidad.
 #3.2. El usuario introduce un valor incorrecto, se despliega un mensaje de error, volver al paso 3.
 #4.1. No coinciden los parámetros de búsqueda con algún boleto en la base de datos, se despliega un mensaje de error, el caso de uso termina.
 #5.1. El usuario presiona que no desea eliminar, por ende se culmina el caso de uso.
-#6.1. No se cumplen las políticas de reembolso, por ende solo se actualiza la disponibilidad de asientos dentro del vuelo, y se emite un mensaje.
 |-
 |}
 {|
@@ -1178,8 +1175,7 @@ Este módulo se encarga de la gestión de boletos en su totalidad.
 #4. El sistema procede a la verificación de los datos, y muestra el detalle del boleto incluyendo fechas de partida y de llegada, origen y destino, hora de vuelo, vuelo, entre otros, para su posterior modificación.
 #5. El usuario introduce las modificaciones que desea realizar.
 #6. El sistema verifica disponibilidad y las restricciones del boleto para cambio. Posteriormente se emite un mensaje con los resultados
-#7. El usuario procede a pagar la tarifa extra de penalidad por cambio.
-#8. El sistema procesa el pago, emite nuevo estado del boleto y libera/actualiza los datos del vuelo.
+#7. El sistema emite nuevo estado del boleto y libera/actualiza los datos del vuelo.
 |-
 !colspan="2"|Extensiones
 |-
@@ -1190,9 +1186,6 @@ Este módulo se encarga de la gestión de boletos en su totalidad.
 #4.1 No coinciden los parámetros de búsqueda con algún boleto en la base de datos, se despliega un mensaje de error, el caso de uso termina.
 #6.1 No hay disponibilidad, el sistema emite mensaje de error, regresar al 5.
 #6.2 El boleto no puede ser modificado de acuerdo a las políticas de la aerolínea, por ende el caso de uso termina.
-#7.1 Omisión de un parámetro obligatorio, se despliega un mensaje de error, regresar al paso 7.
-#7.2 El usuario introduce un valor incorrecto, se despliega un mensaje de error, volver al paso 7.
-#8.1 El pago no pudo ser procesado, regresar al paso 7.
 |-
 |}
 {|
@@ -1228,9 +1221,8 @@ Este módulo se encarga de la gestión de boletos en su totalidad.
 #4. El sistema procede a la verificación de los datos, y muestra el detalle del boleto incluyendo fechas de partida y de llegada, origen y destino, hora de vuelo, vuelo, entre otros. Adicionalmente se escoge al azar el asiento dentro del avión dependiendo del tipo de boleto.
 #5. Seguidamente se presenta un formulario para la carga del equipaje al sistema.
 #6. El usuario procede a ingresar la cantidad de maletas del pasajero, con su respectivo pesaje.
-#7. El sistema chequea si alguna de las maletas tiene sobrepeso.
-#8. El sistema genera el boarding pass y se imprime.
-#9. El sistema asocia cada una de las maletas con el boarding pass e imprime identificación para colocar a cada una de estas.
+#7. El sistema genera el boarding pass y se imprime.
+#8. El sistema asocia cada una de las maletas con el boarding pass e imprime identificación para colocar a cada una de estas.
 |-
 !colspan="2"|Extensiones
 |-
@@ -1242,8 +1234,6 @@ Este módulo se encarga de la gestión de boletos en su totalidad.
 #4.2 El actor desea hacer la escogencia del asiento de forma manual, dependiendo de las restricciones del boleto, por lo que el sistema deberá realizar la validación de disponibilidad correspondiente.
 #6.1 Omisión de un parámetro obligatorio, se despliega un mensaje de error, regresar al paso 6.
 #6.2 El usuario introduce un valor incorrecto, se despliega un mensaje de error, volver al paso 6.
-#7.1 La(s) maleta(s) permitidas tienen sobrepeso, por lo que el sistema emite una advertencia, y provee la plataforma para el pago extra. Se procesa el pago, y se emite el resultado.
-#7.2 Si hay sobrepeso y el pago no pudo ser procesado, regresar al paso 7.
 |-
 |}
 ==Módulo 6==

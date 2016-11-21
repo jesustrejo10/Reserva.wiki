@@ -19,10 +19,10 @@
 ### Módulo de venta de boletos y ejecución de check-in
 
 ### Venta de boletos 
-[ ![Diagrama Secuencia M05_1] (http://i.imgur.com/q35HwFW.png) ](http://i.imgur.com/q35HwFW.png)
+[ ![Diagrama Secuencia M05_1] (http://i.imgur.com/AYsEabp.png) ](http://i.imgur.com/AYsEabp.png)
 
 ### Ejecución de check-in
-[ ![Diagrama Secuencia M05_2] (http://i.imgur.com/zJjsvzT.png) ](http://i.imgur.com/zJjsvzT.png)
+[ ![Diagrama Secuencia M05_2] (http://i.imgur.com/lIQDoeW.png) ](http://i.imgur.com/lIQDoeW.png)
 
 ##Modulo 6
 ### Módulo de gestion de comidas y bebidas por vuelo

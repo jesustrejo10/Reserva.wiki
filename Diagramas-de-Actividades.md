@@ -18,11 +18,11 @@
 ### Módulo de venta de boletos y ejecución del check-in
 
 ### Venta de boletos 
-[ ![Diagrama Actividades M05_1] (http://i.imgur.com/iz1VMSA.png) ](http://i.imgur.com/iz1VMSA.png)
+[ ![Diagrama Actividades M05_1] (http://i.imgur.com/C9kMSw5.png) ](http://i.imgur.com/C9kMSw5.png)
 
 ### Ejecución del check-in
 
-[ ![Diagrama Actividades M05_2] (http://i.imgur.com/6HW8KVv.png) ](http://i.imgur.com/6HW8KVv.png)
+[ ![Diagrama Actividades M05_2] (http://i.imgur.com/52BTGLv.png) ](http://i.imgur.com/52BTGLv.png)
 
 
 ##Modulo 6

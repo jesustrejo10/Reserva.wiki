@@ -315,7 +315,7 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_FO_07_05 | El sistema deberá permitir ocupar alguna reserva realizada. | Alta |
 | RES_RF_FO_07_06 | El sistema deberá permitir liberar alguna reserva realizada. | Alta |
 | RES_RF_FO_07_07 | El sistema deberá permitir indicar si hay reservas disponibles alguna reserva realizada. | Alta |
-| RES_RF_FO_07_08 | El sistema deberá permitir eliminar alguna reserva realizada. | Alta |
+
 
 ####Módulo 8 Módulo para la gestión de reserva de restaurante
 

@@ -2,7 +2,7 @@
 
 ### Intodrucción
 ====
-     Este documento proporciona una descripción de la arquitectura usada en el sistema RESERVA, la cual es producto del análisis de los requisitos del sistema y de la toma de decisiones pertinente, de modo que se puedan satisfacer con las tecnologías y características discutidas con los clientes y usuarios.
+> Este documento proporciona una descripción de la arquitectura usada en el sistema RESERVA, la cual es producto del análisis de los requisitos del sistema y de la toma de decisiones pertinente, de modo que se puedan satisfacer con las tecnologías y características discutidas con los clientes y usuarios.
 
 ### Propósito
 ====

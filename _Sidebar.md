@@ -164,7 +164,9 @@
 
 
 ## Documento DAS
-* [Representación Arquitectónica][representacionarquitectonica]
+* [Introducción][home]
+   + [Próposito][proposito]
+* [Arquitectura][representacionarquitectonica]
 * [Metas de la Arquitectura y Restricciones][metasarquitectura]
 * [Vista Lógica][vistalogicadas]
 * [Vista de Casos de Uso][vistacasosdeusodas]

@@ -167,7 +167,7 @@
 * [Introducción][home]
    + [Próposito][proposito]
 * [Arquitectura][representacionarquitectonica]
-* [Metas de la Arquitectura y Restricciones][metasarquitectura]
+* [Metas de la Arquitectura y Limitaciones][metasarquitectura]
 * [Vista Lógica][vistalogicadas]
 * [Vista de Casos de Uso][vistacasosdeusodas]
 * [Casos de Uso][vistacasosdeusodas]

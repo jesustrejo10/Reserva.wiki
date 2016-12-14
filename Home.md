@@ -61,6 +61,7 @@
 | 5 |Módulo para la gestión del Diario de Viaje | Gustavo Lara  | 18  |
 | 5 |Módulo para la gestión del Diario de Viaje | Carlos Velasco | 18  |
 | 5 |Módulo para la gestión del Diario de Viaje | Maria Perez | 18  |
+
 | 6 |Módulo para la gestión de reserva de automóviles | Ana Gabriela Durán | 19  |
 | 6 |Módulo para la gestión de reserva de automóviles | Gabriela Gonzalez |  19 |
 | 6 |Módulo para la gestión de reserva de automóviles | Dumar Figueroa  | 19  |

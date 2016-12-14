@@ -48,7 +48,7 @@ Este módulo se encargará de gestionar todas las operaciones referentes a los v
 
 •	Gestión de hoteles por ciudad.
 
-En este módulo se manejan las operaciones agregar (o registrar), consultar, modificar y eliminar hoteles. Para este módulo el actor principal es el administrador, el cual se encarga de llevar a cabo las 4 operaciones antes mencionadas, mientras que el operador solo puede realizar consultas de los hoteles. 
+En este módulo se manejan las operaciones agregar (o registrar), consultar, modificar y deshabilitar hoteles. Para este módulo el actor principal es el administrador, el cual se encarga de llevar a cabo las 4 operaciones antes mencionadas. 
 
 •	Gestión de restaurantes por ciudad.
 

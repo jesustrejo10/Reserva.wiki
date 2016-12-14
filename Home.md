@@ -55,13 +55,12 @@
 | 2 |Módulo para la búsqueda y reserva de boletos | Benjamin Peñaloza | 15 |
 | 2 |Módulo para la búsqueda y reserva de boletos | Gustavo Matinez | 15 |
 | 2 |Módulo para la búsqueda y reserva de boletos | Rolando Urdaneta | 15 |
-| 3 |Módulo para la gestión de reclamos(BO Y FO)  | Luis Martinez  | 16  |
-| 3 |Módulo para la gestión de reclamos(BO Y FO) | María Estefanía Perez |  16  |
 | 4 |Módulo para la gestión de planificación de vacaciones (itinerario) | David Lopez | 17 |
 | 4 |Módulo para la gestión de planificación de vacaciones (itinerario) | Venecia Castillo | 17 |
 | 4 |Módulo para la gestión de planificación de vacaciones (itinerario) | Jorge Socas Bischoff | 17 |
 | 5 |Módulo para la gestión del Diario de Viaje | Gustavo Lara  | 18  |
 | 5 |Módulo para la gestión del Diario de Viaje | Carlos Velasco | 18  |
+| 5 |Módulo para la gestión del Diario de Viaje | Maria Perez | 18  |
 | 6 |Módulo para la gestión de reserva de automóviles | Ana Gabriela Durán | 19  |
 | 6 |Módulo para la gestión de reserva de automóviles | Gabriela Gonzalez |  19 |
 | 6 |Módulo para la gestión de reserva de automóviles | Dumar Figueroa  | 19  |

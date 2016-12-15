@@ -190,13 +190,10 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 |RES_RF_BO_13_02| El sistema deberá eliminar roles |Alta|
 |RES_RF_BO_13_03| El sistema deberá poder cambiar roles a los usuarios |Alta|
 |RES_RF_BO_13_04| El sistema deberá consultar rol del usuario |Alta|
-|RES_RF_BO_13_05| El sistema deberá crear privilegios |Alta|
-|RES_RF_BO_13_06| El sistema deberá poder asignar privilegios a los roles |Alta|
-|RES_RF_BO_13_07| El sistema deberá eliminar privilegios |Alta|
-|RES_RF_BO_13_08| El sistema deberá consultar privilegios de los roles |Alta|
-|RES_RF_BO_13_09| El sistema deberá modificar privilegios |Alta|
-|RES_RF_BO_13_10| El sistema deberá permitir quitar privilegios a los roles |Alta|
-|RES_RF_BO_13_11| El sistema deberá modificar roles |Alta|
+|RES_RF_BO_13_05| El sistema deberá poder asignar privilegios a los roles |Alta|
+|RES_RF_BO_13_06| El sistema deberá consultar privilegios de los roles |Alta|
+|RES_RF_BO_13_07| El sistema deberá permitir quitar privilegios a los roles |Alta|
+|RES_RF_BO_13_08| El sistema deberá modificar roles |Alta|
 
 ####Módulo 14 Módulo para la gestión de cruceros.
 

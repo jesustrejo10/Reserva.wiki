@@ -2122,9 +2122,9 @@ Este módulo se encarga de la consulta, modificación, creación y eliminación 
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
-#1. El usuario ingreso al sistema e inicio sesión.
-#2. El usuario selecciona la opción de Gestión de Restaurantes
-#3. El usuario selecciona Agregar Restaurante.
+# El usuario ingreso al sistema e inicio sesión.
+# El usuario selecciona la opción de Gestión de Restaurantes
+# El usuario selecciona Agregar Restaurante.
 |-
 !Condición Final del Éxito
 | Se ha creado un restaurante.
@@ -2143,17 +2143,149 @@ Este módulo se encarga de la consulta, modificación, creación y eliminación 
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#1.	El actor ingresa al sistema
-#2.	El actor cliquea en la opción restaurant.
-#3.	El sistema muestra la opción agregar restaurant.
-#4.	El actor llena los datos del formulario y le da clic al botón agregar.
-#5.	El sistema verifica la información del formulario, crea el restaurante y envía un mensaje de éxito al actor.
+#	El actor ingresa al sistema
+#	El actor cliquea en la opción restaurant.
+#	El sistema muestra la opción agregar restaurant.
+#	El actor llena los datos del formulario y le da clic al botón agregar.
+#	El sistema verifica la información del formulario, crea el restaurante y envía un mensaje de éxito al actor.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-#4.1 El actor selecciona cancelar y regresa a la vista anterior.
-#4.2 El sistema verifica los datos y encuentra errores, envía un mensaje al actor para modificar el error y enviarlo nuevamente.
+# El actor selecciona cancelar y regresa a la vista anterior.
+# El sistema verifica los datos y encuentra errores (Por ejemplo, un campo obligatorio vacío), envía un mensaje al actor para modificar el error y enviarlo nuevamente.
+|-
+|}
+
+
+{|
+!Caso de Uso
+| RES_CU_BO_10_2 (Editar Restaurante)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber accedido al sistema como administrador u operador.
+# Haber creado el restaurant que se desea editar.
+|-
+!Condición Final del Éxito
+| Se realiza la edición con éxito
+|-
+!Condición Final de Fallo
+| La edición no se pudo realizar.
+|-
+!Actor Primario
+|
+*Administrador.
+*Operador.
+|-
+!Disparador
+|El actor le da clic al botón de Editar Restaurante.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor ingresa al sistema
+# El actor cliquea en la opción restaurante.
+# El actor selecciona editar restaurante.
+# El sistema muestra el formulario con los datos del restaurante para su edición.
+# El actor llena los datos del formulario y le da clic al botón editar.
+# El sistema verifica la información del formulario, edita el restaurante y envía un mensaje de éxito al actor.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# El actor le da clic al botón de cancelar y regresa a la vista anterior.
+# El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique el error y lo envíe nuevamente.
+# El actor corrige errores y reenvía el formulario.
+
+|-
+|}
+
+
+{|
+!Caso de Uso
+| RES_CU_BO_10_3 (Elimina restaurante)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber accedido al sistema como administrador u operador.
+# Haber creado el restaurant que se desea eliminar.
+|-
+!Condición Final del Éxito
+| Se eliminó el restaurante con éxito.
+|-
+!Condición Final de Fallo
+| No se pudo eliminar el restaurante.
+|-
+!Actor Primario
+|
+*Administrador.
+*Operador.
+|-
+!Disparador
+| El actor le da clic a la opción de eliminar restaurante.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor ingresa al sistema
+# El actor cliquea en la opción restaurante.
+# El actor selecciona eliminar restaurante.
+# El sistema muestra una ventana de confirmación.
+# El actor rectifica su elección.
+# El sistema verifica la información del formulario, elimina el restaurante y envía un mensaje de éxito al actor.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# El actor le da clic al botón de cancelar y regresa a la vista anterior.
+
+|-
+|}
+
+
+{|
+!Caso de Uso
+| RES_CU_BO_10_4 (Consultar restaurante)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber accedido al sistema como administrador u operador.
+# Haber creado el restaurant que se desea consultar.
+|-
+!Condición Final del Éxito
+| Se puede visualizar la información del restaurante.
+|-
+!Condición Final de Fallo
+| La consulta no se pudo realizar.
+|-
+!Actor Primario
+|
+*Administrador.
+*Operador.
+|-
+!Disparador
+| El actor le da clic a la opción de Visualizar Restaurantes.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor ingresa al sistema
+# El actor cliquea en la opción restaurante.
+# El actor selecciona Visualizar Restaurantes.
+# El sistema despliega una lista de todos los restaurantes en el sistema.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# El actor le da clic al botón de cancelar y regresa a la vista anterior.
+
 |-
 |}
 

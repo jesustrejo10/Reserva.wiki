@@ -14,7 +14,7 @@
 
 > El sistema como un conjunto de aplicaciones se desarrolló bajo una arquitectura de N capas ya que permite separar la lógica de Acceso a Datos (Capa de Datos) de la lógica del Negocio (Capa de Negocio) y a su vez de la lógica de Diseño (Capa de Presentación). Por lo tanto se define un sistema modular (Cada capa solicita un servicio de la capa inferior) que es mucho más legible y manejable, en donde cualquier capa puede ser modificada o reemplazada y el sistema debe seguir funcionando normalmente. De manera que se puede separar responsabilidades por lo cual se logra encontrar una solución óptima a un problema complejo dividiendo este en partes más simples.
 
-[ ![Arquitectura] (http://i.imgur.com/oelRRip.png) ]( http://i.imgur.com/oelRRip.png)
+[ ![Arquitectura] (http://i.imgur.com/Juvhklz.png) ]( http://i.imgur.com/Juvhklz.png)
 
  
 # Metas de la Arquitectura y Restricciones

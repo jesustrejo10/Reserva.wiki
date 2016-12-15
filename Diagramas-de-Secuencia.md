@@ -136,6 +136,9 @@
 ### Módulo de gestión para la reserva en un restaurante
 ### Controlador de busqueda de un restaurante
 [ ![Diagrama Secuencia M7] (http://i.imgur.com/PpVFPTq.png)
+
+### Listar las reservas de un usuario
+[ ![Diagrama Secuencia M7] (http://i.imgur.com/PpVFPTq.png)
  
 
 ##Modulo 9

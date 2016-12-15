@@ -2037,21 +2037,21 @@ Este módulo se encarga del registro, modificación, eliminación y consulta de 
 *Administrador.
 |-
 !Disparador 
-|Seleccionar la opción “Hoteles” → “Registrar Hotel”.
+|Seleccionar la opción “Gestión de Hoteles” → “Agregar”.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#1. El actor selecciona la opción “Hoteles” → ”Registrar Hotel”. 
+#1. El actor selecciona la opción “Gestión de Hoteles” → ”Agregar”. 
 #2. El sistema despliega un formulario para el ingreso de datos del hotel.
-#3. El actor ingresa exitosamente los datos válidos del hotel a crear, y presiona el botón agregar.
+#3. El actor ingresa los datos válidos del hotel a crear, y presiona el botón "Guardar".
 #4. El sistema notifica que el registro fue exitoso.
 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-No existen extensiones para este caso de uso.
+#1. El actor hace clic en el botón de "Cancelar" y regresar a la vista anterior.
 
 |-
 |}

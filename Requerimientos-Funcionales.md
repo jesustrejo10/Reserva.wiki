@@ -54,9 +54,10 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | RES_RF_BO_01_01 | El sistema deberá permitir el inicio de sesión, a traves de un nombre de usuario y una contraseña |Alta|
 | RES_RF_BO_01_02 | El sistema deberá permitir el cierre de la sesión de un usuario |Alta|
 | RES_RF_BO_01_03 | El sistema deberá encriptar las contraseñas de los usuarios |Alta|
-| RES_RF_BO_01_04 | El sistema debe permitir la recuperacion de la contraseña del usuario |Alta|
-| RES_RF_BO_01_05 | El sistema deberá permitir una sesion activa por usuario unicamente |Alta|
+| RES_RF_BO_01_04 | El sistema debe permitir la recuperacion de la contraseña del usuario mediante un Administrador |Alta|
+| RES_RF_BO_01_05 | El sistema deberá permitir una sesión activa por usuario unicamente |Alta|
 | RES_RF_BO_01_06 | El sistema deberá redirigir al usuario tras el login a una pagina de inicio desde donde acceder a todos los módulos |Alta|
+| RES_RF_BO_01_07 | El sistema deberá cerrar sesión automaticamente luego de 10 minutos a menos que el usuario especifique lo contrario|Alta|
 
 ####Módulo 2 Módulo para la gestión de aviones y sus características. 
 

@@ -26,8 +26,4 @@
 > * Se desarrollaran pruebas unitarias de los procesos desarrollados.
 > * La comunicación entre las aplicaciones BackOffice y FrontOffice será por medio de servicios Web.
 
-
-### Metas
-
-
-## Restricciones
+> Ambas aplicaciones, tanto BO como FO serán implementadas con el lenguaje C# con el uso de .NET como Framework de desarrollo para elaborar un portal Web para la gestión del sistema Reserva que optimice los procesos del negocio.  

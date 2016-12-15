@@ -1036,7 +1036,7 @@ Este módulo se encarga de la gestión de boletos en su totalidad.
 *Operador.
 |-
 !Disparador 
-|Seleccionar el botón de emisión/creación de boleto
+|Seleccionar el botón de agregar dentro de la pestaña gestión de boletos
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-

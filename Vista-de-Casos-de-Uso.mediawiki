@@ -2079,7 +2079,7 @@ Este módulo se encarga del registro, modificación, eliminación y consulta de 
 *Administrador.
 |-
 !Disparador 
-|Seleccionar la opción “Hoteles” → “Modificar Hotel”.
+|Seleccionar la opción “Gestión de Hoteles” → “Visualizar” → "Modificar.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-

@@ -1053,9 +1053,6 @@ Este módulo se encarga de la gestión de boletos en su totalidad.
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-#1.1 El usuario presiona el botón cancelar, por ende el caso de uso termina.
-#3.1 Omisión de un parámetro obligatorio, se despliega un mensaje de error, regresar al paso 3.
-#3.2 El usuario introduce un valor incorrecto, se despliega un mensaje de error, volver al paso 3.
 #4.1 No coinciden los parámetros de búsqueda con algún boleto en la base de datos, se despliega un mensaje de error, el caso de uso termina.
 |-
 |}
@@ -1081,23 +1078,20 @@ Este módulo se encarga de la gestión de boletos en su totalidad.
 *Operador.
 |-
 !Disparador 
-|Seleccionar el botón de consulta de boleto
+|Seleccionar opción visualizar dentro de la pestaña gestión boletos.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#1. El actor selecciona consulta de boleto dentro de la pestaña de vuelos.
-#2. El sistema indica los parámetros necesarios para la búsqueda del boleto (tanto el nombre y apellido del pasajero, como el código de boleto/reserva.
-#3. El actor procede a ingresar los datos solicitados.
+#1. El actor selecciona visualizar dentro de la pestaña gestión boletos.
+#2. El sistema muestra los boletos creados.
+#3. El actor procede a seleccionar el boleto a consultar.
 #4. El sistema procede a la verificación de los datos, y muestra el detalle del boleto incluyendo fechas de partida y de llegada, origen y destino, hora de vuelo, vuelo, entre otros. 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-#1.1 El usuario presiona el botón cancelar, por ende el caso de uso termina.
-#3.1 Omisión de un parámetro obligatorio, se despliega un mensaje de error, regresar al paso 3.
-#3.2 El usuario introduce un valor incorrecto, se despliega un mensaje de error, volver al paso 3.
-#4.1 No coinciden los parámetros de búsqueda con algún boleto en la base de datos, se despliega un mensaje de error, el caso de uso termina.
+#1.1 El sistema no encuentra boletos registrados. Por lo que el actor debe registrar boletos.
 |-
 |}
 {|
@@ -1111,7 +1105,7 @@ Este módulo se encarga de la gestión de boletos en su totalidad.
 #2. El boleto en cuestión debe existir en el sistema previamente.
 |-
 !Condición Final del Éxito
-|Se elimina el boleto del sistema, y se actualiza la disponibilidad de asientos del vuelo(s) involucrado.
+|Se elimina el boleto del sistema, incluyendo todos sus datos asociados.
 |-
 !Condición Final de Fallo
 |La eliminación del boleto no pudo proceder.
@@ -1121,26 +1115,18 @@ Este módulo se encarga de la gestión de boletos en su totalidad.
 *Administrador.
 |-
 !Disparador 
-|Seleccionar el botón de eliminación boleto.
+|Seleccionar la opción de eliminar dentro de visualizar de gestión boletos.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#1. El actor selecciona “eliminar boleto” dentro de la pestaña de vuelos.
-#2. El sistema indica los parámetros necesarios para la búsqueda del boleto (tanto el nombre y apellido del pasajero, como el código de boleto/reserva.
-#3. El actor procede a ingresar los datos solicitados.
-#4. El sistema procede a la verificación de los datos, y muestra el detalle del boleto incluyendo fechas de partida y de llegada, origen y destino, hora de vuelo, vuelo, entre otros. 
-#5. El actor selecciona que si está seguro de eliminar.
-#6. El sistema actualiza la disponibilidad de asientos del vuelo involucrado. 
+#1. El actor selecciona “eliminar” dentro de la tabla de boletos.
+#4. El sistema procede a la eliminación del boleto y los datos asociados. Emite mensaje de éxito.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-#1.1. El usuario presiona el botón cancelar, por ende el caso de uso termina.
-#3.1. Omisión de un parámetro obligatorio, se despliega un mensaje de error, regresar al paso 3.
-#3.2. El usuario introduce un valor incorrecto, se despliega un mensaje de error, volver al paso 3.
-#4.1. No coinciden los parámetros de búsqueda con algún boleto en la base de datos, se despliega un mensaje de error, el caso de uso termina.
-#5.1. El usuario presiona que no desea eliminar, por ende se culmina el caso de uso.
+#4.1. El sistema emite mensaje de fallo en caso de no poder procesar la solicitud.
 |-
 |}
 {|
@@ -1164,28 +1150,21 @@ Este módulo se encarga de la gestión de boletos en su totalidad.
 *Administrador.
 |-
 !Disparador 
-|Seleccionar el botón de modificación de boleto
+|Seleccionar la opción de modificación de boleto en visualizar gestión boletos.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#1. El actor selecciona “modificar boleto” dentro de la pestaña de vuelos.
-#2. El sistema indica los parámetros necesarios para la búsqueda del boleto (tanto el nombre y apellido del pasajero, como el código de boleto/reserva.
-#3. El actor procede a ingresar los datos solicitados.
-#4. El sistema procede a la verificación de los datos, y muestra el detalle del boleto incluyendo fechas de partida y de llegada, origen y destino, hora de vuelo, vuelo, entre otros, para su posterior modificación.
+#1. El actor selecciona “modificar” dentro de la pestaña de visualizar boletos.
+#2. El sistema muestra el detalle del boleto incluyendo fechas de partida y de llegada, origen y destino, hora de vuelo, vuelo, entre otros, para su posterior modificación.
 #5. El usuario introduce las modificaciones que desea realizar.
-#6. El sistema verifica disponibilidad y las restricciones del boleto para cambio. Posteriormente se emite un mensaje con los resultados
-#7. El sistema emite nuevo estado del boleto y libera/actualiza los datos del vuelo.
+#6. El sistema verifica disponibilidad y las restricciones del boleto para cambio. Posteriormente se emite un mensaje con los resultados.
+#7. El sistema emite nuevo estado del boleto y actualiza los datos del vuelo.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-#1.1 El usuario presiona el botón cancelar, por ende el caso de uso termina.
-#3.1 Omisión de un parámetro obligatorio, se despliega un mensaje de error, regresar al paso 3.
-#3.2 El usuario introduce un valor incorrecto, se despliega un mensaje de error, volver al paso 3.
-#4.1 No coinciden los parámetros de búsqueda con algún boleto en la base de datos, se despliega un mensaje de error, el caso de uso termina.
 #6.1 No hay disponibilidad, el sistema emite mensaje de error, regresar al 5.
-#6.2 El boleto no puede ser modificado de acuerdo a las políticas de la aerolínea, por ende el caso de uso termina.
 |-
 |}
 {|
@@ -1210,30 +1189,24 @@ Este módulo se encarga de la gestión de boletos en su totalidad.
 *Operador.
 |-
 !Disparador 
-|Seleccionar “check-in”.
+|Seleccionar pase de abordaje dentro de la pestaña check in.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#1. El actor selecciona “check-in” dentro de la pestaña disponibles.
-#2. El sistema indica los parámetros necesarios para la búsqueda del boleto (tanto el nombre y apellido del pasajero, como el código de boleto/reserva.
+#1. El actor selecciona “Pase de Abordaje” dentro de la pestaña disponibles.
+#2. El sistema indica los parámetros necesarios para la búsqueda del boleto (pasaporte del usuario).
 #3. El actor procede a ingresar los datos solicitados.
-#4. El sistema procede a la verificación de los datos, y muestra el detalle del boleto incluyendo fechas de partida y de llegada, origen y destino, hora de vuelo, vuelo, entre otros. Adicionalmente se escoge al azar el asiento dentro del avión dependiendo del tipo de boleto.
-#5. Seguidamente se presenta un formulario para la carga del equipaje al sistema.
-#6. El usuario procede a ingresar la cantidad de maletas del pasajero, con su respectivo pesaje.
-#7. El sistema genera el boarding pass y se imprime.
-#8. El sistema asocia cada una de las maletas con el boarding pass e imprime identificación para colocar a cada una de estas.
+#4. El sistema procede a la verificación de los datos, y muestra todos los boletos asociados con ese pasajero.
+#5. El actor selecciona el boleto al que se le creará el pase de abordaje. Cabe destacar que es un pase de abordaje por vuelo.
+#6. El sistema muestra el detalle del boleto incluyendo fechas de partida y de llegada, origen y destino, hora de vuelo, vuelo, entre otros. Pregunta que vuelo desea asociar a ese pase de abordaje.
+#6. El actor ingresa el dato solicitado.
+#7. El sistema genera el pase de abordaje y se visualiza por pantalla.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-#1.1 El usuario presiona el botón cancelar, por ende el caso de uso termina.
-#3.1 Omisión de un parámetro obligatorio, se despliega un mensaje de error, regresar al paso 3.
-#3.2 El usuario introduce un valor incorrecto, se despliega un mensaje de error, volver al paso 3.
-#4.1 No coinciden los parámetros de búsqueda con algún boleto en la base de datos, se despliega un mensaje de error, el caso de uso termina.
-#4.2 El actor desea hacer la escogencia del asiento de forma manual, dependiendo de las restricciones del boleto, por lo que el sistema deberá realizar la validación de disponibilidad correspondiente.
-#6.1 Omisión de un parámetro obligatorio, se despliega un mensaje de error, regresar al paso 6.
-#6.2 El usuario introduce un valor incorrecto, se despliega un mensaje de error, volver al paso 6.
+#4.1 El usuario no tiene boletos asociados en el sistema, se deberá proceder primeramente a agregar boleto para luego generar el pase de abordaje.
 |-
 |}
 ==Módulo 6==

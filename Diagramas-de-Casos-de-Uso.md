@@ -3,7 +3,7 @@
 #BackOffice
 ##Modulo 1
 ### Módulo de ingreso, seguridad y landing page
-[ ![Diagrama Caso de Uso M01] (http://i.imgur.com/Bp5Yay9.png) ](http://i.imgur.com/Bp5Yay9.png)
+[ ![Diagrama Caso de Uso M01] (http://i.imgur.com/MPcbM5y.png) ](http://i.imgur.com/Bp5Yay9.png)
 
 ##Modulo 2
 ### Módulo para la gestión de aviones y sus características

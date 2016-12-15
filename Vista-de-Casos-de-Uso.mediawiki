@@ -1206,6 +1206,7 @@ Este módulo se encarga de la gestión de boletos en su totalidad.
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
+#1.1 El actor selecciona equipaje dentro de la pestaña de check in. Se solicita ingresar el pasaporte del pasajero, para la búsqueda de todos aquellos pases de abordaje. Al seleccionar alguno de ellos, aparece formulario para ingresar las maletas (máximo 2).
 #4.1 El usuario no tiene boletos asociados en el sistema, se deberá proceder primeramente a agregar boleto para luego generar el pase de abordaje.
 |-
 |}

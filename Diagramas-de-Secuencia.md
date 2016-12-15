@@ -60,8 +60,12 @@
 
 ##Modulo 12
 ### Módulo de Gestión de Usuarios
+### Agregar Usuario
 [ ![Diagrama Secuencia M12_1] (http://i.imgur.com/JOs8BMp.png) ](http://i.imgur.com/JOs8BMp.png)
+### Eliminar Usuario
 [ ![Diagrama Secuencia M12_2] (http://i.imgur.com/i0vixII.png) ](http://i.imgur.com/i0vixII.png)
+### Modificar Usuario
+[ ![Diagrama Secuencia M12_3] (http://i.imgur.com/cvBjPLL.png) ](http://i.imgur.com/cvBjPLL.png)
 
 ##Modulo 13
 ### Módulo para la gestión de roles 

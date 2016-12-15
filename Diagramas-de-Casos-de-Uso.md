@@ -42,7 +42,7 @@
 
 ##Modulo 9
 ### Módulo de gestión de hoteles por ciudad.
-[ ![Diagrama de Caso de Uso M09] (http://i.imgur.com/nTd9Abd.png)] (http://i.imgur.com/nTd9Abd.png)
+[ ![Diagrama de Caso de Uso M09] (http://i.imgur.com/cLVeDB8.png)] (http://i.imgur.com/cLVeDB8.png)
 
 ##Modulo 10
 ### Módulo de gestión de restaurantes por ciudad

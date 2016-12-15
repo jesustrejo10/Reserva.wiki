@@ -2051,7 +2051,7 @@ Este módulo se encarga del registro, modificación, eliminación y consulta de 
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-#1. El actor hace clic en el botón de "Cancelar" y regresar a la vista anterior.
+#1.3.1. El actor hace clic en el botón de "Cancelar" y regresar a la vista anterior.
 
 |-
 |}
@@ -2084,18 +2084,18 @@ Este módulo se encarga del registro, modificación, eliminación y consulta de 
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#1. El actor selecciona la opción “Hoteles” → ”Modificar Hotel”. 
+#1. El actor selecciona la opción “Gestión de Hoteles” → ”Visualizar” → "Modificar". 
 #2. El sistema despliega una lista con los Hoteles registrados.
 #3. El actor selecciona el hotel a modificar.
 #4. El sistema despliega un formulario para la modificación de datos del hotel.
-#5. El actor modifica los datos correspondientes del hotel y selecciona la opción "Modificar".
+#5. El actor modifica los datos correspondientes del hotel y selecciona la opción "Enviar".
 #6. El sistema notifica que la modificación fue exitosa.
 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-No existen extensiones para este caso de uso.
+#1.5.1. El actor hace clic en el botón de "Cancelar" y regresar a la vista anterior
 
 |-
 |}
@@ -2123,12 +2123,12 @@ No existen extensiones para este caso de uso.
 *Administrador.
 |-
 !Disparador 
-|Seleccionar la opción “Hoteles” → “Consultar Hotel”.
+|Seleccionar la opción “Gestión de Hoteles” → “Visualizar”.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#1. El actor selecciona la opción “Hoteles” → ”Consultar Hotel”. 
+#1. El actor selecciona la opción “Gestión de Hoteles” → "Visualizar”. 
 #2. El sistema despliega una lista con los hoteles registrados. 
 #3. El actor selecciona el hotel a consultar.
 #4. El sistema muestra los datos del hotel.
@@ -2144,36 +2144,36 @@ No existen extensiones para este caso de uso.
 
 {|
 !Caso de Uso
-|RES_CU_BO_9_4 (Eliminar Hotel)
+|RES_CU_BO_9_4 (Deshabilitar Hotel)
 |-
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
 #1. Conexión de red.
 #2. Ingresar al sistema como administrador.
-#3. El hotel a eliminar debe estar registrado en el sistema.
+#3. El hotel a deshabilitar debe estar registrado en el sistema.
 
 |-
 !Condición Final del Éxito
-|Eliminación del/los hotel/es.
+|Deshabilitar el/los hotel/es.
 |-
 !Condición Final de Fallo
-|No se logra eliminar el hotel.
+|No se logra deshabilitar el hotel.
 |-
 !Actor Primario
 |
 *Administrador.
 |-
 !Disparador 
-|Seleccionar la opción “Hoteles” → “Eliminar Hotel”.
+|Seleccionar la opción “Gestión de Hoteles” → "Visualizar” → "Deshabilitar".
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#1. El actor selecciona la opción “Hoteles” → ”Eliminar Hotel”. 
+#1. El actor selecciona la opción “Gestión de Hoteles” → "Visualizar” → "Deshabilitar". 
 #2. El sistema despliega una lista con los hoteles registrados. 
-#3. El actor selecciona el hotel a eliminar.
-#4. El sistema notifica que el hotel fue eliminado exitosamente.
+#3. El actor selecciona el hotel a deshabilitar.
+#4. El sistema notifica que el hotel fue deshabilitado exitosamente.
 
 |-
 !colspan="2"|Extensiones

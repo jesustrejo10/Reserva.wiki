@@ -60,7 +60,7 @@
 
 ##Modulo 12
 ### Módulo de Gestión de Usuarios
-[ ![Diagrama Secuencia M12_1] (http://i.imgur.com/BVFAQJ9.png) ](http://i.imgur.com/BVFAQJ9.png)
+[ ![Diagrama Secuencia M12_1] (http://i.imgur.com/JOs8BMp.png](http://i.imgur.com/JOs8BMp.png)
 [ ![Diagrama Secuencia M12_2] (http://i.imgur.com/fmoUSh3.png) ](http://i.imgur.com/fmoUSh3.png)
 [ ![Diagrama Secuencia M12_3] (http://i.imgur.com/MJv5rnx.png) ](http://i.imgur.com/MJv5rnx.png)
 

@@ -23,7 +23,7 @@ seguridad mediante técnicas de encriptamiento y un servicio de login.
 !Actor Primario
 |*Usuario.
 |-
-!Disparador 
+!Disparador
 |Introduce su “Usuario” y “Contraseña” y luego selecciona la opción “Aceptar”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -116,7 +116,7 @@ No existen extensiones para este caso de uso
 # 2-A. El código de activación o el correo introducido son invalidos.
 # 2-A1. El sistema despliega un mensaje indicando “Datos invalidos”.
 # 3-A. La contraseña de confirmacion es distinta a la contraseña que se quiere cambiar.
-# 3-A1. El sistema despliega un mensaje informando que las contraseñas deben ser iguales. 
+# 3-A1. El sistema despliega un mensaje informando que las contraseñas deben ser iguales.
 |-
 |}
 
@@ -136,17 +136,17 @@ No existen extensiones para este caso de uso
 |El usuario no puede ser verificado
 |-
 !Actor Primario
-|  
+|
 *Sistema.
 |-
-!Disparador 
+!Disparador
 |El sistema recibe el “Usuario” y “Password” de un usuario determinado.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
 # El sistema recibe el nombre de usuario y la contraseña de un usuario del sistema.
-# El sistema verifica que el usuario existe en la base de datos. 
+# El sistema verifica que el usuario existe en la base de datos.
 # El sistema corrobora que el password pertenece a dicho nombre de usuario. El CU termina.
 |-
 !colspan="2"|Extensiones
@@ -197,7 +197,7 @@ No existen extensiones para este caso de uso.
 
 ==Módulo 2==
 === Módulo para la  Gestión de aviones y sus características ===
-Este módulo se encarga del registro, edición y consulta de aviones con sus características. 
+Este módulo se encarga del registro, edición y consulta de aviones con sus características.
 
 {|
 !Caso de Uso
@@ -219,7 +219,7 @@ Este módulo se encarga del registro, edición y consulta de aviones con sus car
 |
 *Administrador.
 |-
-!Disparador 
+!Disparador
 |El administrador le da clic al botón agregar avión.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -228,14 +228,14 @@ Este módulo se encarga del registro, edición y consulta de aviones con sus car
 #1. El actor ingresa al sistema
 #2. El actor cliquea en la opción Avión.
 #3. El sistema muestra la opción agregar avión.
-#4. El actor llena los datos del formulario y le da clic al botón agregar avión. 
-#5. El sistema verifica la información del formulario, crea el avión y envía un mensaje de éxito al actor. 
+#4. El actor llena los datos del formulario y le da clic al botón agregar avión.
+#5. El sistema verifica la información del formulario, crea el avión y envía un mensaje de éxito al actor.
 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-#1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+#1. El actor le da clic al botón de cancelar y regresa a la vista anterior.
 #2. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique el error y lo envíe nuevamente.
 #3. El actor corrige errores y reenvía el formulario.
 |-
@@ -256,14 +256,14 @@ Este módulo se encarga del registro, edición y consulta de aviones con sus car
 |Información del avión modificada y guardada en la base de datos correctamente.
 |-
 !Condición Final de Fallo
-|Que no se modifique el avión. 
+|Que no se modifique el avión.
 |-
 !Actor Primario
 |
 *Administrador
 *Operador
 |-
-!Disparador 
+!Disparador
 |Seleccionar la opción “Gestión de Avión” →”Editar avión”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -271,15 +271,15 @@ Este módulo se encarga del registro, edición y consulta de aviones con sus car
 |colspan="2"|
 #1. El actor ingresa al sistema
 #2. El actor cliquea en la opción avión.
-#3. El actor selecciona editar avión 
+#3. El actor selecciona editar avión
 #4. El sistema muestra el formulario con los datos del avión para su edición.
-#5.  El actor llena los datos del formulario y le da clic al botón continuar. 
+#5.  El actor llena los datos del formulario y le da clic al botón continuar.
 #6. El sistema verifica la información del formulario, edita el avión y envía un mensaje de éxito al actor.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-#1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+#1. El actor le da clic al botón de cancelar y regresa a la vista anterior.
 #2. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique el error y lo envíe nuevamente.
 #3. El actor corrige errores y reenvía el formulario.
 |-
@@ -304,7 +304,7 @@ Este módulo se encarga del registro, edición y consulta de aviones con sus car
 |
 *Administrador.
 |-
-!Disparador 
+!Disparador
 |El administrador le da clic al botón agregar falla.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -313,13 +313,13 @@ Este módulo se encarga del registro, edición y consulta de aviones con sus car
 #1. El actor ingresa al sistema
 #2. El actor cliquea en la opción Avión.
 #3. El sistema muestra la opción agregar fallo.
-#4. El actor llena los datos del formulario y le da clic al botón agregar fallo. 
+#4. El actor llena los datos del formulario y le da clic al botón agregar fallo.
 #5. El sistema verifica la información del formulario, agrega el fallo y envía un mensaje de éxito al actor.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-#1.  El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+#1.  El actor le da clic al botón de cancelar y regresa a la vista anterior.
 #2. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique el error y lo envíe nuevamente.
 #3. El actor corrige errores y reenvía el formulario.
 |-
@@ -340,13 +340,13 @@ Este módulo se encarga del registro, edición y consulta de aviones con sus car
 |Deshabilitar el avión con éxito
 |-
 !Condición Final de Fallo
-|Que no se inactive el avión. 
+|Que no se inactive el avión.
 |-
 !Actor Primario
 |
 *Administrador
 |-
-!Disparador 
+!Disparador
 |Seleccionar la opción “Gestión de Avión” → ”Editar avión” →”Deshabilitar avión”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -364,8 +364,8 @@ Este módulo se encarga del registro, edición y consulta de aviones con sus car
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-#1. El actor le da clic al botón de atrás y regresa a la opción anterior. 
-#2. El actor le da clic al botón de cancelar y regresa a la opción anterior. 
+#1. El actor le da clic al botón de atrás y regresa a la opción anterior.
+#2. El actor le da clic al botón de cancelar y regresa a la opción anterior.
 #3. El sistema no puede deshabilitar el avión y muestra un mensaje de error de confirmación “El avión no se pudo deshabilitar”.
 |-
 |}
@@ -385,13 +385,13 @@ Este módulo se encarga del registro, edición y consulta de aviones con sus car
 |Habilitar el avión con éxito
 |-
 !Condición Final de Fallo
-|Que no se habilite el avión. 
+|Que no se habilite el avión.
 |-
 !Actor Primario
 |
 *Administrador
 |-
-!Disparador 
+!Disparador
 |Seleccionar la opción “Gestión de Avión” → ”Editar avión” →”Habilitar avión”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -409,8 +409,8 @@ Este módulo se encarga del registro, edición y consulta de aviones con sus car
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-#1. El actor le da clic al botón de atrás y regresa a la opción anterior. 
-#2. El actor le da clic al botón de cancelar y regresa a la opción anterior. 
+#1. El actor le da clic al botón de atrás y regresa a la opción anterior.
+#2. El actor le da clic al botón de cancelar y regresa a la opción anterior.
 #3. El sistema no puede habilitar el avión y muestra un mensaje de error de confirmación “El avión no se pudo habilitar”.
 |-
 |}
@@ -429,14 +429,14 @@ Este módulo se encarga del registro, edición y consulta de aviones con sus car
 |Consultar el avión con éxito
 |-
 !Condición Final de Fallo
-|Que no se pueda consultar el avión. 
+|Que no se pueda consultar el avión.
 |-
 !Actor Primario
 |
 *Administrador
 * Operador
 |-
-!Disparador 
+!Disparador
 |Seleccionar la opción “Gestión de Avión” → ”Consultar avión”
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -444,15 +444,15 @@ Este módulo se encarga del registro, edición y consulta de aviones con sus car
 |colspan="2"|
 #1 El actor ingresa al sistema
 #2. El actor cliquea en la opción avión.
-#3. El actor selecciona consultar avión 
+#3. El actor selecciona consultar avión
 #4. El sistema muestra los campos de identificación del avión para realizar la consulta.
-#5.  El actor llena los datos y le da clic al botón continuar. 
-#6. El sistema verifica la información, muestra los datos del avión y envía un mensaje de éxito al actor. 
+#5.  El actor llena los datos y le da clic al botón continuar.
+#6. El sistema verifica la información, muestra los datos del avión y envía un mensaje de éxito al actor.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-#1. El actor le da clic al botón de cancelar y regresa a la opción anterior. 
+#1. El actor le da clic al botón de cancelar y regresa a la opción anterior.
 #2. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique el error y lo envíe nuevamente.
 #3. El actor corrige errores y reenvía los datos.
 |-
@@ -472,13 +472,13 @@ Este módulo se encarga del registro, edición y consulta de aviones con sus car
 |Consultar las estadísticas con éxito
 |-
 !Condición Final de Fallo
-|Que no se pueda consultar las estadísticas del avión. 
+|Que no se pueda consultar las estadísticas del avión.
 |-
 !Actor Primario
 |
 *Administrador
 |-
-!Disparador 
+!Disparador
 |Seleccionar la opción “Gestión de Avión” → ”Consultar estadísticas”
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -486,13 +486,13 @@ Este módulo se encarga del registro, edición y consulta de aviones con sus car
 |colspan="2"|
 #1. El actor ingresa al sistema
 #2. El actor cliquea en la opción avión.
-#3. El actor selecciona consultar estadísticas 
+#3. El actor selecciona consultar estadísticas
 #4. El sistema muestra las estadísticas.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-#1. El actor le da clic al botón de cancelar y regresa a la opción anterior. 
+#1. El actor le da clic al botón de cancelar y regresa a la opción anterior.
 #2. El sistema encuentra errores, envía un mensaje al actor para que modifique el error y lo envíe nuevamente.
 |-
 |}
@@ -511,14 +511,14 @@ Este módulo se encarga del registro, edición y consulta de aviones con sus car
 |Consultar los fallos con éxito
 |-
 !Condición Final de Fallo
-|Que no se pueda consultar los fallos del avión. 
+|Que no se pueda consultar los fallos del avión.
 |-
 !Actor Primario
 |
 *Administrador
 *Operador
 |-
-!Disparador 
+!Disparador
 |Seleccionar la opción “Gestión de Avión” → ”Consultar fallo”
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -526,15 +526,15 @@ Este módulo se encarga del registro, edición y consulta de aviones con sus car
 |colspan="2"|
 #1. El actor ingresa al sistema
 #2. El actor cliquea en la opción avión.
-#3. El actor selecciona consultar fallo 
+#3. El actor selecciona consultar fallo
 #4. El sistema muestra los campos de identificación del avión para realizar la consulta.
-#5. El actor llena los datos y le da clic al botón continuar. 
-#6. El sistema verifica la información, muestra los datos del avión y envía un mensaje de éxito al actor. 
+#5. El actor llena los datos y le da clic al botón continuar.
+#6. El sistema verifica la información, muestra los datos del avión y envía un mensaje de éxito al actor.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-#1. El actor le da clic al botón de cancelar y regresa a la opción anterior. 
+#1. El actor le da clic al botón de cancelar y regresa a la opción anterior.
 #2. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique el error y lo envíe nuevamente.
 #3. El actor corrige errores y reenvía los datos.
 |-
@@ -556,14 +556,14 @@ Este módulo se encarga del registro, edición y consulta de aviones con sus car
 |Consultar las características con éxito
 |-
 !Condición Final de Fallo
-|Que no se pueda consultar las características del avión. 
+|Que no se pueda consultar las características del avión.
 |-
 !Actor Primario
 |
 *Administrador
 *Operador
 |-
-!Disparador 
+!Disparador
 |Seleccionar la opción “Gestión de Avión” → ”Consultar características”
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -577,7 +577,7 @@ Este módulo se encarga del registro, edición y consulta de aviones con sus car
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-#1. El actor le da clic al botón de cancelar y regresa a la opción anterior. 
+#1. El actor le da clic al botón de cancelar y regresa a la opción anterior.
 #2. El sistema encuentra errores, envía un mensaje al actor para que modifique el error y lo envíe nuevamente.
 |-
 |}
@@ -609,7 +609,7 @@ Este módulo se encarga de la gestión de rutas, agregar, consultar, modificar, 
 *Administrador.
 *Cargador
 |-
-!Disparador 
+!Disparador
 |Seleccionar la opción “Gestión de Rutas Comerciales” → ”Agregar Ruta Comercial”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -662,7 +662,7 @@ Este módulo se encarga de la gestión de rutas, agregar, consultar, modificar, 
 *Administrador.
 *Cargador
 |-
-!Disparador 
+!Disparador
 |Seleccionar la opción “Gestión de Rutas Comerciales”→”Modificar Ruta Comercial”
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -716,7 +716,7 @@ Este módulo se encarga de la gestión de rutas, agregar, consultar, modificar, 
 *Administrador.
 *Cargador
 |-
-!Disparador 
+!Disparador
 |Seleccionar la opción “Gestión de Ruta Comerciales”→”Consultar Ruta Comerciales”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -758,7 +758,7 @@ Este módulo se encarga de la gestión de rutas, agregar, consultar, modificar, 
 |
 *Administrador.
 |-
-!Disparador 
+!Disparador
 |Seleccionar la opción “Gestión de Rutas Comerciales”→”Modificar Rutas Comerciales”→”Activar/Inactivar”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -795,7 +795,7 @@ Este módulo se encarga de la gestión de rutas, agregar, consultar, modificar, 
 *Administrador.
 *Cargador
 |-
-!Disparador 
+!Disparador
 |Seleccionar la opción “Gestión de Rutas Comerciales” → ”Agregar Ruta Comercial”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -853,7 +853,7 @@ Este módulo se encarga del registro de vuelos con sus respectivas escalas y con
 *Administrador.
 *Cargador
 |-
-!Disparador 
+!Disparador
 |eleccionar la opción “Gestión de Vuelos” → “Agregar Vuelo”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -892,14 +892,14 @@ Este módulo se encarga del registro de vuelos con sus respectivas escalas y con
 |Información del vuelo modificada y guardada en la base de datos correctamente.
 |-
 !Condición Final de Fallo
-|Que no se modifique el cliente y muestre los datos. 
+|Que no se modifique el cliente y muestre los datos.
 |-
 !Actor Primario
 |
 *Administrador
 *Cargador
 |-
-!Disparador 
+!Disparador
 |Seleccionar la opción “Gestión de Vuelos” →”Modificar Vuelo”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -910,7 +910,7 @@ Este módulo se encarga del registro de vuelos con sus respectivas escalas y con
 #3. El Administrador selecciona la opción de Modificar.
 #4. El administrador modifica toda la información que se necesite cambiar sobre el vuelo.
 #5. El administrador selecciona el botón Modificar.
-#6. El administrador guarda las modificaciones de la propuesta y actualiza la información en la base de datos. El caso de uso termina. 
+#6. El administrador guarda las modificaciones de la propuesta y actualiza la información en la base de datos. El caso de uso termina.
 
 |-
 !colspan="2"|Extensiones
@@ -946,7 +946,7 @@ Este módulo se encarga del registro de vuelos con sus respectivas escalas y con
 |
 *Administrador.
 |-
-!Disparador 
+!Disparador
 |Seleccionar la opción “Gestión de Vuelos” →”Eliminar Vuelo”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -957,7 +957,7 @@ Este módulo se encarga del registro de vuelos con sus respectivas escalas y con
 #3. El administrador selecciona la opción de Eliminar.
 #4. Se muestra un mensaje de confirmación de eliminación. El administrador selecciona la opción aceptar.
 #5. El sistema elimina el vuelo de la lista de vuelos de todos los usuarios que participen en él y elimina en la base de datos.
-#6. El sistema muestra mensaje de éxito al eliminar el vuelo. El caso de uso termina. 
+#6. El sistema muestra mensaje de éxito al eliminar el vuelo. El caso de uso termina.
 
 |-
 !colspan="2"|Extensiones
@@ -992,7 +992,7 @@ Este módulo se encarga del registro de vuelos con sus respectivas escalas y con
 *Cargador.
 *Operador.
 |-
-!Disparador 
+!Disparador
 |Seleccionar la opción “Gestión de Vuelos” →”Consultar Vuelo”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -1032,10 +1032,10 @@ Este módulo se encarga de la gestión de boletos en su totalidad.
 |-
 !Actor Primario
 |
-*Administrador. 
+*Administrador.
 *Operador.
 |-
-!Disparador 
+!Disparador
 |Seleccionar el botón de agregar dentro de la pestaña gestión de boletos
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -1077,7 +1077,7 @@ Este módulo se encarga de la gestión de boletos en su totalidad.
 *Administrador.
 *Operador.
 |-
-!Disparador 
+!Disparador
 |Seleccionar opción visualizar dentro de la pestaña gestión boletos.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -1086,7 +1086,7 @@ Este módulo se encarga de la gestión de boletos en su totalidad.
 #1. El actor selecciona visualizar dentro de la pestaña gestión boletos.
 #2. El sistema muestra los boletos creados.
 #3. El actor procede a seleccionar el boleto a consultar.
-#4. El sistema procede a la verificación de los datos, y muestra el detalle del boleto incluyendo fechas de partida y de llegada, origen y destino, hora de vuelo, vuelo, entre otros. 
+#4. El sistema procede a la verificación de los datos, y muestra el detalle del boleto incluyendo fechas de partida y de llegada, origen y destino, hora de vuelo, vuelo, entre otros.
 |-
 !colspan="2"|Extensiones
 |-
@@ -1114,7 +1114,7 @@ Este módulo se encarga de la gestión de boletos en su totalidad.
 |
 *Administrador.
 |-
-!Disparador 
+!Disparador
 |Seleccionar la opción de eliminar dentro de visualizar de gestión boletos.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -1149,7 +1149,7 @@ Este módulo se encarga de la gestión de boletos en su totalidad.
 |
 *Administrador.
 |-
-!Disparador 
+!Disparador
 |Seleccionar la opción de modificación de boleto en visualizar gestión boletos.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -1188,7 +1188,7 @@ Este módulo se encarga de la gestión de boletos en su totalidad.
 *Administrador.
 *Operador.
 |-
-!Disparador 
+!Disparador
 |Seleccionar pase de abordaje dentro de la pestaña check in.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -1236,7 +1236,7 @@ Este módulo se encarga de asignar comidas y bebidas a los distintos vuelos en b
 *Administrador.
 *Cargador.
 |-
-!Disparador 
+!Disparador
 |Seleccionar la opción “Gestión de comidas” →”Agregar por vuelo”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -1281,7 +1281,7 @@ Este módulo se encarga de asignar comidas y bebidas a los distintos vuelos en b
 *Administrador.
 *Cargador.
 |-
-!Disparador 
+!Disparador
 |Seleccionar la opción “Gestión de comidas” →”Agregar por vuelo”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -1326,7 +1326,7 @@ Este módulo se encarga de asignar comidas y bebidas a los distintos vuelos en b
 *Administrador.
 
 |-
-!Disparador 
+!Disparador
 |Seleccionar la opción de “Gestión de comidas” →”Administrar”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -1367,7 +1367,7 @@ Este módulo se encarga de asignar comidas y bebidas a los distintos vuelos en b
 *Administrador.
 
 |-
-!Disparador 
+!Disparador
 |Seleccionar la opción de “Gestión de comidas” →”Administrar”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -1414,7 +1414,7 @@ Este módulo se encarga de asignar comidas y bebidas a los distintos vuelos en b
 *Administrador.
 
 |-
-!Disparador 
+!Disparador
 |Seleccionar la opción de “Gestión de comidas” →”Administrar”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -1454,7 +1454,7 @@ Este módulo se encarga de asignar comidas y bebidas a los distintos vuelos en b
 *Administrador.
 
 |-
-!Disparador 
+!Disparador
 |Seleccionar la opción de “Gestión de comidas” →”Administrar”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -1494,7 +1494,7 @@ Este módulo se encarga de asignar comidas y bebidas a los distintos vuelos en b
 *Administrador.
 
 |-
-!Disparador 
+!Disparador
 |Seleccionar la opción de “Gestión de comidas” →”Consultar”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -1537,7 +1537,7 @@ Este módulo se encarga de solventar los extravíos de equipaje.
 |
 *Operador.
 |-
-!Disparador 
+!Disparador
 | El actor le da clic al botón de agregar extravío.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -1550,7 +1550,7 @@ Este módulo se encarga de solventar los extravíos de equipaje.
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-2.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+2.1. El actor le da clic al botón de cancelar y regresa a la vista anterior.
 
 3.1. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique error y lo envíe nuevamente.
 |-
@@ -1576,7 +1576,7 @@ Este módulo se encarga de solventar los extravíos de equipaje.
 |
 *Operador.
 |-
-!Disparador 
+!Disparador
 | El actor le da clic al botón de modificar extravío de equipaje.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -1589,7 +1589,7 @@ Este módulo se encarga de solventar los extravíos de equipaje.
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-2.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+2.1. El actor le da clic al botón de cancelar y regresa a la vista anterior.
 3.1. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique error y lo envíe nuevamente.
 |-
 |}
@@ -1614,7 +1614,7 @@ Este módulo se encarga de solventar los extravíos de equipaje.
 |
 *Operador.
 |-
-!Disparador 
+!Disparador
 | El actor le da clic al botón de Consultar extravío de equipaje.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -1631,8 +1631,8 @@ Este módulo se encarga de solventar los extravíos de equipaje.
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-2.1. El actor le da clic al botón de atrás y regresa a la vista anterior. 
-4.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+2.1. El actor le da clic al botón de atrás y regresa a la vista anterior.
+4.1. El actor le da clic al botón de cancelar y regresa a la vista anterior.
 7.1. La página no puede mostrar el extravío y muestra de un mensaje de error.
 |-
 |}
@@ -1657,7 +1657,7 @@ Este módulo se encarga de solventar los extravíos de equipaje.
 |
 *Operador.
 |-
-!Disparador 
+!Disparador
 | El actor le da clic al botón de Eliminar extravío de equipaje.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -1674,8 +1674,8 @@ Este módulo se encarga de solventar los extravíos de equipaje.
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-2.1. El actor le da clic al botón de atrás y regresa a la vista anterior. 
-4.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+2.1. El actor le da clic al botón de atrás y regresa a la vista anterior.
+4.1. El actor le da clic al botón de cancelar y regresa a la vista anterior.
 7.1.  La página no puede eliminar el extravío y muestra de un mensaje de error.
 |-
 |}
@@ -1701,7 +1701,7 @@ Este módulo se encarga de solventar los extravíos de equipaje.
 |
 *Operador.
 |-
-!Disparador 
+!Disparador
 | El actor le da clic al botón de modificar status.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -1717,7 +1717,7 @@ Este módulo se encarga de solventar los extravíos de equipaje.
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-2.1. El actor puede regresar a la vista anterior. 
+2.1. El actor puede regresar a la vista anterior.
 |-
 |}
 
@@ -1747,7 +1747,7 @@ Este módulo se encarga del registro de vehículos por ciudad.
 |
 *Administrador.
 |-
-!Disparador 
+!Disparador
 |Seleccionar la opción “Gestión de Automóvil” → “Agregar Automóvil”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -1787,13 +1787,13 @@ Este módulo se encarga del registro de vehículos por ciudad.
 |Modificación del automóvil realizada con éxito.
 |-
 !Condición Final de Fallo
-|No se pudo modificar el automóvil. 
+|No se pudo modificar el automóvil.
 |-
 !Actor Primario
 |
 *Administrador
 |-
-!Disparador 
+!Disparador
 |Seleccionar la opción “Gestión de Automóvil” →”Modificar Automóvil”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -1804,7 +1804,7 @@ Este módulo se encarga del registro de vehículos por ciudad.
 #3. El Administrador selecciona la opción de Modificar.
 #4. El administrador modifica toda la información que se necesite cambiar sobre el automóvil.
 #5. El administrador selecciona el botón Modificar.
-#6. El administrador guarda las modificaciones de la propuesta y actualiza la información en la base de datos. El caso de uso termina. 
+#6. El administrador guarda las modificaciones de la propuesta y actualiza la información en la base de datos. El caso de uso termina.
 
 |-
 !colspan="2"|Extensiones
@@ -1837,7 +1837,7 @@ Este módulo se encarga del registro de vehículos por ciudad.
 |
 *Administrador.
 |-
-!Disparador 
+!Disparador
 |Seleccionar la opción “Gestión de automóvil” →”Buscar Vuelo”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -1878,7 +1878,7 @@ Este módulo se encarga del registro de vehículos por ciudad.
 |
 *Administrador.
 |-
-!Disparador 
+!Disparador
 |Seleccionar la opción “Gestión de automóvil” →”Listar automóvil”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -1918,7 +1918,7 @@ Este módulo se encarga del registro de vehículos por ciudad.
 |
 *Administrador.
 |-
-!Disparador 
+!Disparador
 |Seleccionar la opción “Gestión de automóvil” →”Listar automóvil” →”Activar”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -1961,7 +1961,7 @@ Este módulo se encarga del registro de vehículos por ciudad.
 |
 *Administrador.
 |-
-!Disparador 
+!Disparador
 |Seleccionar la opción “Gestión de automóvil” →”Listar automóvil” →”desactivar”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -2010,13 +2010,13 @@ Este módulo permite agregar, consultar, modificar y deshabilitar hoteles.
 |
 *Administrador.
 |-
-!Disparador 
+!Disparador
 |Seleccionar la opción “Gestión de Hoteles” → “Agregar”.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#1. El actor selecciona la opción “Gestión de Hoteles” → ”Agregar”. 
+#1. El actor selecciona la opción “Gestión de Hoteles” → ”Agregar”.
 #2. El sistema despliega un formulario para el ingreso de datos del hotel.
 #3. El actor ingresa los datos válidos del hotel a crear, y presiona el botón "Guardar".
 #4. El sistema notifica que el registro fue exitoso.
@@ -2052,13 +2052,13 @@ Este módulo permite agregar, consultar, modificar y deshabilitar hoteles.
 |
 *Administrador.
 |-
-!Disparador 
+!Disparador
 |Seleccionar la opción “Gestión de Hoteles” → “Visualizar” → "Modificar".
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#1. El actor selecciona la opción “Gestión de Hoteles” → ”Visualizar” → "Modificar". 
+#1. El actor selecciona la opción “Gestión de Hoteles” → ”Visualizar” → "Modificar".
 #2. El sistema despliega una lista con los Hoteles registrados.
 #3. El actor selecciona el hotel a modificar.
 #4. El sistema despliega un formulario para la modificación de datos del hotel.
@@ -2096,14 +2096,14 @@ Este módulo permite agregar, consultar, modificar y deshabilitar hoteles.
 |
 *Administrador.
 |-
-!Disparador 
+!Disparador
 |Seleccionar la opción “Gestión de Hoteles” → “Visualizar”.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#1. El actor selecciona la opción “Gestión de Hoteles” → “Visualizar”. 
-#2. El sistema despliega una lista con los hoteles registrados. 
+#1. El actor selecciona la opción “Gestión de Hoteles” → “Visualizar”.
+#2. El sistema despliega una lista con los hoteles registrados.
 
 
 |-
@@ -2137,14 +2137,14 @@ No existen extensiones para este caso de uso.
 |
 *Administrador.
 |-
-!Disparador 
+!Disparador
 |Seleccionar la opción “Gestión de Hoteles” → “Visualizar” → “Deshabilitar”.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#1. El actor selecciona la opción “Gestión de Hoteles” → “Visualizar” → “Deshabilitar”. 
-#2. El sistema despliega una lista con los hoteles registrados. 
+#1. El actor selecciona la opción “Gestión de Hoteles” → “Visualizar” → “Deshabilitar”.
+#2. El sistema despliega una lista con los hoteles registrados.
 #3. El actor selecciona el hotel a deshabilitar.
 #4. El sistema notifica que el hotel fue deshabilitado exitosamente.
 
@@ -2158,10 +2158,49 @@ No existen extensiones para este caso de uso.
 |}
 
 ==Módulo 10==
-=== Módulo para la ===
-Este módulo se encarga del 
-
-Este módulo se encarga de la consulta, modificación, activación y desactivación de las ofertas y paquetes
+=== Módulo para la gestión de restaurantes ===
+Este módulo se encarga de la consulta, modificación, creación y eliminación de los registros de restaurante.
+{|
+!Caso de Uso
+| RES_CU_BO_10_1 (Agregar Restaurante)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#1. El usuario ingreso al sistema e inicio sesión.
+#2. El usuario selecciona la opción de Gestión de Restaurantes
+#3. El usuario selecciona Agregar Restaurante.
+|-
+!Condición Final del Éxito
+| Se ha creado un restaurante.
+|-
+!Condición Final de Fallo
+|No se pudo agregar el restaurante.
+|-
+!Actor Primario
+|
+*Administrador.
+*Cargador
+|-
+!Disparador
+|Seleccionar la opción “Gestión de Restaurantes” → “Agregar Restaurante”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1.	El actor ingresa al sistema
+#2.	El actor cliquea en la opción restaurant.
+#3.	El sistema muestra la opción agregar restaurant.
+#4.	El actor llena los datos del formulario y le da clic al botón agregar.
+#5.	El sistema verifica la información del formulario, crea el restaurante y envía un mensaje de éxito al actor.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#4.1 El actor selecciona cancelar y regresa a la vista anterior.
+#4.2 El sistema verifica los datos y encuentra errores, envía un mensaje al actor para modificar el error y enviarlo nuevamente.
+|-
+|}
 
 ==Módulo 11==
 === Módulo para la gestión de ofertas y paquetes ===
@@ -2188,7 +2227,7 @@ Este módulo se encarga de la consulta, modificación, activación y desactivaci
 *Administrador.
 *Cargador
 |-
-!Disparador 
+!Disparador
 |Seleccionar la opción “Gestión de Ofertas y Paquetes” → “Crear Paquete”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -2230,7 +2269,7 @@ Este módulo se encarga de la consulta, modificación, activación y desactivaci
 |
 *Administrador.
 |-
-!Disparador 
+!Disparador
 |Seleccionar la opción “Gestión de Ofertas y Paquetes” → “Crear Oferta”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -2284,7 +2323,7 @@ Este módulo se encarga de la consulta, modificación, activación y desactivaci
 *Administrador.
 *Cargador.
 |-
-!Disparador 
+!Disparador
 |Seleccionar la opción “Gestión de Ofertas y Paquetes” → “Visualizar Paquete”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -2334,7 +2373,7 @@ Este módulo se encarga de la consulta, modificación, activación y desactivaci
 |
 *Administrador.
 |-
-!Disparador 
+!Disparador
 |Seleccionar la opción “Gestión de Ofertas y Paquetes” → “Visualizar Oferta”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -2385,7 +2424,7 @@ Este módulo se encarga de la consulta, modificación, activación y desactivaci
 *Administrador.
 *Cargador
 |-
-!Disparador 
+!Disparador
 |Seleccionar la opción “Gestión de Ofertas y Paquetes” → “Visualizar Paquete”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -2422,7 +2461,7 @@ Este módulo se encarga de la consulta, modificación, activación y desactivaci
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
-#1. El usuario ingreso al sistema e inicio sesión. 
+#1. El usuario ingreso al sistema e inicio sesión.
 #2. El usuario selecciona la opción de Gestión de Ofertas y Paquetes.
 #3. El usuario selecciona Visualizar Oferta.
 |-
@@ -2436,7 +2475,7 @@ Este módulo se encarga de la consulta, modificación, activación y desactivaci
 |
 *Administrador.
 |-
-!Disparador 
+!Disparador
 |Seleccionar la opción “Gestión de Ofertas y Paquetes” → “Visualizar Oferta”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -2467,21 +2506,21 @@ Este módulo se encarga de la creación, modificación, eliminación y visualiza
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
-# Poseer una cuenta con el rol administrador. 
+# Poseer una cuenta con el rol administrador.
 # Haber ingresado al Sistema de Gestión de Usuarios.
 |-
 !Condición Final del Éxito
-| El actor agrega un usuario con éxito. 
+| El actor agrega un usuario con éxito.
 |-
 !Condición Final de Fallo
-|El actor no logra agregar usuario. 
+|El actor no logra agregar usuario.
 |-
 !Actor Primario
 |
 *Administrador.
 
 |-
-!Disparador 
+!Disparador
 |El actor hace click en el botón “Crear usuario”
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -2498,7 +2537,7 @@ Este módulo se encarga de la creación, modificación, eliminación y visualiza
 |colspan="2"|
 #3.1 El sistema detecta campos inválidos y lo notifica al actor
 #3.2 El sistema encuentra que el usuario ya está registrado y notifica al actor
-#1.1 El usuario presiona el botón “cancelar” lo que finaliza el proceso. 
+#1.1 El usuario presiona el botón “cancelar” lo que finaliza el proceso.
 |-
 |}
 {|
@@ -2508,30 +2547,30 @@ Este módulo se encarga de la creación, modificación, eliminación y visualiza
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
-#1. Haber ingresado al Sistema de Gestión de Usuarios 
-#2. Poseer una cuenta con el rol administrador. 
+#1. Haber ingresado al Sistema de Gestión de Usuarios
+#2. Poseer una cuenta con el rol administrador.
 |-
 !Condición Final del Éxito
-| El actor modifica con éxito los datos de algún usuario. 
+| El actor modifica con éxito los datos de algún usuario.
 |-
 !Condición Final de Fallo
-|El actor no logra modificar datos de un usuario seleccionado.  
+|El actor no logra modificar datos de un usuario seleccionado.
 |-
 !Actor Primario
 |
 *Administrador.
 |-
-!Disparador 
+!Disparador
 |El actor hace click en el icono de “edición” de la sección de acciones
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#1. El actor llena los campos solicitados para modificar datos. 
+#1. El actor llena los campos solicitados para modificar datos.
 #2. El actor hace click en el botón “Guardar Cambios” para enviar los datos
 #3. El sistema valida los campos.
 #4. El sistema realiza los cambios en la BD.
-#5. El sistema envía mensaje al actor de modificación exitosa. 
+#5. El sistema envía mensaje al actor de modificación exitosa.
 |-
 !colspan="2"|Extensiones
 |-
@@ -2547,27 +2586,27 @@ Este módulo se encarga de la creación, modificación, eliminación y visualiza
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
-#1. Haber ingresado al Sistema de Gestión de Usuarios 
-#2. Poseer una cuenta con el rol administrador.  
+#1. Haber ingresado al Sistema de Gestión de Usuarios
+#2. Poseer una cuenta con el rol administrador.
 |-
 !Condición Final del Éxito
-| El actor elimina algún usuario.  
+| El actor elimina algún usuario.
 |-
 !Condición Final de Fallo
-|El actor no logra eliminar un usuario.   
+|El actor no logra eliminar un usuario.
 |-
 !Actor Primario
 |
 *Administrador.
 |-
-!Disparador 
+!Disparador
 |El actor hace click en el icono de “eliminar” de la sección de acciones
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#1. El sistema elimina información del usuario de la BD.  
-#2. El sistema envía mensaje al actor sobre eliminación exitosa. 
+#1. El sistema elimina información del usuario de la BD.
+#2. El sistema envía mensaje al actor sobre eliminación exitosa.
 |-
 |}
 {|
@@ -2578,25 +2617,25 @@ Este módulo se encarga de la creación, modificación, eliminación y visualiza
 |-
 |colspan="2"|
 #1. Haber ingresado al Sistema de Gestión de Usuarios
-#2. Poseer una cuenta con el rol administrador.  
+#2. Poseer una cuenta con el rol administrador.
 |-
 !Condición Final del Éxito
-| El actor puede visualizar la información de todos los usuarios. 
+| El actor puede visualizar la información de todos los usuarios.
 |-
 !Condición Final de Fallo
-|El actor no visualiza información de los usuarios.    
+|El actor no visualiza información de los usuarios.
 |-
 !Actor Primario
 |
 *Administrador.
 |-
-!Disparador 
-|Seleccionar “Gestión de Usuarios” en el menú de la aplicación. 
+!Disparador
+|Seleccionar “Gestión de Usuarios” en el menú de la aplicación.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#1. El actor Visualiza una lista de todos los usuarios registrados en el sistema junto con su información. 
+#1. El actor Visualiza una lista de todos los usuarios registrados en el sistema junto con su información.
 |-
 |}
 
@@ -2626,7 +2665,7 @@ Este módulo para la Gestión de Roles
 *Administrador.
 
 |-
-!Disparador 
+!Disparador
 |El actor le da clic a la opción de agregar el Rol.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -2635,15 +2674,15 @@ Este módulo para la Gestión de Roles
 #	El actor ingresa al sistema
 #	El actor cliquea en la opción Roles.
 #	El sistema muestra la opción agregar Rol.
-#	El actor llena el Nombre y Categoría, y le da clic al botón agregar Rol. 
-#	El sistema verifica los datos, crea el Rol y envía un mensaje de éxito al actor. 
+#	El actor llena el Nombre y Categoría, y le da clic al botón agregar Rol.
+#	El sistema verifica los datos, crea el Rol y envía un mensaje de éxito al actor.
 
 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-#  El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+#  El actor le da clic al botón de cancelar y regresa a la vista anterior.
 #  El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique el error y lo envíe nuevamente.
 #  El actor corrige errores y reenvía los datos.
 
@@ -2672,7 +2711,7 @@ Este módulo para la Gestión de Roles
 *Administrador.
 
 |-
-!Disparador 
+!Disparador
 |El actor le da clic a la opción de agregar el Privilegio.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -2681,15 +2720,15 @@ Este módulo para la Gestión de Roles
 #	El actor ingresa al sistema
 #	El actor cliquea en la opción de Privilegios.
 #	El sistema muestra la opción agregar Privilegio.
-#	El actor llena el Nombre del privilegio y le da clic en agregar el Privilegio. 
-#	El sistema crea el Privilegio y envía un mensaje de éxito al actor. 
+#	El actor llena el Nombre del privilegio y le da clic en agregar el Privilegio.
+#	El sistema crea el Privilegio y envía un mensaje de éxito al actor.
 
 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-# El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+# El actor le da clic al botón de cancelar y regresa a la vista anterior.
 # El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique el error y lo envíe nuevamente.
 # El actor corrige errores y reenvía los datos.
 
@@ -2721,7 +2760,7 @@ Este módulo para la Gestión de Roles
 *Administrador.
 
 |-
-!Disparador 
+!Disparador
 |El actor le da clic a la opción de modificar el Privilegio.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -2730,15 +2769,15 @@ Este módulo para la Gestión de Roles
 #       El actor ingresa al sistema
 #	El actor cliquea en la opción de Privilegios.
 #	El sistema muestra la opción modificar Privilegio.
-#	El actor llena el Nombre del privilegio y le da clic al botón modificar Privilegio. 
-#	El sistema modifica el Privilegio y envía un mensaje de éxito al actor. 
+#	El actor llena el Nombre del privilegio y le da clic al botón modificar Privilegio.
+#	El sistema modifica el Privilegio y envía un mensaje de éxito al actor.
 
 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-# El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+# El actor le da clic al botón de cancelar y regresa a la vista anterior.
 # El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique el error y lo envíe nuevamente.
 # El actor corrige errores y reenvía los datos
 
@@ -2771,7 +2810,7 @@ Este módulo para la Gestión de Roles
 *Administrador.
 
 |-
-!Disparador 
+!Disparador
 |El actor le da clic a la opción de eliminar  el Privilegio.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -2782,14 +2821,14 @@ Este módulo para la Gestión de Roles
 # El actor cliquea en la opción de Privilegios.
 # El sistema muestra la opción eliminar Privilegio.
 # El actor llena el Nombre del privilegio y le da clic al botón eliminar Privilegio.
-# El sistema elimina el Privilegio y envía un mensaje de éxito al actor. 
+# El sistema elimina el Privilegio y envía un mensaje de éxito al actor.
 
 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-#El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+#El actor le da clic al botón de cancelar y regresa a la vista anterior.
 
 
 
@@ -2820,7 +2859,7 @@ Este módulo para la Gestión de Roles
 *Administrador.
 
 |-
-!Disparador 
+!Disparador
 |El actor le da clic a la opción de modificar el Rol.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -2829,14 +2868,14 @@ Este módulo para la Gestión de Roles
 #   El actor ingresa al sistema
 #	El actor cliquea en la opción de Roles.
 #	El sistema muestra la opción modificar Rol.
-#	El actor llena los datos a modificar, y le da clic al botón modificar Rol. 
-#	El sistema verifica los datos, modifica el Rol y envía un mensaje de éxito al actor. 
+#	El actor llena los datos a modificar, y le da clic al botón modificar Rol.
+#	El sistema verifica los datos, modifica el Rol y envía un mensaje de éxito al actor.
 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-# El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+# El actor le da clic al botón de cancelar y regresa a la vista anterior.
 # El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique el error y lo envíe nuevamente.
 # El actor corrige errores y reenvía los datos.
 
@@ -2870,7 +2909,7 @@ Este módulo para la Gestión de Roles
 *Administrador.
 
 |-
-!Disparador 
+!Disparador
 |El actor le da clic a la opción de eliminar  el ROL.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -2880,14 +2919,14 @@ Este módulo para la Gestión de Roles
 #	El actor ingresa al sistema
 #	El actor cliquea en la opción Roles.
 #	El sistema muestra la opción eliminar Rol.
-#	El actor selecciona el Rol, y le da clic al botón eliminar Rol. 
-#	El sistema elimina el Rol y envía un mensaje de éxito al actor. 
+#	El actor selecciona el Rol, y le da clic al botón eliminar Rol.
+#	El sistema elimina el Rol y envía un mensaje de éxito al actor.
 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-#El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+#El actor le da clic al botón de cancelar y regresa a la vista anterior.
 
 
 
@@ -2918,7 +2957,7 @@ Este módulo para la Gestión de Roles
 *Administrador.
 
 |-
-!Disparador 
+!Disparador
 |El actor le da clic a la opción de cambiar el Rol.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -2927,17 +2966,17 @@ Este módulo para la Gestión de Roles
 #	El actor ingresa al sistema
 #	El actor cliquea en la opción Roles.
 #	El sistema muestra la opción cambiar Roles del usuario.
-#	El actor recibe el usuario y selecciona el nuevo rol y le da al botón de cambiar Rol de Usuario. 
-#	El sistema verifica la existencia del Usuario, cambia el rol y envía un mensaje de éxito al actor. 
+#	El actor recibe el usuario y selecciona el nuevo rol y le da al botón de cambiar Rol de Usuario.
+#	El sistema verifica la existencia del Usuario, cambia el rol y envía un mensaje de éxito al actor.
 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-#	El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+#	El actor le da clic al botón de cancelar y regresa a la vista anterior.
 #	 El sistema detecta que el usuario no existe y envía un mensaje al actor para que lo corrija
 #	 El usuario corrige el error y reenvía los datos
-      
+
 
 
 
@@ -2969,7 +3008,7 @@ Este módulo para la Gestión de Roles
 *Administrador.
 
 |-
-!Disparador 
+!Disparador
 |El actor le da clic a la opción de quitar Privilegio.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -2979,14 +3018,14 @@ Este módulo para la Gestión de Roles
 #	El actor ingresa al sistema
 #	El actor cliquea en la opción de Privilegios.
 #	El sistema muestra la opción quitar Privilegio.
-#	El actor selecciona el Rol y Privilegio y le da clic al botón quitar Privilegio. 
-#	El sistema quita el Privilegio al rol y envía un mensaje de éxito al actor. 
+#	El actor selecciona el Rol y Privilegio y le da clic al botón quitar Privilegio.
+#	El sistema quita el Privilegio al rol y envía un mensaje de éxito al actor.
 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-#El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+#El actor le da clic al botón de cancelar y regresa a la vista anterior.
 
 
 |-
@@ -3016,7 +3055,7 @@ Este módulo para la Gestión de Roles
 *Administrador.
 
 |-
-!Disparador 
+!Disparador
 |El actor le da clic a la opción de asignar el Privilegio.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -3025,14 +3064,14 @@ Este módulo para la Gestión de Roles
 #	El actor ingresa al sistema
 #	El actor cliquea en la opción de Privilegios.
 #	El sistema muestra la opción asignar Privilegio.
-#	El actor selecciona el Rol y Privilegio y le da clic al botón asignar Privilegio. 
-#	El sistema asigna el Privilegio y envía un mensaje de éxito al actor. 
+#	El actor selecciona el Rol y Privilegio y le da clic al botón asignar Privilegio.
+#	El sistema asigna el Privilegio y envía un mensaje de éxito al actor.
 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-# El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+# El actor le da clic al botón de cancelar y regresa a la vista anterior.
 
 
 
@@ -3067,14 +3106,14 @@ Este módulo para la Gestión de Roles
 *Cliente.
 
 |-
-!Disparador 
+!Disparador
 |El actor le da clic a la opción de login.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
 El actor ingresa al sistema
-#	El actor llena sus datos y da clic en login 
+#	El actor llena sus datos y da clic en login
 #	El sistema consultara el rol y devolverá los privilegios que pertenecen a ese rol.
 
 |-
@@ -3114,14 +3153,14 @@ El actor ingresa al sistema
 *Cliente.
 
 |-
-!Disparador 
+!Disparador
 |El actor le da clic al login.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-# El actor llena sus datos y da clic en login 
-# El sistema busca el rol que pertenece al usuario y lo retorna. 
+# El actor llena sus datos y da clic en login
+# El sistema busca el rol que pertenece al usuario y lo retorna.
 
 |-
 !colspan="2"|Extensiones
@@ -3137,7 +3176,7 @@ El actor ingresa al sistema
 
 ==Modulo 14==
 === Módulo para la Gestión de Crucero ===
-Este módulo se encarga de crear, actualizar, eliminar y consultar (CRUD),tanto los cruceros como sus cabinas y camarotes. Además de gestionar un itinerario de viaje que tendrá un crucero determinado. 
+Este módulo se encarga de crear, actualizar, eliminar y consultar (CRUD),tanto los cruceros como sus cabinas y camarotes. Además de gestionar un itinerario de viaje que tendrá un crucero determinado.
 
 {|
 !Caso de Uso
@@ -3158,7 +3197,7 @@ Este módulo se encarga de crear, actualizar, eliminar y consultar (CRUD),tanto 
 |
 *Administrador y Cargador
 |-
-!Disparador 
+!Disparador
 |El Administrador o Cargador presiona el botón de “Agregar Crucero”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -3202,7 +3241,7 @@ Este módulo se encarga de crear, actualizar, eliminar y consultar (CRUD),tanto 
 |
 *Administrador y Cargador
 |-
-!Disparador 
+!Disparador
 | El Administrador o cargador presiona el botón de “Actualizar Crucero”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -3244,7 +3283,7 @@ Este módulo se encarga de crear, actualizar, eliminar y consultar (CRUD),tanto 
 |
 *Administrador y Cargador
 |-
-!Disparador 
+!Disparador
 | El Administrador presiona el botón de “Actualizar Crucero”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -3281,9 +3320,9 @@ Este módulo se encarga de crear, actualizar, eliminar y consultar (CRUD),tanto 
 |-
 !Actor Primario
 |
-*Administrador 
+*Administrador
 |-
-!Disparador 
+!Disparador
 | El Administrador presiona el botón de “Eliminar Crucero”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -3321,7 +3360,7 @@ Este módulo se encarga de crear, actualizar, eliminar y consultar (CRUD),tanto 
 |
 *Administrador y Cargador
 |-
-!Disparador 
+!Disparador
 |El Administrador o Cargador presiona el botón de “Agregar Cabina”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -3366,7 +3405,7 @@ Este módulo se encarga de crear, actualizar, eliminar y consultar (CRUD),tanto 
 |
 *Administrador y Cargador
 |-
-!Disparador 
+!Disparador
 | El Administrador o cargador presiona el botón de “Actualizar Cabina”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -3409,7 +3448,7 @@ Este módulo se encarga de crear, actualizar, eliminar y consultar (CRUD),tanto 
 |
 *Administrador y Cargador
 |-
-!Disparador 
+!Disparador
 | El Administrador o cargador presiona el botón de “Estatus”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -3448,9 +3487,9 @@ Este módulo se encarga de crear, actualizar, eliminar y consultar (CRUD),tanto 
 |-
 !Actor Primario
 |
-*Administrador 
+*Administrador
 |-
-!Disparador 
+!Disparador
 | El Administrador presiona el botón de “Eliminar Cabina”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -3490,7 +3529,7 @@ Este módulo se encarga de crear, actualizar, eliminar y consultar (CRUD),tanto 
 |
 *Administrador y Cargador
 |-
-!Disparador 
+!Disparador
 |El Administrador o Cargador presiona el botón de “Agregar Camarote”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -3536,7 +3575,7 @@ Este módulo se encarga de crear, actualizar, eliminar y consultar (CRUD),tanto 
 |
 *Administrador y Cargador
 |-
-!Disparador 
+!Disparador
 | El Administrador o cargador presiona el botón de “Actualizar Camarote”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -3581,7 +3620,7 @@ Este módulo se encarga de crear, actualizar, eliminar y consultar (CRUD),tanto 
 |
 *Administrador y Cargador
 |-
-!Disparador 
+!Disparador
 | El Administrador o cargador presiona el botón de “Estatus”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -3622,9 +3661,9 @@ Este módulo se encarga de crear, actualizar, eliminar y consultar (CRUD),tanto 
 |-
 !Actor Primario
 |
-*Administrador 
+*Administrador
 |-
-!Disparador 
+!Disparador
 | El Administrador presiona el botón de “Eliminar Camarote”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -3666,7 +3705,7 @@ Este módulo se encarga de crear, actualizar, eliminar y consultar (CRUD),tanto 
 |
 *Administrador y Cargador
 |-
-!Disparador 
+!Disparador
 |El Administrador o Cargador presiona el botón de “Agregar Itinerario”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -3709,7 +3748,7 @@ Este módulo se encarga de crear, actualizar, eliminar y consultar (CRUD),tanto 
 |
 *Administrador y Cargador
 |-
-!Disparador 
+!Disparador
 | El Administrador o cargador presiona el botón de “Actualizar Itinerario”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -3752,7 +3791,7 @@ Este módulo se encarga de crear, actualizar, eliminar y consultar (CRUD),tanto 
 |
 *Administrador y Cargador
 |-
-!Disparador 
+!Disparador
 | El Administrador o cargador presiona el botón de “Estatus”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -3791,9 +3830,9 @@ Este módulo se encarga de crear, actualizar, eliminar y consultar (CRUD),tanto 
 |-
 !Actor Primario
 |
-*Administrador 
+*Administrador
 |-
-!Disparador 
+!Disparador
 | El Administrador presiona el botón de “Eliminar Itinerario”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -3831,9 +3870,9 @@ Este módulo se encarga de crear, actualizar, eliminar y consultar (CRUD),tanto 
 |-
 !Actor Primario
 |
-*Administrador 
+*Administrador
 |-
-!Disparador 
+!Disparador
 |El Administrador presiona el botón de “Ver mas”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -3865,7 +3904,7 @@ Este es un módulo que permite al usuario que acceda al portal, crear una cuenta
 |RES_CU_FO_1_1 (Registrar Usuario)
 |-
 !colspan="2"|Precondiciones
-|- 
+|-
 |colspan="2"|
 # Haber ingresado al Sistema Reserva.
 # Haber ingresado al módulo de Registro.
@@ -3881,7 +3920,7 @@ Este es un módulo que permite al usuario que acceda al portal, crear una cuenta
 |
 *Usuario.
 |-
-!Disparador 
+!Disparador
 |El actor hace click en el botón “Registrarse”
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -3897,7 +3936,7 @@ Este es un módulo que permite al usuario que acceda al portal, crear una cuenta
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-3.1 El sistema detecta campos inválidos y lo notifica al actor 
+3.1 El sistema detecta campos inválidos y lo notifica al actor
 3.2 El sistema encuentra que el usuario ya está registrado y notifica al actor
 |-
 |}
@@ -3907,7 +3946,7 @@ Este es un módulo que permite al usuario que acceda al portal, crear una cuenta
 |RES_CU_FO_1_2 (Autenticar Usuario)
 |-
 !colspan="2"|Precondiciones
-|- 
+|-
 |colspan="2"|
 # Haber ingresado al Sistema Reserva.
 # Haber ingresado al módulo de Autenticación.
@@ -3923,7 +3962,7 @@ Este es un módulo que permite al usuario que acceda al portal, crear una cuenta
 |
 *Usuario.
 |-
-!Disparador 
+!Disparador
 |El actor hace click en el botón “Iniciar Sesión”
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -3939,7 +3978,7 @@ Este es un módulo que permite al usuario que acceda al portal, crear una cuenta
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-3.1 El sistema detecta campos inválidos y lo notifica al actor 
+3.1 El sistema detecta campos inválidos y lo notifica al actor
 3.2 El sistema encuentra que el usuario no está registrado y notifica al actor
 |-
 |}
@@ -3949,7 +3988,7 @@ Este es un módulo que permite al usuario que acceda al portal, crear una cuenta
 |RES_CU_FO_1_3 (Recuperar contraseña mediante el correo)
 |-
 !colspan="2"|Precondiciones
-|- 
+|-
 |colspan="2"|
 # Haber ingresado al Sistema Reserva.
 # Haber ingresado al módulo de Recuperación de contraseña.
@@ -3965,7 +4004,7 @@ Este es un módulo que permite al usuario que acceda al portal, crear una cuenta
 |
 *Usuario.
 |-
-!Disparador 
+!Disparador
 |El actor hace click en el botón “Recuperar Contraseña”
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -3994,7 +4033,7 @@ Este es un módulo que permite al usuario que acceda al portal, crear una cuenta
 |RES_CU_FO_1_4 (Recuperar contraseña mediante pregunta secreta)
 |-
 !colspan="2"|Precondiciones
-|- 
+|-
 |colspan="2"|
 # Haber ingresado al Sistema Reserva.
 # Haber ingresado al módulo de Recuperación de contraseña.
@@ -4010,7 +4049,7 @@ Este es un módulo que permite al usuario que acceda al portal, crear una cuenta
 |
 *Usuario.
 |-
-!Disparador 
+!Disparador
 |El actor hace click en el botón “Recuperar Contraseña”
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -4035,7 +4074,7 @@ Este es un módulo que permite al usuario que acceda al portal, crear una cuenta
 
 ==Módulo 2==
 === Módulo para la búsqueda y reserva de boletos ===
-Este módulo se encarga del 
+Este módulo se encarga del
 {|
 !Caso de Uso
 |RES_CU_FO_2_1 (Buscar boletos por lugar de origen y destino)
@@ -4056,7 +4095,7 @@ Este módulo se encarga del
 |
 *Cliente.
 |-
-!Disparador 
+!Disparador
 |El actor le da click al botón de "Buscar".
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -4066,7 +4105,7 @@ Este módulo se encarga del
 #2 El sistema muestra el formulario para ingresar los datos de la busqueda
 #3 El actor selecciona el lugar de origen y de destino.
 #4 El sistema hace una busqueda que cumpla con los especificaciones del actor.
-#5 El actor visualiza el resultado de la busqueda. 
+#5 El actor visualiza el resultado de la busqueda.
 
 |-
 !colspan="2"|Extensiones
@@ -4095,7 +4134,7 @@ Este módulo se encarga del
 |
 *Cliente.
 |-
-!Disparador 
+!Disparador
 |El actor le da click al botón de "Buscar".
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -4105,9 +4144,9 @@ Este módulo se encarga del
 #2 El sistema muestra el formulario para ingresar los datos de la busqueda
 #3 El actor selecciona el lugar de origen y de destino.
 #4 El actor selecciona la opcion de "ida y vuelta".
-#5 El actor selecciona la fecha salida y de llegada. 
+#5 El actor selecciona la fecha salida y de llegada.
 #6 El sistema hace una busqueda que cumpla con los especificaciones del actor.
-#7 El actor visualiza el resultado de la busqueda. 
+#7 El actor visualiza el resultado de la busqueda.
 
 |-
 !colspan="2"|Extensiones
@@ -4115,7 +4154,7 @@ Este módulo se encarga del
 #4.1 El actor seleccciona la opcion de "solo ida".
 #5.1 El actor seleccionaria solo la fecha salida.
 #6.1 El sistema hace una busqueda que cumpla con los especificaciones del actor.
-#7.1 El actor visualiza el resultado de la busqueda. 
+#7.1 El actor visualiza el resultado de la busqueda.
 
 |}
 
@@ -4138,7 +4177,7 @@ Este módulo se encarga del
 |
 *Cliente.
 |-
-!Disparador 
+!Disparador
 |El actor le da click al botón de "Buscar".
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -4148,9 +4187,9 @@ Este módulo se encarga del
 #2 El sistema muestra el formulario para ingresar los datos de la busqueda
 #3 El actor selecciona el lugar de origen y de destino.
 #4 El actor ingresa el numero de boletos de pasajeros que requiere.
-#5 El actor selecciona la fecha salida y de llegada. 
+#5 El actor selecciona la fecha salida y de llegada.
 #6 El sistema hace una busqueda que cumpla con los especificaciones del actor.
-#7 El actor visualiza el resultado de la busqueda. 
+#7 El actor visualiza el resultado de la busqueda.
 
 |-
 !colspan="2"|Extensiones
@@ -4177,7 +4216,7 @@ Este módulo se encarga del
 |
 *Cliente.
 |-
-!Disparador 
+!Disparador
 |El actor le da click al botón de "Buscar".
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -4186,7 +4225,7 @@ Este módulo se encarga del
 #1 El actor entrar a la seccion de busqueda.
 #2 El sistema muestra el formulario para ingresar los datos de la busqueda
 #3 El sistema hace una busqueda que cumpla con los especificaciones del actor.
-#4 El actor visualiza el resultado de la busqueda. 
+#4 El actor visualiza el resultado de la busqueda.
 #5 El actor selecciona la aerolina de su preferencia.
 #6 El actor visualiza el resultado de la busqueda.
 
@@ -4215,7 +4254,7 @@ Este módulo se encarga del
 |
 *Cliente.
 |-
-!Disparador 
+!Disparador
 |El actor le da click al botón de "Buscar".
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -4224,7 +4263,7 @@ Este módulo se encarga del
 #1 El actor entrar a la seccion de busqueda.
 #2 El sistema muestra el formulario para ingresar los datos de la busqueda
 #3 El sistema hace una busqueda que cumpla con los especificaciones del actor.
-#4 El actor visualiza el resultado de la busqueda. 
+#4 El actor visualiza el resultado de la busqueda.
 #5 El actor selecciona  clase puesto de su preferencia.
 #6 El actor visualiza el resultado de la busqueda.
 
@@ -4254,7 +4293,7 @@ Este módulo se encarga del
 |
 *Cliente.
 |-
-!Disparador 
+!Disparador
 |El actor le da click al botón de "Buscar".
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -4263,7 +4302,7 @@ Este módulo se encarga del
 #1 El actor entrar a la seccion de busqueda.
 #2 El sistema muestra el formulario para ingresar los datos de la busqueda
 #3 El sistema hace una busqueda que cumpla con los especificaciones del actor.
-#4 El actor visualiza el resultado de la busqueda. 
+#4 El actor visualiza el resultado de la busqueda.
 #5 El actor selecciona la condicion de vuelo de su preferencia (""con escalas"").
 #6 El actor visualiza el resultado de la busqueda.
 
@@ -4298,8 +4337,8 @@ Este módulo se encarga del
 |
 *Cliente.
 |-
-!Disparador 
-|El actor le da click al botón de "Generar Reserva". 
+!Disparador
+|El actor le da click al botón de "Generar Reserva".
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
@@ -4307,7 +4346,7 @@ Este módulo se encarga del
 #1 El actor entrar a la seccion de busqueda.
 #2 El sistema muestra el formulario para ingresar los datos de la busqueda
 #3 El sistema hace una busqueda que cumpla con los especificaciones del actor.
-#4 El actor visualiza el resultado de la busqueda. 
+#4 El actor visualiza el resultado de la busqueda.
 #5 El actor llena los datos de los boletos.
 #6 El actor de la click al boton para reservar boletos.
 
@@ -4342,8 +4381,8 @@ Este módulo se encarga del
 |
 *Cliente.
 |-
-!Disparador 
-|El actor le da click al boton de "consultar las reservas generadas" 
+!Disparador
+|El actor le da click al boton de "consultar las reservas generadas"
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
@@ -4361,7 +4400,7 @@ Este módulo se encarga del
 
 ==Módulo 3==
 === Módulo para la Gestión de reclamos ===
-Este módulo se encarga de los reclamos que se presenten en el portal 
+Este módulo se encarga de los reclamos que se presenten en el portal
 {|
 !Caso de Uso
 |RES_CU_FO_3_1 (Crear Reclamo)
@@ -4372,7 +4411,7 @@ Este módulo se encarga de los reclamos que se presenten en el portal
 1. El usuario tiene que haber iniciado sesión
 |-
 !Condición Final del Éxito
-| Reclamo creado. Se guarda en la base de datos y en el listado de reclamos que el usuario haya creado 
+| Reclamo creado. Se guarda en la base de datos y en el listado de reclamos que el usuario haya creado
 |-
 !Condición Final de Fallo
 | No se pudo crear el reclamo
@@ -4381,7 +4420,7 @@ Este módulo se encarga de los reclamos que se presenten en el portal
 |
 *Cliente.
 |-
-!Disparador 
+!Disparador
 | Seleccionar la opción “Gestión de Reclamos” -> Crear Reclamo
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -4424,7 +4463,7 @@ Este módulo se encarga de los reclamos que se presenten en el portal
 |
 *Cliente.
 |-
-!Disparador 
+!Disparador
 | Seleccionar la opción “Gestión de Reclamos” ->Consultar Reclamo
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -4443,7 +4482,7 @@ Este módulo se encarga de los reclamos que se presenten en el portal
          A1. Se despliega un mensaje de advertencia.
          A2. Vuelve a la página de inicio.
 5-A El reclamo aun no ha sido procesado
-         A1.Se despliega un mensaje de advertencia con el estado actual del reclamo 
+         A1.Se despliega un mensaje de advertencia con el estado actual del reclamo
 |-
 |}
 
@@ -4468,7 +4507,7 @@ Este módulo se encarga de los reclamos que se presenten en el portal
 |
 *Cliente.
 |-
-!Disparador 
+!Disparador
 | Seleccionar la opción “Gestión de Reclamos” -> Modificar Reclamo
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -4493,7 +4532,7 @@ Este módulo se encarga de los reclamos que se presenten en el portal
 6-A. El formulario de modificación cuenta con algún campo en blanco
      A1.Se despliega un mensaje de cancelación.
      A2.Vuelve al número 4
-6-B. El cliente presiona el botón cancelar 
+6-B. El cliente presiona el botón cancelar
      A1.Se despliega un mensaje de cancelación.
      A2.Vuelve a la página de inicio
 |-
@@ -4520,7 +4559,7 @@ Este módulo se encarga de los reclamos que se presenten en el portal
 |
 *Cliente.
 |-
-!Disparador 
+!Disparador
 | Seleccionar la opción “Gestión de Reclamos” -> Eliminar Reclamo
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -4554,7 +4593,7 @@ Este módulo se encarga de los reclamos que se presenten en el portal
 |-
 |colspan="2"|
 #1. El usuario tiene que haber iniciado sesión
-#2. El usuario debe estar autorizado para la gestión de reclamos 
+#2. El usuario debe estar autorizado para la gestión de reclamos
 |-
 !Condición Final del Éxito
 | Se carga el listado de reclamos existentes
@@ -4566,7 +4605,7 @@ Este módulo se encarga de los reclamos que se presenten en el portal
 |
 *Administrador.
 |-
-!Disparador 
+!Disparador
 | Seleccionar la opción “Gestión de Reclamos” -> Verificar Solicitudes
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -4597,7 +4636,7 @@ Este módulo se encarga de los reclamos que se presenten en el portal
 |-
 |colspan="2"|
 #1. El usuario tiene que haber iniciado sesión
-#2. El usuario debe estar autorizado para la gestión de reclamos 
+#2. El usuario debe estar autorizado para la gestión de reclamos
 #3. El usuario debe haber seleccionado un reclamo.
 |-
 !Condición Final del Éxito
@@ -4610,7 +4649,7 @@ Este módulo se encarga de los reclamos que se presenten en el portal
 |
 *Administrador.
 |-
-!Disparador 
+!Disparador
 | Seleccionar la opción “Gestión de Reclamos” ->Verificar Solicitudes->Enviar Respuesta
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -4644,21 +4683,21 @@ Este módulo se encarga de los reclamos que se presenten en el portal
 |-
 |colspan="2"|
 #1. El usuario tiene que haber iniciado sesión
-#2. El usuario debe estar autorizado para la gestión de reclamos 
+#2. El usuario debe estar autorizado para la gestión de reclamos
 #3. El usuario debe haber seleccionado un reclamo.
 |-
 !Condición Final del Éxito
 | Se obtienen los datos de contacto del usuario
 |-
 !Condición Final de Fallo
-| 
+|
 No se encuentran los datos de contacto
 |-
 !Actor Primario
 |
 *Administrador.
 |-
-!Disparador 
+!Disparador
 | Seleccionar la opción “Gestión de Reclamos” ->Verificar Solicitudes->Detalle Reclamo
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -4704,7 +4743,7 @@ Este módulo se encarga de la planificación de vacaciones.
 |
 Cliente.
 |-
-!Disparador 
+!Disparador
 |El Usuario selecciona “Guardar”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -4747,7 +4786,7 @@ Cliente.
 |
 Cliente.
 |-
-!Disparador 
+!Disparador
 |El Usuario selecciona Destino y luego Fecha
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -4788,7 +4827,7 @@ Cliente.
 |
 Cliente.
 |-
-!Disparador 
+!Disparador
 |El Usuario selecciona “Guardar”
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -4832,7 +4871,7 @@ Cliente.
 |
 Cliente.
 |-
-!Disparador 
+!Disparador
 |El Usuario selecciona “Eliminar”
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -4874,7 +4913,7 @@ Cliente.
 |
 Cliente.
 |-
-!Disparador 
+!Disparador
 |El Usuario selecciona “Descargar”
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -4926,7 +4965,7 @@ Permite a los clientes cargar una historia de uno de sus viajes, con sus opinion
 |
 *Anónimo.
 |-
-!Disparador 
+!Disparador
 | El actor escoge la opción de diario de viajes.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -4972,7 +5011,7 @@ Permite a los clientes cargar una historia de uno de sus viajes, con sus opinion
 |
 *Anónimo
 |-
-!Disparador 
+!Disparador
 | El actor pulsa click encima de las previsualizaciones que aparecen en el listado de Diarios de Viaje.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -4980,7 +5019,7 @@ Permite a los clientes cargar una historia de uno de sus viajes, con sus opinion
 |colspan="2"|
 # El actor escoge una opción del listado de previsualización de Diarios de Viaje.
 # Se despliega el Diario de viaje. (El texto, la calificación, los likes, las fotos, la información del usuario, la fecha de publicación y las fechas de viaje).
- 
+
 |-
 !colspan="2"|Extensiones
 |-
@@ -5017,7 +5056,7 @@ Permite a los clientes cargar una historia de uno de sus viajes, con sus opinion
 |
 *Anónimo.
 |-
-!Disparador 
+!Disparador
 |El actor elige la opción de filtrado por fecha.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -5059,7 +5098,7 @@ Permite a los clientes cargar una historia de uno de sus viajes, con sus opinion
 |
 *Anónimo.
 |-
-!Disparador 
+!Disparador
 | El actor elige la opción de filtrado por Ubicación.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -5097,7 +5136,7 @@ Permite a los clientes cargar una historia de uno de sus viajes, con sus opinion
 |
 *Anónimo.
 |-
-!Disparador 
+!Disparador
 |El actor elige la opción de filtrado por Ubicación.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -5138,7 +5177,7 @@ Permite a los clientes cargar una historia de uno de sus viajes, con sus opinion
 |
 *Usuario.
 |-
-!Disparador 
+!Disparador
 |El actor le da clic al botón Dislike
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -5179,7 +5218,7 @@ Permite a los clientes cargar una historia de uno de sus viajes, con sus opinion
 |
 *Usuario.
 |-
-!Disparador 
+!Disparador
 |El actor le da clic al botón Like
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -5221,7 +5260,7 @@ Permite a los clientes cargar una historia de uno de sus viajes, con sus opinion
 |
 *Usuario.
 |-
-!Disparador 
+!Disparador
 |El actor le da clic al botón de Crear Diario de Viaje
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -5234,7 +5273,7 @@ Permite a los clientes cargar una historia de uno de sus viajes, con sus opinion
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-# El actor le da clic al botón de cancelar y regresa a la opción anterior. 
+# El actor le da clic al botón de cancelar y regresa a la opción anterior.
 # El sistema encuentra errores, envía un mensaje al actor para que modifique el error y lo envíe nuevamente.
 |}
 
@@ -5262,14 +5301,14 @@ Permite a los clientes cargar una historia de uno de sus viajes, con sus opinion
 |
 *Usuario.
 |-
-!Disparador 
+!Disparador
 |El actor le da clic en alguna de las estrellas que referencian la calificación.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
 # El Actor selecciona la opción de su preferencia.
-# La opción se marca 
+# La opción se marca
 
 
 
@@ -5277,7 +5316,7 @@ Permite a los clientes cargar una historia de uno de sus viajes, con sus opinion
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-#3.1 El actor le da clic al botón de cancelar y regresa a la opción anterior. 
+#3.1 El actor le da clic al botón de cancelar y regresa a la opción anterior.
 #4.1 El sistema encuentra errores, envía un mensaje al actor para que modifique el error y lo envíe nuevamente.
 
 |}
@@ -5314,7 +5353,7 @@ Este es un módulo  que se basa en la reserva de automóvil durante la visita a 
 |
 *Cliente o Anónimo.
 |-
-!Disparador 
+!Disparador
 | Seleccionar el botón de “Automóvil”.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -5367,7 +5406,7 @@ Este es un módulo  que se basa en la reserva de automóvil durante la visita a 
 |
 *Cliente.
 |-
-!Disparador 
+!Disparador
 | Seleccionar el botón de “Automovil”
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -5384,7 +5423,7 @@ Este es un módulo  que se basa en la reserva de automóvil durante la visita a 
 # El sistema provee un formulario a llenar con los datos del conductor.
 # El sistema provee la plataforma para realizar el pago de la reserva.
 # El actor selecciona el botón “Reservar”.
-# El sistema guarda la reserva. 
+# El sistema guarda la reserva.
 |-
 !colspan="2"|Extensiones
 |-
@@ -5426,7 +5465,7 @@ Este es un módulo  que se basa en la reserva de automóvil durante la visita a 
 |
 *Cliente.
 |-
-!Disparador 
+!Disparador
 |Seleccionar el botón de “Automóvil”
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -5471,7 +5510,7 @@ Este es un módulo  que se basa en la reserva de automóvil durante la visita a 
 |
 *Cliente.
 |-
-!Disparador 
+!Disparador
 | Seleccionar el botón de “Automóvil”
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -5521,7 +5560,7 @@ Este es un módulo  que se basa en la reserva de automóvil durante la visita a 
 |
 *Cliente.
 |-
-!Disparador 
+!Disparador
 |Seleccionar el botón de “Automóvil”
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -5570,7 +5609,7 @@ Este módulo se encarga de realizar la reserva de una habitación de hotel. Sus 
 |
 *Usuario.
 |-
-!Disparador 
+!Disparador
 |El actor le da clic a la opción de agregar la reserva de habitación.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -5611,7 +5650,7 @@ Este módulo se encarga de realizar la reserva de una habitación de hotel. Sus 
 |
 *Usuario.
 |-
-!Disparador 
+!Disparador
 |El actor le da clic al botón de editar reserva de habitación.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -5653,7 +5692,7 @@ Este módulo se encarga de realizar la reserva de una habitación de hotel. Sus 
 |
 *Usuario.
 |-
-!Disparador 
+!Disparador
 |El actor le da clic al botón de consultar reserva de habitación.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -5694,7 +5733,7 @@ Este módulo se encarga de realizar la reserva de una habitación de hotel. Sus 
 |
 *Usuario.
 |-
-!Disparador 
+!Disparador
 |El actor le da clic al botón de eliminar reserva de habitación.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -5737,7 +5776,7 @@ Este módulo se encarga de realizar la reserva de una habitación de hotel. Sus 
 |
 *Usuario.
 |-
-!Disparador 
+!Disparador
 |El actor le da clic al botón de modificar reserva de habitación.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -5780,7 +5819,7 @@ Este módulo se encarga de realizar la reserva de una habitación de hotel. Sus 
 |
 *Usuario.
 |-
-!Disparador 
+!Disparador
 |El actor le da clic al botón de modificar fecha reserva.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -5823,7 +5862,7 @@ Este módulo se encarga de realizar la reserva de una habitación de hotel. Sus 
 |
 *Usuario.
 |-
-!Disparador 
+!Disparador
 |El actor le da clic al botón de modificar observación.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -5865,7 +5904,7 @@ Este módulo se encarga de realizar la reserva de una habitación de hotel. Sus 
 |
 *Usuario.
 |-
-!Disparador 
+!Disparador
 |El actor le da clic al botón de consultar calificación.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -5874,7 +5913,7 @@ Este módulo se encarga de realizar la reserva de una habitación de hotel. Sus 
 #1. El actor ingresa al sistema.
 #2. El actor hace clic en la opción Reserva de habitación.
 #3. El actor selecciona consultar calificación
-#4. El sistema muestra las calificaciones. 
+#4. El sistema muestra las calificaciones.
 |-
 !colspan="2"|Extensiones
 |-
@@ -5904,7 +5943,7 @@ Este módulo se encarga de realizar la reserva de una habitación de hotel. Sus 
 |
 *Usuario.
 |-
-!Disparador 
+!Disparador
 |El actor le da clic al botón de consultar estadísticas.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -5913,7 +5952,7 @@ Este módulo se encarga de realizar la reserva de una habitación de hotel. Sus 
 #1. El actor ingresa al sistema.
 #2. El actor hace clic en la opción Reserva de habitación.
 #3. El actor selecciona consultar estadísticas.
-#4. El sistema muestra las estadísticas. 
+#4. El sistema muestra las estadísticas.
 |-
 !colspan="2"|Extensiones
 |-
@@ -5943,7 +5982,7 @@ Este módulo se encarga de realizar la reserva de una habitación de hotel. Sus 
 |
 *Usuario.
 |-
-!Disparador 
+!Disparador
 |El actor le da clic al botón de consultar disponibilidad.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -5991,7 +6030,7 @@ Este módulo se encarga de crear, consultar, modificar y eliminar las reservas d
 |
 *Usuario.
 |-
-!Disparador 
+!Disparador
 | El actor presiona la opción restaurante -> reservar.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -6008,7 +6047,7 @@ Este módulo se encarga de crear, consultar, modificar y eliminar las reservas d
 |-
 |colspan="2"|
 # El sistema consigue un error en la verificación de los datos (por ejemplo: no hay disponibilidad)
-# El actor corrige los datos y re envía el formulario. 
+# El actor corrige los datos y re envía el formulario.
 |-
 |}
 
@@ -6032,7 +6071,7 @@ Este módulo se encarga de crear, consultar, modificar y eliminar las reservas d
 |
 *Usuario.
 |-
-!Disparador 
+!Disparador
 | El actor presiona la opción eliminar reserva.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -6069,7 +6108,7 @@ Este módulo se encarga de crear, consultar, modificar y eliminar las reservas d
 |
 *Usuario.
 |-
-!Disparador 
+!Disparador
 | El actor presiona la opción modificar reserva.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -6106,7 +6145,7 @@ Este módulo se encarga de crear, consultar, modificar y eliminar las reservas d
 |
 *Usuario.
 |-
-!Disparador 
+!Disparador
 | El actor presiona sobre la opción restaurante -> mis reservas
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -6144,7 +6183,7 @@ Este módulo se encarga de crear, consultar, modificar y eliminar las reservas d
 |
 *Usuario.
 |-
-!Disparador 
+!Disparador
 | El actor presiona la opción Cruceros -> Reservar.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -6185,7 +6224,7 @@ Este módulo se encarga de crear, consultar, modificar y eliminar las reservas d
 |
 *Usuario.
 |-
-!Disparador 
+!Disparador
 | El actor presiona sobre la opción Cruceros -> Mis Reservas
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -6221,7 +6260,7 @@ Este módulo se encarga de crear, consultar, modificar y eliminar las reservas d
 |
 *Usuario.
 |-
-!Disparador 
+!Disparador
 | El actor presiona modificar reserva.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -6261,7 +6300,7 @@ Este módulo se encarga de crear, consultar, modificar y eliminar las reservas d
 |
 * Usuario.
 |-
-!Disparador 
+!Disparador
 | El actor presiona la opción eliminar reserva.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -6308,7 +6347,7 @@ Este es un módulo  que se basa en comentarios, calificaciones, opiniones, fotos
 |
 *Usuario.
 |-
-!Disparador 
+!Disparador
 |El actor le da clic al botón de "Agregar Revisión".
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -6316,15 +6355,15 @@ Este es un módulo  que se basa en comentarios, calificaciones, opiniones, fotos
 |colspan="2"|
 # El actor cliquea en el perfil del Hotel, agregar una revisión.
 # El sistema muestra el formulario de crear una revisión.
-# El actor llena los datos del formulario, puntea al Hotel, ingresa el comentario, le da clic al botón agregar revisión. 
-# El sistema verifica la información del formulario, crea la revisión y envía un mensaje de éxito al actor. 
+# El actor llena los datos del formulario, puntea al Hotel, ingresa el comentario, le da clic al botón agregar revisión.
+# El sistema verifica la información del formulario, crea la revisión y envía un mensaje de éxito al actor.
 # El actor termina, y continúa navegando la página web.
 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-3.1 El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+3.1 El actor le da clic al botón de cancelar y regresa a la vista anterior.
 4.1 El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique error y lo envíe nuevamente.
 4.2 El actor corrige errores y reenvía el formulario.
 |-
@@ -6352,7 +6391,7 @@ Este es un módulo  que se basa en comentarios, calificaciones, opiniones, fotos
 |
 *Usuario.
 |-
-!Disparador 
+!Disparador
 |El actor le da clic al botón de "Agregar Revisión".
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -6360,14 +6399,14 @@ Este es un módulo  que se basa en comentarios, calificaciones, opiniones, fotos
 |colspan="2"|
 # El actor cliquea en el perfil del Restaurante, agregar una revisión.
 # El sistema muestra el formulario de crear una revisión.
-# El actor llena los datos del formulario, puntea al Restaurante, ingresa el comentario, le da clic al botón agregar revisión. 
-# El sistema verifica la información del formulario, crea la revisión y envía un mensaje de éxito al actor. 
+# El actor llena los datos del formulario, puntea al Restaurante, ingresa el comentario, le da clic al botón agregar revisión.
+# El sistema verifica la información del formulario, crea la revisión y envía un mensaje de éxito al actor.
 # El actor termina, y continúa navegando la página web.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-3.1 El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+3.1 El actor le da clic al botón de cancelar y regresa a la vista anterior.
 4.1 El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique error y lo envíe nuevamente.
 4.2 El actor corrige errores y reenvía el formulario.
 |-
@@ -6396,7 +6435,7 @@ Este es un módulo  que se basa en comentarios, calificaciones, opiniones, fotos
 |
 *Usuario.
 |-
-!Disparador 
+!Disparador
 |El actor le da clic al botón de "Eliminar Revisión".
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -6414,8 +6453,8 @@ Este es un módulo  que se basa en comentarios, calificaciones, opiniones, fotos
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-4.1 El actor le da clic al botón de atrás y regresa a la vista anterior. 
-5.1 El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+4.1 El actor le da clic al botón de atrás y regresa a la vista anterior.
+5.1 El actor le da clic al botón de cancelar y regresa a la vista anterior.
 7.1 La página no puede eliminar la revisión y muestra de un mensaje de error de confirmación “la revisión no se pudo eliminar”.
 |}
 
@@ -6442,7 +6481,7 @@ Este es un módulo  que se basa en comentarios, calificaciones, opiniones, fotos
 |
 *Usuario.
 |-
-!Disparador 
+!Disparador
 |El actor le da clic al botón de "Eliminar Revisión".
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -6460,8 +6499,8 @@ Este es un módulo  que se basa en comentarios, calificaciones, opiniones, fotos
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-4.1 El actor le da clic al botón de atrás y regresa a la vista anterior. 
-5.1 El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+4.1 El actor le da clic al botón de atrás y regresa a la vista anterior.
+5.1 El actor le da clic al botón de cancelar y regresa a la vista anterior.
 7.1 La página no puede eliminar la revisión y muestra de un mensaje de error de confirmación “la revisión no se pudo eliminar”.
 
 |}
@@ -6489,7 +6528,7 @@ Este es un módulo  que se basa en comentarios, calificaciones, opiniones, fotos
 |
 *Usuario.
 |-
-!Disparador 
+!Disparador
 |El actor le da clic al enlace de la revisión.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -6503,7 +6542,7 @@ Este es un módulo  que se basa en comentarios, calificaciones, opiniones, fotos
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-3.1. El actor puede regresar a la vista anterior. 
+3.1. El actor puede regresar a la vista anterior.
 |}
 
 
@@ -6529,7 +6568,7 @@ Este es un módulo  que se basa en comentarios, calificaciones, opiniones, fotos
 |
 *Usuario.
 |-
-!Disparador 
+!Disparador
 |El actor le da clic al enlace de la revisión.
 |-
 !colspan="2"|Escenario Principal de Éxito
@@ -6537,10 +6576,10 @@ Este es un módulo  que se basa en comentarios, calificaciones, opiniones, fotos
 |colspan="2"|
 # El actor ingresa en el perfil del Restaurant.
 # El actor da clic en el enlace de la revisión a consultar.
-# La página muestra una ventana emergente con las características de la revisión 
+# La página muestra una ventana emergente con las características de la revisión
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-3.1. El actor puede regresar a la vista anterior. 
+3.1. El actor puede regresar a la vista anterior.
 |}

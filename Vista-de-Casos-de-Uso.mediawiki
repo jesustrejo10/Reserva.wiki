@@ -2188,7 +2188,6 @@ No existen extensiones para este caso de uso.
 === Módulo para la ===
 Este módulo se encarga del 
 
-
 Este módulo se encarga de la consulta, modificación, activación y desactivación de las ofertas y paquetes
 
 ==Módulo 11==
@@ -2196,19 +2195,20 @@ Este módulo se encarga de la consulta, modificación, activación y desactivaci
 Este módulo se encarga de la consulta, modificación, activación y desactivación de las ofertas y paquetes
 {|
 !Caso de Uso
-| RES_CU_BO_11_1 (Crear Paquete)
+| RES_CU_BO_11_1 (Agregar Paquete)
 |-
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
 #1. El usuario ingreso al sistema e inicio sesión.
-#2. El usuario selecciona la opción para crear un paquete.
+#2. El usuario selecciona la opción de Gestión de Ofertas y Paquetes.
+#3. El usuario selecciona Agregar Paquete.
 |-
 !Condición Final del Éxito
 | Se ha creado un paquete.
 |-
 !Condición Final de Fallo
-|No se crea el paquete.
+|No se agregar el paquete.
 |-
 !Actor Primario
 |
@@ -2221,10 +2221,10 @@ Este módulo se encarga de la consulta, modificación, activación y desactivaci
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#1. El actor selecciona “crear paquete” dentro de la pestaña de Gestión de Paquetes y Ofertas.
+#1. El actor selecciona “Agregar paquete” dentro de la pestaña de Gestión de Paquetes y Ofertas.
 #2. El sistema indica los parámetros necesarios para la creación del paquete.
 #3. El actor procede a ingresar los datos solicitados.
-#4. El actor selecciona guardar paquete.
+#4. El actor selecciona Guardar.
 #5. El sistema muestra un mensaje de éxito.
 |-
 !colspan="2"|Extensiones
@@ -2238,19 +2238,20 @@ Este módulo se encarga de la consulta, modificación, activación y desactivaci
 
 {|
 !Caso de Uso
-| RES_CU_BO_11_2 (Crear Oferta)
+| RES_CU_BO_11_2 (Agregar Oferta)
 |-
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
 #1. El usuario ingreso al sistema e inicio sesión.
-#2. El usuario selecciona la opción para crear una oferta.
+#2. El usuario selecciona la opción de Gestión de Ofertas y Paquetes.
+#3. El usuario selecciona Agregar Paquete.
 |-
 !Condición Final del Éxito
-| Se ha creado una oferta.
+| Se ha agregado una oferta.
 |-
 !Condición Final de Fallo
-|No se crea la oferta.
+|No se agrega la oferta.
 |-
 !Actor Primario
 |
@@ -2262,10 +2263,10 @@ Este módulo se encarga de la consulta, modificación, activación y desactivaci
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#1.El actor selecciona “crear oferta” dentro de la pestaña de Gestión de Paquetes y Ofertas.
+#1.El actor selecciona “Agregar Oferta” dentro de la pestaña de Gestión de Paquetes y Ofertas.
 #2.El sistema indica los parámetros necesarios para la creación de la oferta.
 #3.El actor procede a ingresar los datos solicitados.
-#4.El actor selecciona guardar oferta.
+#4.El actor selecciona Guardar.
 #5.El sistema muestra un mensaje de éxito.
 |-
 !colspan="2"|Extensiones
@@ -2278,6 +2279,15 @@ Este módulo se encarga de la consulta, modificación, activación y desactivaci
 
 
 
+
+
+
+
+
+
+
+
+
 {|
 !Caso de Uso
 | RES_CU_BO_11_3 (Modificar Paquete)
@@ -2286,7 +2296,9 @@ Este módulo se encarga de la consulta, modificación, activación y desactivaci
 |-
 |colspan="2"|
 #1. El usuario ingreso al sistema e inicio sesión.
-#2. El usuario selecciona la opción para modificar un paquete.
+#2. El usuario selecciona la opción de Gestión de Ofertas y Paquetes.
+#3. El usuario selecciona Visualizar Paquete.
+#4. El usuario selecciona la opción para Modificar el Paquete
 |-
 !Condición Final del Éxito
 | Se ha modificado un paquete.
@@ -2300,18 +2312,18 @@ Este módulo se encarga de la consulta, modificación, activación y desactivaci
 *Cargador.
 |-
 !Disparador 
-|Seleccionar la opción “Gestión de Ofertas y Paquetes” → “Modificar Paquete”.
+|Seleccionar la opción “Gestión de Ofertas y Paquetes” → “Visualizar Paquete”.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#1.El actor selecciona “modificar paquete” dentro de la pestaña de Gestión de Paquetes y Ofertas.
+#1.El actor selecciona “Visualizar Paquete” dentro de la pestaña de Gestión de Paquetes y Ofertas.
 #2.El sistema muestra los diferentes paquetes.
-#3.El actor selecciona uno de los diferentes paquetes.
+#3.El actor selecciona uno de los paquetes.
 #4.El sistema indica los parámetros que existen del paquete.
 #5.El actor procede a modificar los datos deseado.
-#6.El actor selección Activar/Desactivar Paquete.
-#7.El actor selecciona guardar paquete.
+#6.El actor selecciona Activar/Desactivar Paquete.
+#7.El actor selecciona Guardar.
 #8.El sistema muestra un mensaje de éxito
 |-
 !colspan="2"|Extensiones
@@ -2325,6 +2337,8 @@ Este módulo se encarga de la consulta, modificación, activación y desactivaci
 
 
 
+
+
 {|
 !Caso de Uso
 | RES_CU_BO_11_4  (Modificar Oferta)
@@ -2333,7 +2347,9 @@ Este módulo se encarga de la consulta, modificación, activación y desactivaci
 |-
 |colspan="2"|
 #1. El usuario ingreso al sistema e inicio sesión.
-#2. El usuario selecciona la opción para modificar una oferta.
+#2. El usuario selecciona la opción de Gestión de Ofertas y Paquetes.
+#3. El usuario selecciona Visualizar Paquete.
+#4 El usuario selecciona la opción para modificar oferta
 |-
 !Condición Final del Éxito
 | Se ha modificado una oferta.
@@ -2346,18 +2362,18 @@ Este módulo se encarga de la consulta, modificación, activación y desactivaci
 *Administrador.
 |-
 !Disparador 
-|Seleccionar la opción “Gestión de Ofertas y Paquetes” → “Modificar Oferta”.
+|Seleccionar la opción “Gestión de Ofertas y Paquetes” → “Visualizar Oferta”.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#1.El actor selecciona “modificar oferta” dentro de la pestaña de Gestión de Paquetes y Ofertas.
+#1.El actor selecciona “Visualizar Oferta” dentro de la pestaña de Gestión de Paquetes y Ofertas.
 #2.El sistema muestra las diferentes ofertas.
-#3.El actor selecciona una de las diferentes ofertas.
+#3.El actor selecciona una de las ofertas.
 #4.El sistema indica los parámetros que existen de la oferta.
 #5.El actor procede a modificar los datos deseado.
 #6.El actor selección Activar/Desactiva Paquete.
-#7.El actor selecciona guardar oferta.
+#7.El actor selecciona Guardar.
 #8.El sistema muestra un mensaje de éxito.
 |-
 !colspan="2"|Extensiones
@@ -2369,6 +2385,11 @@ Este módulo se encarga de la consulta, modificación, activación y desactivaci
 |-
 |}
 
+
+
+
+
+
 {|
 !Caso de Uso
 | RES_CU_BO_11_5 (Consultar Paquete)
@@ -2377,7 +2398,8 @@ Este módulo se encarga de la consulta, modificación, activación y desactivaci
 |-
 |colspan="2"|
 #1. El usuario ingreso al sistema e inicio sesión.
-#2. El usuario selecciona la opción para consultar un paquete.
+#2. El usuario selecciona la opción de Gestión de Ofertas y Paquetes.
+#3. El usuario selecciona Visualizar Paquete.
 |-
 !Condición Final del Éxito
 | Se ha consultado un paquete.
@@ -2391,12 +2413,12 @@ Este módulo se encarga de la consulta, modificación, activación y desactivaci
 *Cargador
 |-
 !Disparador 
-|Seleccionar la opción “Gestión de Ofertas y Paquetes” → “Consultar Paquete”.
+|Seleccionar la opción “Gestión de Ofertas y Paquetes” → “Visualizar Paquete”.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#1.El actor selecciona “consultar paquete” dentro de la pestaña de Gestión de Paquetes y Ofertas.
+#1.El actor selecciona “Visualizar Paquete” dentro de la pestaña de Gestión de Paquetes y Ofertas.
 #2.El sistema muestra los diferentes paquetes.
 #3.El actor selecciona el paquete que desea consultar.
 #4.El sistema muestra todos los parámetros del paquete seleccionado.
@@ -2411,6 +2433,15 @@ Este módulo se encarga de la consulta, modificación, activación y desactivaci
 |}
 
 
+
+
+
+
+
+
+
+
+
 {|
 !Caso de Uso
 | RES_CU_BO_11_6 (Consulta Oferta)
@@ -2418,8 +2449,9 @@ Este módulo se encarga de la consulta, modificación, activación y desactivaci
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
-#1. El usuario ingreso al sistema e inicio sesión.
-#2. El usuario selecciona la opción para consultar una oferta.
+#1. El usuario ingreso al sistema e inicio sesión. 
+#2. El usuario selecciona la opción de Gestión de Ofertas y Paquetes.
+#3. El usuario selecciona Visualizar Oferta.
 |-
 !Condición Final del Éxito
 | Se ha consultado una oferta.
@@ -2432,24 +2464,25 @@ Este módulo se encarga de la consulta, modificación, activación y desactivaci
 *Administrador.
 |-
 !Disparador 
-|Seleccionar la opción “Gestión de Ofertas y Paquetes” → “Consultar Oferta”.
+|Seleccionar la opción “Gestión de Ofertas y Paquetes” → “Visualizar Oferta”.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El actor selecciona “consultar oferta” dentro de la pestaña de Gestión de Paquetes y Ofertas.
-#El sistema muestra las diferentes ofertas.
-#El actor selecciona la oferta que desea consultar.
-#El sistema muestra todos los parámetros de la oferta seleccionada.
-#El actor selecciona el botón regresar.
-#El sistema muestra la pantalla de Gestión de Paquetes y Ofertas.
+#1.El actor selecciona “Visualizar Oferta” dentro de la pestaña de Gestión de Paquetes y Ofertas.
+#2.El sistema muestra las diferentes ofertas.
+#3.El actor selecciona la oferta que desea consultar.
+#4.El sistema muestra todos los parámetros de la oferta seleccionada.
+#5.El actor selecciona el botón regresar.
+#6.El sistema muestra la pantalla de Gestión de Paquetes y Ofertas.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-# El actor selecciona cancelar y regresa a la vista anterior..
+#2.1 El actor selecciona cancelar y regresa a la vista anterior..
 |-
 |}
+
 
 ==Módulo 12==
 === Módulo para la Gestión de Usuarios===

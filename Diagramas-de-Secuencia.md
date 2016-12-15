@@ -143,6 +143,9 @@
 ### Crear reserva
 [ ![Diagrama Secuencia M8] (http://i.imgur.com/oSZsVzE.png)
 
+### Crear reserva
+[ ![Diagrama Secuencia M8] (http://i.imgur.com/NArTU9d.png)
+
 ##Modulo 9
 ### Módulo para la gestión de reserva de cruceros.
 [ ![Diagrama Secuencia M9] (http://i.imgur.com/IjDvxbg.png)

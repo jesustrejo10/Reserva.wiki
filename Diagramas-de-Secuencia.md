@@ -140,7 +140,7 @@
 ### Listar las reservas de un usuario
 [ ![Diagrama Secuencia M8] (http://i.imgur.com/PpVFPTq.png)
 
-### Listar las reservas de un usuario
+### Crear reserva
 [ ![Diagrama Secuencia M8] (http://i.imgur.com/oSZsVzE.png)
 
 ##Modulo 9

@@ -143,7 +143,7 @@
 ### Crear reserva
 [ ![Diagrama Secuencia M8] (http://i.imgur.com/oSZsVzE.png)
 
-### Crear reserva
+### Modificar reserva
 [ ![Diagrama Secuencia M8] (http://i.imgur.com/NArTU9d.png)
 
 ##Modulo 9

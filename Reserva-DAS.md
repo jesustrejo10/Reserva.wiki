@@ -18,7 +18,13 @@
 
  
 ### Metas de la Arquitectura y Restricciones
-
+===
+> * El diseño de cada componente se realizara utilizando el diagrama de clases y diagrama de secuencia en formato UML.
+> * El diseño del sistema debe ser unificado (un solo diseño por aplicación).
+> * Las aplicaciones serán desarrolladas utilizando el paradigma de programación orientada a objetos.
+> * Se utilizara el servicio GitHub para el control de versiones del sistema.
+> * Se desarrollaran pruebas unitarias de los procesos desarrollados.
+> * La comunicación entre las aplicaciones BackOffice y FrontOffice será por medio de servicios Web.
 
 
 ### Metas

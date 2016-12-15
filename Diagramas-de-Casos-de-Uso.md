@@ -46,7 +46,7 @@
 
 ##Modulo 10
 ### Módulo de gestión de restaurantes por ciudad
-[ ![Diagrama de Caso de Uso M10] (http://i.imgur.com/nGKdOai.png) ](http://i.imgur.com/nGKdOai.png)
+[ ![Diagrama de Caso de Uso M10] (http://i.imgur.com/jT7Ptty.png) ](http://i.imgur.com/jT7Ptty.png)
 
 ##Modulo 11
 ### Módulo para la gestión de ofertas y paquetes.

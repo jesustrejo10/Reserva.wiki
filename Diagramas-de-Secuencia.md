@@ -43,7 +43,8 @@
 [ ![Diagrama de Secuencia M09] (http://i.imgur.com/8xbhjti.png) ](http://i.imgur.com/8xbhjti.png)
 
 ##Modulo 10
-### Módulo de 
+### Módulo de gestion de restaurante
+[ ![Diagrama Secuencia M10] (http://i.imgur.com/79qXTOH.png) ](http://i.imgur.com/79qXTOH.png)
 
 ##Modulo 11
 ### Módulo para la gestión de ofertas y paquetes

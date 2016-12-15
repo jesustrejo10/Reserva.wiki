@@ -2443,7 +2443,7 @@ Este módulo se encarga de la consulta, modificación, activación y desactivaci
 
 {|
 !Caso de Uso
-| RES_CU_BO_11_6 (Consulta Oferta)
+| RES_CU_BO_11_6 (Consultar Oferta)
 |-
 !colspan="2"|Precondiciones
 |-

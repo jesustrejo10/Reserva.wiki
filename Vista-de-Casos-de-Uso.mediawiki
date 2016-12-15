@@ -2013,7 +2013,7 @@ Este módulo se encarga del registro de vehículos por ciudad.
 
 ==Módulo 9==
 === Módulo para la gestión de hoteles por ciudad ===
-Este módulo se encarga del registro, modificación, eliminación y consulta de hoteles.
+Este módulo permite agregar, consultar, modificar y deshabilitar hoteles.
 
 {|
 !Caso de Uso
@@ -2130,8 +2130,7 @@ Este módulo se encarga del registro, modificación, eliminación y consulta de 
 |colspan="2"|
 #1. El actor selecciona la opción “Gestión de Hoteles” → “Visualizar”. 
 #2. El sistema despliega una lista con los hoteles registrados. 
-#3. El actor selecciona el hotel a consultar.
-#4. El sistema muestra los datos del hotel.
+
 
 |-
 !colspan="2"|Extensiones

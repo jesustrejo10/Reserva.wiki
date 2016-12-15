@@ -40,7 +40,7 @@
 ##Modulo 9
 ### Módulo de gestión de hoteles por ciudad.
 
-[ ![Diagrama de Secuencia M09] (http://i.imgur.com/9IfXqWK.png) ](http://i.imgur.com/9IfXqWK.png)
+[ ![Diagrama de Secuencia M09] (http://i.imgur.com/8xbhjti.png) ](http://i.imgur.com/8xbhjti.png)
 
 ##Modulo 10
 ### Módulo de 

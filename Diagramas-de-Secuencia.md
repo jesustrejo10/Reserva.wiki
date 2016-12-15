@@ -135,11 +135,13 @@
 ##Modulo 8
 ### Módulo de gestión para la reserva en un restaurante
 ### Controlador de busqueda de un restaurante
-[ ![Diagrama Secuencia M7] (http://i.imgur.com/PpVFPTq.png)
+[ ![Diagrama Secuencia M8] (http://i.imgur.com/PpVFPTq.png)
 
 ### Listar las reservas de un usuario
-[ ![Diagrama Secuencia M7] (http://i.imgur.com/PpVFPTq.png)
- 
+[ ![Diagrama Secuencia M8] (http://i.imgur.com/PpVFPTq.png)
+
+### Listar las reservas de un usuario
+[ ![Diagrama Secuencia M8] (http://i.imgur.com/oSZsVzE.png)
 
 ##Modulo 9
 ### Módulo para la gestión de reserva de cruceros.

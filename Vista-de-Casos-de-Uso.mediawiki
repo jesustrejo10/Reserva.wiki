@@ -2128,7 +2128,7 @@ Este módulo se encarga del registro, modificación, eliminación y consulta de 
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#1. El actor selecciona la opción “Gestión de Hoteles” → "Visualizar”. 
+#1. El actor selecciona la opción “Gestión de Hoteles” → “Visualizar”. 
 #2. El sistema despliega una lista con los hoteles registrados. 
 #3. El actor selecciona el hotel a consultar.
 #4. El sistema muestra los datos del hotel.
@@ -2165,12 +2165,12 @@ No existen extensiones para este caso de uso.
 *Administrador.
 |-
 !Disparador 
-|Seleccionar la opción “Gestión de Hoteles” → "Visualizar” → "Deshabilitar".
+|Seleccionar la opción “Gestión de Hoteles” → “Visualizar” → “Deshabilitar”.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#1. El actor selecciona la opción “Gestión de Hoteles” → "Visualizar” → "Deshabilitar". 
+#1. El actor selecciona la opción “Gestión de Hoteles” → “Visualizar” → “Deshabilitar”. 
 #2. El sistema despliega una lista con los hoteles registrados. 
 #3. El actor selecciona el hotel a deshabilitar.
 #4. El sistema notifica que el hotel fue deshabilitado exitosamente.

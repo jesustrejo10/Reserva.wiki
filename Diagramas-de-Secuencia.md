@@ -153,7 +153,36 @@
 
 ##Modulo 9
 ### Módulo para la gestión de reserva de cruceros.
-[ ![Diagrama Secuencia M9] (http://i.imgur.com/IjDvxbg.png)
+### Reserva Cruceros
+[ ![Diagrama Secuencia M9] (http://i.imgur.com/ERkmBAa.png)
+
+### Lista Itinerarios
+[ ![Diagrama Secuencia M9] (http://i.imgur.com/iyzzxTI.png)
+
+### Crear Reserva
+[ ![Diagrama Secuencia M9] (http://i.imgur.com/vIWZi6s.png)
+
+### Modificar Reservas
+[ ![Diagrama Secuencia M9] (http://i.imgur.com/kC1RNjH.png)
+
+### Eliminar Reserva
+[ ![Diagrama Secuencia M9] (http://i.imgur.com/YEGDv7H.png)
+
+### Confirmar Reserva
+[ ![Diagrama Secuencia M9] (http://i.imgur.com/PUk3mko.png)
+
+### Reserva Cruceros
+[ ![Diagrama Secuencia M9] (http://i.imgur.com/ERkmBAa.png)
+
+### Busqueda Reservas
+[ ![Diagrama Secuencia M9] (http://i.imgur.com/3jOpLDQ.png)
+
+### Listar Reservas
+[ ![Diagrama Secuencia M9] (http://i.imgur.com/BE1I0AR.png)
+
+### Reservas
+[ ![Diagrama Secuencia M9] (http://i.imgur.com/084el8X.png)
+
 
 ##Modulo 10
 ### Gestión de revisión (review) de restaurante u hotel

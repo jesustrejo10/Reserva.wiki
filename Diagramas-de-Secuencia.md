@@ -2,7 +2,8 @@
 #BackOffice
 
 ##Modulo 1
-### Módulo de 
+### Módulo de ingreso, seguridad y landing page.
+[ ![Diagrama de Secuencia M01] (http://i.imgur.com/1TfmInm.png) ](http://i.imgur.com/xXaQkzC.png)
 
 ##Modulo 2
 ### Módulo de Gestion de aviones

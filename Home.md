@@ -4,9 +4,9 @@
 
 | N° Módulo   |       Módulo      |      Integrante        |     N° de Grupo    |
 | :---------: |:-----------------:|:-----------------------:|:------------------:|
-| 1 |Módulo de ingreso, seguridad y landing page. | María Angulo | 1 | 
-| 1 |Módulo de ingreso, seguridad y landing page. | David Botello | 1 | 
-| 1 |Módulo de ingreso, seguridad y landing page. | José Angel Soto | 1 | 
+| 10 |Módulo para la gestión de restaurantes por ciudad | María Angulo | 1 | 
+| 10 |Módulo para la gestión de restaurantes por ciudad | David Botello | 1 | 
+| 10 |Módulo para la gestión de restaurantes por ciudad | José Angel Soto | 1 | 
 | 2 |Módulo para la gestión de aviones y sus características. | José Cabeza | 2  |
 | 2 |Módulo para la gestión de aviones y sus características. | Valeria Vargas | 2  |
 | 2 |Módulo para la gestión de aviones y sus características. | Karliana Suárez | 2  |
@@ -30,8 +30,8 @@
 | 9 |Módulo para la gestión de hoteles por ciudad. | Aimee Rodríguez | 9 |
 | 9 |Módulo para la gestión de hoteles por ciudad. | Lindsay Rodríguez | 9 |
 | 9 |Módulo para la gestión de hoteles por ciudad. | Karolyn Méndez | 9 |
-| 10 |Módulo para la gestión de restaurantes por ciudad | Giancarlos Pepino | 10 | 
-| 10 |Módulo para la gestión de restaurantes por ciudad | Simón Peraza | 10 |  
+| 1 |Módulo de ingreso, seguridad y landing page. | Giancarlos Pepino | 10 | 
+| 1 |Módulo de ingreso, seguridad y landing page. | Simón Peraza | 10 |  
 | 11 | Módulo para la gestión de ofertas y paquetes | Carlos Machin | 11 | 
 | 11 | Módulo para la gestión de ofertas y paquetes | Carlos Arciniegas | 11 | 
 | 11 | Módulo para la gestión de ofertas y paquetes | Carolina Ustariz | 11 |  

@@ -14,7 +14,13 @@
 
 ##Modulo 4
 ### Módulo de Gestion de vuelos
-[ ![Diagrama Caso de Uso M04] (http://i.imgur.com/v44maWV.png) ](http://i.imgur.com/v44maWV.png)
+[ ![Diagrama Caso de Uso M04] (http://i.imgur.com/cTrhIX2.png) ](http://i.imgur.com/cTrhIX2.png)
+
+[ ![Diagrama Caso de Uso M04] (http://i.imgur.com/CBXy2Qh.png) ](http://i.imgur.com/CBXy2Qh.png)
+
+[ ![Diagrama Caso de Uso M04] (http://imgur.com/xyzw1NG.png) ](http://imgur.com/xyzw1NG.png)
+
+[ ![Diagrama Caso de Uso M04] (http://imgur.com/mv7gMxj) ](http://imgur.com/mv7gMxj)
 
 ##Modulo 5
 ### Módulo de venta de boletos y ejecución de check-in

@@ -20,7 +20,7 @@
 
 [ ![Diagrama Caso de Uso M04] (http://imgur.com/xyzw1NG.png) ](http://imgur.com/xyzw1NG.png)
 
-[ ![Diagrama Caso de Uso M04] (http://imgur.com/mv7gMxj) ](http://imgur.com/mv7gMxj)
+[ ![Diagrama Caso de Uso M04] (http://imgur.com/mv7gMxj.png) ](http://imgur.com/mv7gMxj.png)
 
 ##Modulo 5
 ### Módulo de venta de boletos y ejecución de check-in

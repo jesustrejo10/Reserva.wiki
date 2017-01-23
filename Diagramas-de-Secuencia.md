@@ -20,10 +20,10 @@ Consultar
 
 [ ![Diagrama Caso de Uso M04] (http://i.imgur.com/CBXy2Qh.png) ](http://i.imgur.com/CBXy2Qh.png)
 
-Modificar
+Eliminar
 [ ![Diagrama Caso de Uso M04] (http://imgur.com/xyzw1NG.png) ](http://imgur.com/xyzw1NG.png)
 
-Eliminar
+Modificar
 [ ![Diagrama Caso de Uso M04] (http://imgur.com/mv7gMxj.png) ](http://imgur.com/mv7gMxj.png)
 
 ##Modulo 5

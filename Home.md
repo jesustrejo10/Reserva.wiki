@@ -32,9 +32,9 @@
 | 9 |Módulo para la gestión de hoteles por ciudad. | Karolyn Méndez | 9 |
 | 1 |Módulo de ingreso, seguridad y landing page. | Giancarlos Pepino | 10 | 
 | 1 |Módulo de ingreso, seguridad y landing page. | Simón Peraza | 10 |  
-| 11 | Módulo para la gestión de ofertas y paquetes | Carlos Machin | 11 | 
-| 11 | Módulo para la gestión de ofertas y paquetes | Carlos Arciniegas | 11 | 
-| 11 | Módulo para la gestión de ofertas y paquetes | Carolina Ustariz | 11 |  
+| 11 | Módulo para la gestión de ofertas y paquetes | Aimee Rodríguez | 9 | 
+| 11 | Módulo para la gestión de ofertas y paquetes | Lindsay Rodríguez | 9 | 
+| 11 | Módulo para la gestión de ofertas y paquetes | Karolyn Méndez | 9 |  
 | 12 |Módulo de Gestión de Usuarios| Alfredo Cañizales | 12 | 
 | 12 |Módulo de Gestión de Usuarios| Carlos De Gois | 12 | 
 | 12 |Módulo de Gestión de Usuarios| Carlos Garcia | 12 | 

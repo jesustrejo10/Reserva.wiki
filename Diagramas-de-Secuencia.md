@@ -51,6 +51,8 @@ Modificar
 [ ![Diagrama Secuencia M05_1_10] (http://i.imgur.com/5Mi18Is.png) ](http://i.imgur.com/5Mi18Is.png)
 ## Comando agregar pasajero
 [ ![Diagrama Secuencia M05_1_11] (http://i.imgur.com/WxDRBwO.png) ](http://i.imgur.com/WxDRBwO.png)
+## Boleto creado
+[ ![Diagrama Secuencia M05_1_12] (http://i.imgur.com/rmYMfFe.png) ](http://i.imgur.com/rmYMfFe.png)
 
 ### Ejecución de check-in
 ## Ver detalle del boleto

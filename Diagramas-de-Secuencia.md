@@ -29,7 +29,8 @@ Modificar
 ##Modulo 5
 ### Módulo de venta de boletos y ejecución de check-in
 
-### Venta de boletos 
+## Visualizar boleto
+[ ![Diagrama Secuencia M05_1_1] (http://i.imgur.com/cUYGLAe.png) ](http://i.imgur.com/cUYGLAe.png)
 ## Ver detalle del boleto
 [ ![Diagrama Secuencia M05_1_1] (http://i.imgur.com/3C9jibz.png) ](http://i.imgur.com/3C9jibz.png)
 

@@ -111,8 +111,51 @@ Modificar
 
 ##Modulo 13
 ### Módulo para la gestión de roles 
-[ ![Diagrama Secuencia M13] (http://i.imgur.com/zukxgZG.png) ](http://i.imgur.com/zukxgZG.png)
 
+###Agregar Permiso
+[ ![Diagrama Secuencia M13_1] (http://imgur.com/GN6Lpuk.png) ](http://imgur.com/GN6Lpuk.png)
+
+###Agregar Rol
+[ ![Diagrama Secuencia M13_2] (http://imgur.com/PGmniqV.png) ](http://imgur.com/PGmniqV.png)
+
+###Agregar Rol Ventana
+[ ![Diagrama Secuencia M13_3] (http://imgur.com/x99Zjx4.png) ](http://imgur.com/x99Zjx4.png)
+
+###Consultar Permisos
+[ ![Diagrama Secuencia M13_4] (http://imgur.com/KznIpt6.png) ](http://imgur.com/KznIpt6.png)
+
+###Consultar Permisos no asigandos
+[ ![Diagrama Secuencia M13_5] (http://imgur.com/Oejj395.png) ](http://imgur.com/Oejj395.png)
+
+###Eliminar permisos de un rol
+[ ![Diagrama Secuencia M13_6] (http://imgur.com/ItWpLZb.png) ](http://imgur.com/ItWpLZb.png)
+
+###Eliminar permisos seleccionados
+[ ![Diagrama Secuencia M13_7] (http://imgur.com/LK2aUkF.png) ](http://imgur.com/LK2aUkF.png)
+
+###Eliminar Rol
+[ ![Diagrama Secuencia M13_8] (http://imgur.com/8WXTJBN.png) ](http://imgur.com/8WXTJBN.png)
+
+###Modificar Permisos
+[ ![Diagrama Secuencia M13_9] (http://imgur.com/o9Nnd5Z.png) ](http://imgur.com/o9Nnd5Z.png)
+
+###Modificar Permisos Ventana
+[ ![Diagrama Secuencia M13_10] (http://imgur.com/vMCvaXS.png) ](http://imgur.com/vMCvaXS.png)
+
+###Modificar Rol
+[ ![Diagrama Secuencia M13_11] (http://imgur.com/5pV9NKD.png) ](http://imgur.com/5pV9NKD.png)
+
+###Modificar Rol Ventana
+[ ![Diagrama Secuencia M13_12] (http://imgur.com/POeoWOU.png) ](http://imgur.com/POeoWOU.png)
+
+###Quitar Permiso
+[ ![Diagrama Secuencia M13_13] (http://imgur.com/QwfuHDb.png) ](http://imgur.com/QwfuHDb.png)
+
+###Visualizar Permiso
+[ ![Diagrama Secuencia M13_14] (http://imgur.com/nbrFrvI.png) ](http://imgur.com/nbrFrvI.png)
+
+###Visualizar Rol
+[ ![Diagrama Secuencia M13_15] (http://imgur.com/Dikn5ny.png) ](http://imgur.com/Dikn5ny.png)
 
 
 ##Modulo 14

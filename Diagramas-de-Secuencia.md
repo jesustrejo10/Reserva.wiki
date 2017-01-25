@@ -38,8 +38,8 @@ Modificar
 [ ![Diagrama Secuencia M05_1] (http://i.imgur.com/Jxg3xPE.png) ](http://i.imgur.com/Jxg3xPE.png)
 ## Consultar boletos
 [ ![Diagrama Secuencia M05_2] (http://i.imgur.com/68DF1hH.png) ](http://i.imgur.com/68DF1hH.png)
-
-
+## Consultar boletos del pasajero
+[ ![Diagrama Secuencia M05_2] (http://i.imgur.com/GcLy6SV.png) ](http://i.imgur.com/GcLy6SV.png)
 
 ##Modulo 6
 ### Módulo de gestion de comidas y bebidas por vuelo

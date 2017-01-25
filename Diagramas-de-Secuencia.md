@@ -41,6 +41,8 @@ Modificar
 [ ![Diagrama Secuencia M05_1_5] (http://i.imgur.com/yje4xOn.png) ](http://i.imgur.com/yje4xOn.png)
 ## Modificar boleto
 [ ![Diagrama Secuencia M05_1_5] (http://i.imgur.com/x89NqTN.png) ](http://i.imgur.com/x89NqTN.png)
+## Eliminar boleto
+[ ![Diagrama Secuencia M05_1_5] (http://i.imgur.com/WSiGXb5.png) ](http://i.imgur.com/WSiGXb5.png)
 
 ### Ejecución de check-in
 ## Ver detalle del boleto

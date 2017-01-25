@@ -39,6 +39,8 @@ Modificar
 [ ![Diagrama Secuencia M05_1_4] (http://i.imgur.com/h8nsD2K.png) ](http://i.imgur.com/h8nsD2K.png)
 ## Modificar pasajero
 [ ![Diagrama Secuencia M05_1_5] (http://i.imgur.com/yje4xOn.png) ](http://i.imgur.com/yje4xOn.png)
+## Modificar boleto
+[ ![Diagrama Secuencia M05_1_5] (http://i.imgur.com/x89NqTN.png) ](http://i.imgur.com/x89NqTN.png)
 
 ### Ejecución de check-in
 ## Ver detalle del boleto

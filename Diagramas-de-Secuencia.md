@@ -32,7 +32,9 @@ Modificar
 ## Visualizar boleto
 [ ![Diagrama Secuencia M05_1_1] (http://i.imgur.com/cUYGLAe.png) ](http://i.imgur.com/cUYGLAe.png)
 ## Ver detalle del boleto
-[ ![Diagrama Secuencia M05_1_1] (http://i.imgur.com/3C9jibz.png) ](http://i.imgur.com/3C9jibz.png)
+[ ![Diagrama Secuencia M05_1_2] (http://i.imgur.com/3C9jibz.png) ](http://i.imgur.com/3C9jibz.png)
+## Ver vuelos
+[ ![Diagrama Secuencia M05_1_2] (http://i.imgur.com/V79HV91.png) ](http://i.imgur.com/V79HV91.png)
 
 ### Ejecución de check-in
 ## Ver detalle del boleto

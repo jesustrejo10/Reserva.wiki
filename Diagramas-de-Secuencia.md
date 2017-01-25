@@ -30,10 +30,10 @@ Modificar
 ### Módulo de venta de boletos y ejecución de check-in
 
 ### Venta de boletos 
-[ ![Diagrama Secuencia M05_1] (http://i.imgur.com/AYsEabp.png) ](http://i.imgur.com/AYsEabp.png)
+## Ver detalle del boleto
+[ ![Diagrama Secuencia M05_1] (http://i.imgur.com/Jxg3xPE.png) ](http://i.imgur.com/Jxg3xPE.png)
 
 ### Ejecución de check-in
-##Consulta de check-in
 [ ![Diagrama Secuencia M05_2] (http://i.imgur.com/68DF1hH.png) ](http://i.imgur.com/68DF1hH.png)
 
 ##Modulo 6

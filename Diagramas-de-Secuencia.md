@@ -39,7 +39,9 @@ Modificar
 ## Consultar boletos
 [ ![Diagrama Secuencia M05_2] (http://i.imgur.com/68DF1hH.png) ](http://i.imgur.com/68DF1hH.png)
 ## Consultar boletos del pasajero
-[ ![Diagrama Secuencia M05_2] (http://i.imgur.com/GcLy6SV.png) ](http://i.imgur.com/GcLy6SV.png)
+[ ![Diagrama Secuencia M05_3] (http://i.imgur.com/GcLy6SV.png) ](http://i.imgur.com/GcLy6SV.png)
+## Agregar maletas al check-in
+[ ![Diagrama Secuencia M05_4] (http://i.imgur.com/NAMe8XP.png) ](http://i.imgur.com/NAMe8XP.png)
 
 ##Modulo 6
 ### Módulo de gestion de comidas y bebidas por vuelo

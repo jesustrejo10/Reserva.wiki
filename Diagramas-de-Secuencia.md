@@ -31,7 +31,7 @@ Modificar
 
 ### Venta de boletos 
 ## Ver detalle del boleto
-[ ![Diagrama Secuencia M05_1] (http://i.imgur.com/Jxg3xPE.png) ](http://i.imgur.com/Jxg3xPE.png)
+[ ![Diagrama Secuencia M05_1_1] (http://i.imgur.com/3C9jibz.png) ](http://i.imgur.com/3C9jibz.png)
 
 ### Ejecución de check-in
 ## Ver detalle del boleto

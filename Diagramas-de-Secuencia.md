@@ -34,7 +34,12 @@ Modificar
 [ ![Diagrama Secuencia M05_1] (http://i.imgur.com/Jxg3xPE.png) ](http://i.imgur.com/Jxg3xPE.png)
 
 ### Ejecución de check-in
+## Ver detalle del boleto
+[ ![Diagrama Secuencia M05_1] (http://i.imgur.com/Jxg3xPE.png) ](http://i.imgur.com/Jxg3xPE.png)
+## Consultar boletos
 [ ![Diagrama Secuencia M05_2] (http://i.imgur.com/68DF1hH.png) ](http://i.imgur.com/68DF1hH.png)
+
+
 
 ##Modulo 6
 ### Módulo de gestion de comidas y bebidas por vuelo

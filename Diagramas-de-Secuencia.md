@@ -84,6 +84,8 @@ Modificar
 
 ### Agregar un hotel.
 [ ![Diagrama de Secuencia M09_1] (http://i.imgur.com/bMdSktS.png) ](http://i.imgur.com/bMdSktS.png)
+### Modificar un hotel.
+[ ![Diagrama de Secuencia M09_2] (http://i.imgur.com/tRLWscm.png) ](http://i.imgur.com/tRLWscm.png)
 
 ##Modulo 10
 ### Módulo de gestion de restaurante

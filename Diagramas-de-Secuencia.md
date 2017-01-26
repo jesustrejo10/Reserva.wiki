@@ -82,7 +82,8 @@ Modificar
 ##Modulo 9
 ### Módulo de gestión de hoteles por ciudad.
 
-[ ![Diagrama de Secuencia M09] (http://i.imgur.com/8xbhjti.png) ](http://i.imgur.com/8xbhjti.png)
+### Agregar un hotel.
+[ ![Diagrama de Secuencia M09_1] (http://i.imgur.com/bMdSktS.png) ](http://i.imgur.com/bMdSktS.png)
 
 ##Modulo 10
 ### Módulo de gestion de restaurante

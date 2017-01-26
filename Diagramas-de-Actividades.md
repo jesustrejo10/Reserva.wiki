@@ -37,7 +37,10 @@
 [ ![Diagrama Actividades M08] (http://i.imgur.com/Om3G9SA.png) ](http://i.imgur.com/Om3G9SA.png)
 
 ##Modulo 9
-### Módulo de 
+### Módulo de gestión de hoteles por ciudad
+
+### Administrador
+[ ![Diagrama Actividades M09] (http://i.imgur.com/l6zNzfe.png) ](http://i.imgur.com/l6zNzfe.png)
 
 ##Modulo 10
 ### Módulo de 

@@ -86,6 +86,10 @@ Modificar
 [ ![Diagrama de Secuencia M09_1] (http://i.imgur.com/bMdSktS.png) ](http://i.imgur.com/bMdSktS.png)
 ### Modificar un hotel.
 [ ![Diagrama de Secuencia M09_2] (http://i.imgur.com/tRLWscm.png) ](http://i.imgur.com/tRLWscm.png)
+### Eliminar un hotel.
+[ ![Diagrama de Secuencia M09_3] (http://i.imgur.com/rgUkZm1.png) ](http://i.imgur.com/rgUkZm1.png)
+### Consultar un hotel.
+[ ![Diagrama de Secuencia M09_4] (http://i.imgur.com/TmExiZu.png) ](http://i.imgur.com/TmExiZu.png)
 
 ##Modulo 10
 ### Módulo de gestion de restaurante

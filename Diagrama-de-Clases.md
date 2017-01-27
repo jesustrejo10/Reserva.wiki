@@ -8,4 +8,4 @@ Diagrama de Clases BO
 
 Diagrama de Clases FO
 
-[ ![SegundoDiagrama FO] (http://i.imgur.com/Jt64D2f.png) ](http://i.imgur.com/Jt64D2f.png)
+[ ![SegundoDiagrama FO] (http://i.imgur.com/8pPR154.png) ](http://i.imgur.com/8pPR154.png)

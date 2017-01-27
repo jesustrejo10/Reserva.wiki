@@ -4,7 +4,7 @@ Diagrama de Clases
 
 Diagrama de Clases BO
 
-[ ![SegundoDiagrama BO] (http://i.imgur.com/YuvzXcV.png) ](http://i.imgur.com/YuvzXcV.png)
+[ ![SegundoDiagrama BO] (http://i.imgur.com/1fa8ARn.png) ](http://i.imgur.com/1fa8ARn.png)
 
 Diagrama de Clases FO
 
